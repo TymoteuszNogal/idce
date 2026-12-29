@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IDCE v101: Ewolucja Cykliczna Napędzana Informacją | Tymoteusz Nogal</title>
+  <meta name="description" content="Kompendium poprawione modelu kosmologicznego IDCE v101 autorstwa Tymoteusza Nogala: sprawdzone równania, rejestr korekt K1–K15, problemy otwarte S1–S8, ryciny numeryczne i kierunek dalszych prac.">
+  <meta name="author" content="Tymoteusz Nogal">
+  <link rel="stylesheet" href="assets/katex/katex.min.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#tresc">Przejdź do treści głównej</a>
+
+  <header class="site-header" id="gora">
+    <div class="container header-inner">
+      <a class="brand" href="#gora" aria-label="IDCE v101, strona główna">
+        <span>IDCE</span>
+        <span class="brand-version">v101</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="glowna-nawigacja"
+        aria-label="Otwórz menu nawigacji"
+      >
+        Menu
+      </button>
+
+      <nav class="site-nav" id="glowna-nawigacja" aria-label="Nawigacja po sekcjach">
+        <a href="#idea">Idea</a>
+        <a href="#klasy">Klasy twierdzeń</a>
+        <a href="#problemy">Problemy</a>
+        <a href="#korekty">Korekty</a>
+        <a href="#rownania">Równania</a>
+        <a href="#ryciny">Ryciny</a>
+        <a href="#kierunek">Kierunek</a>
+        <a href="#autor">Autor</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="tresc">
+    <section class="hero" aria-labelledby="hero-tytul">
+      <div class="container hero-grid">
+        <div class="hero-main">
+          <h1 class="hero-title" id="hero-tytul">Ewolucja Cykliczna Napędzana Informacją</h1>
+          <p class="hero-subtitle">
+            Kompendium poprawione modelu kosmologicznego IDCE v101: sprawdzone równania pętlowej kosmologii kwantowej, pola fantomowego i czarnych dziur, błędy wersji v100 oraz uczciwy rejestr problemów otwartych.
+          </p>
+
+          <dl class="hero-meta">
+            <div class="hero-meta-item">
+              <dt>Autor</dt>
+              <dd>Tymoteusz Nogal</dd>
+            </div>
+            <div class="hero-meta-item">
+              <dt>Wersja</dt>
+              <dd>IDCE v101 (na podstawie v100)</dd>
+            </div>
+            <div class="hero-meta-item">
+              <dt>Data opracowania</dt>
+              <dd>22 grudnia 2026</dd>
+            </div>
+          </dl>
+
+          <div class="btn-group">
+            <a class="btn btn-primary" href="#rownania">Rdzeń matematyczny</a>
+            <a class="btn btn-secondary" href="#problemy">Problemy otwarte S1–S8</a>
+            <a class="btn btn-secondary" href="#korekty">Rejestr korekt K1–K15</a>
+          </div>
+        </div>
+
+        <aside class="status-ledger" aria-labelledby="stan-tytul">
+          <h2 class="status-ledger-title" id="stan-tytul">Uczciwy stan modelu</h2>
+          <ul class="status-ledger-list">
+            <li>
+              <strong>Status ogólny:</strong> IDCE nie jest jeszcze spójnym modelem cyklicznym.
+            </li>
+            <li>
+              <strong>Składniki fizyczne:</strong> LQC, quintom, akrecja BDE i parowanie Hawkinga pochodzą z opublikowanej literatury; po korektach wzory są poprawne.
+            </li>
+            <li>
+              <strong>Korekty v100 → v101:</strong> poprawiono 15 pozycji (K1–K15), w tym wzór na gęstość krytyczną, czas do Big Rip i analizę orbity układu podwójnego.
+            </li>
+            <li>
+              <strong>Problemy otwarte:</strong> 8 kwestii (S1–S8) wymaga zmiany założeń, w tym 2 krytyczne (S1: nawrót zamiast odbicia; S2: rozcieńczenie barionów).
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="idea" aria-labelledby="idea-tytul">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-number">Rozdział 1</span>
+          <h2 id="idea-tytul">Czym jest IDCE i jak przebiega cykl</h2>
+          <p class="section-lead">
+            IDCE (Information-Driven Cyclic Evolution) opisuje Wszechświat jako ciąg eonów i szuka odpowiedzi na dwa pytania kosmologii.
+          </p>
+        </div>
+
+        <div class="editorial-grid">
+          <div class="prose">
+            <p>
+              Model stawia dwa pytania: skąd bierze się obserwowana przewaga materii nad antymaterią ($\eta=(n_B-n_{\bar B})/n_\gamma\approx 6\times 10^{-10}$) oraz dlaczego entropia nie rośnie z cyklu na cykl bez końca (problem Tolmana z 1934 roku).
+            </p>
+            <p>
+              W wersji v101 wyraźnie oddzielono znane równania z literatury od własnego postulatu. Kroki 1–3 opierają się na opublikowanych modelach efektywnych, natomiast krok 4 jest hipotezą wyróżniającą IDCE i nie ma jeszcze wyprowadzenia z dynamiki.
+            </p>
+            <p>
+              Wszystkie wartości liczbowe oraz wykresy w kompendium są odtwarzalne z dołączonego skryptu <code>obliczenia.py</code> (uruchamianego przez <code>uv run obliczenia.py</code>).
+            </p>
+          </div>
+
+          <ol class="steps-list" aria-label="Cztery kroki scenariusza IDCE">
+            <li class="step-item">
+              <span class="step-index">1</span>
+              <div class="step-body">
+                <h3>Faza fantomowa ciemnej energii</h3>
+                <p>
+                  Ciemna energia staje się fantomowa ($w &lt; -1$). Jej gęstość rośnie, a ekspansja przyspiesza w stronę Wielkiego Rozdarcia (Big Rip).
+                </p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-index">2</span>
+              <div class="step-body">
+                <h3>Rozcieńczenie materii i utrata masy czarnych dziur</h3>
+                <p>
+                  Stara materia, promieniowanie i czarne dziury zostają skrajnie rozcieńczone; czarne dziury dodatkowo tracą masę w mechanizmie akrecji BDE.
+                </p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-index">3</span>
+              <div class="step-body">
+                <h3>Ograniczenie gęstości w LQC</h3>
+                <p>
+                  Przy gęstości bliskiej gęstości Plancka efekty pętlowej kosmologii kwantowej (LQC) zatrzymują jej dalszy wzrost przy $\rho_c = 0.409\,\rho_{\rm Pl}$.
+                </p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-index">4</span>
+              <div class="step-body">
+                <h3>Postulowany operator długu transitywnego</h3>
+                <p>
+                  Operator $\hat P_{\rm debt}$ usuwa entropię i przekazuje następnemu eonowi asymetrię barionową. To jedyny krok, który nie pochodzi z opublikowanej fizyki.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="klasy" aria-labelledby="klasy-tytul">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-number">Klasyfikacja</span>
+          <h2 id="klasy-tytul">Trzy klasy twierdzeń</h2>
+          <p class="section-lead">
+            Aby uniknąć mieszania wyników obserwacyjnych z rachunkami i założeniami, twierdzenia IDCE v101 podzielono na trzy rozłączne klasy.
+          </p>
+        </div>
+
+        <div class="filter-bar" data-filter-group="klasy">
+          <div class="filter-tabs" role="group" aria-label="Filtruj klasy twierdzeń">
+            <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">Wszystkie klasy</button>
+            <button class="filter-btn" type="button" data-filter="klasa-1" aria-pressed="false">Klasa I: obserwacje</button>
+            <button class="filter-btn" type="button" data-filter="klasa-2" aria-pressed="false">Klasa II: równania</button>
+            <button class="filter-btn" type="button" data-filter="klasa-3" aria-pressed="false">Klasa III: postulaty</button>
+          </div>
+          <span class="filter-count" data-filter-count="klasy" aria-live="polite">Wyświetlono 3 z 3</span>
+        </div>
+
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th class="col-narrow" scope="col">Klasa</th>
+                <th class="col-med" scope="col">Status epistemologiczny</th>
+                <th class="col-wide" scope="col">Treść twierdzeń i ograniczenia w v101</th>
+              </tr>
+            </thead>
+            <tbody data-filter-target="klasy">
+              <tr data-category="klasa-1">
+                <td>
+                  <span class="table-id">Klasa I</span>
+                  <span class="tag tag-teal">obserwacje</span>
+                </td>
+                <td>Wskazówka statystyczna, nie odkrycie</td>
+                <td>
+                  Dane DESI DR2 wraz z CMB i supernowymi preferują zmienną ciemną energię zamiast stałej kosmologicznej na poziomie $2.8\text{–}4.2\sigma$ (DESI, 2025). Po nowej kalibracji supernowych DES wynik wynosi $3.2\sigma$ (Popovic i in., 2026). Nie wykazuje to jednak $w &lt; -1$ współcześnie (problem S4).
+                </td>
+              </tr>
+              <tr data-category="klasa-2">
+                <td>
+                  <span class="table-id">Klasa II</span>
+                  <span class="tag tag-navy">wynik równań</span>
+                </td>
+                <td>Poprawne przy jawnych założeniach</td>
+                <td>
+                  W pętlowej kosmologii kwantowej (LQC) gęstość energii nie przekracza $\rho_c$. Dla stałego $w &lt; -1$ następuje nawrót z ekspansji do kurczenia. Według akrecji BDE przy $w &lt; -1$ czarne dziury tracą masę. Wyniki te nie wynikają z klasy I, ponieważ wymagają przyszłej fazy fantomowej.
+                </td>
+              </tr>
+              <tr data-category="klasa-3">
+                <td>
+                  <span class="table-id">Klasa III</span>
+                  <span class="tag tag-brick">postulat</span>
+                </td>
+                <td>Założenie bez wyprowadzenia z dynamiki</td>
+                <td>
+                  Obejmuje przyszłą fazę fantomową, usunięcie pola fantomowego na końcu eonu, przeniesienie długu transitywnego oraz zmianę jego znaku. W wersji v100 do tej klasy zaliczano jedynie operator $\hat P_{\rm debt}$.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="problemy" aria-labelledby="problemy-tytul">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-number">Diagnoza</span>
+          <h2 id="problemy-tytul">Problemy otwarte S1–S8</h2>
+          <p class="section-lead">
+            Osiem kwestii wymagających zmiany założeń modelu przed uznaniem IDCE za spójną teorię. Dwa pierwsze mają charakter krytyczny dla cyklu z v100.
+          </p>
+        </div>
+
+        <div class="filter-bar" data-filter-group="problemy">
+          <div class="filter-tabs" role="group" aria-label="Filtruj problemy otwarte">
+            <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">Wszystkie (8)</button>
+            <button class="filter-btn" type="button" data-filter="krytyczny" aria-pressed="false">Krytyczne (2)</button>
+            <button class="filter-btn" type="button" data-filter="teoretyczny" aria-pressed="false">Wymagające zmiany założeń (5)</button>
+            <button class="filter-btn" type="button" data-filter="niekrytyczny" aria-pressed="false">Niekrytyczne dla cyklu (1)</button>
+          </div>
+          <span class="filter-count" data-filter-count="problemy" aria-live="polite">Wyświetlono 8 z 8</span>
+        </div>
+
+        <div class="problem-list" data-filter-target="problemy">
+          <article class="problem-item" data-category="krytyczny">
+            <div class="problem-head">
+              <span class="problem-id">S1</span>
+              <span class="tag tag-brick">krytyczny</span>
+            </div>
+            <h3 class="problem-title">Nawrót do kurczenia zamiast odbicia</h3>
+            <p>
+              W LQC dla $w &lt; -1$ równania dają nawrót, nie odbicie (Sami i in., 2006). Pole z potencjałem z rozdziału 3.3 po nawrocie kurczy skalę maksymalnie o 9% ($w = -1.2$) lub o połowę ($w = -1.00003$), po czym $H$ oscyluje szybciej niż czas Plancka i równania efektywne tracą ważność.
+            </p>
+          </article>
+
+          <article class="problem-item" data-category="krytyczny">
+            <div class="problem-head">
+              <span class="problem-id">S2</span>
+              <span class="tag tag-brick">krytyczny</span>
+            </div>
+            <h3 class="problem-title">Bariony nie przeniosą długu transitywnego</h3>
+            <p>
+              Do chwili nawrotu objętość Wszechświata rośnie około $10^{613}$ razy. W kuli o promieniu $c/H_{\max}$ zostaje średnio $10^{-717}$ barionu, dlatego lokalna liczba barionowa nie może służyć jako nośnik informacji między eonami.
+            </p>
+          </article>
+
+          <article class="problem-item" data-category="teoretyczny">
+            <div class="problem-head">
+              <span class="problem-id">S3</span>
+              <span class="tag tag-navy">założenie</span>
+            </div>
+            <h3 class="problem-title">Operator $\hat P_{\rm debt}$ nie wynika z dynamiki</h3>
+            <p>
+              Projekcja jest nieunitarna, nie występuje w hamiltonianie układu, a wartość asymetrii $\eta$ zostaje wpisana ręcznie zamiast wynikać z równania ruchu.
+            </p>
+          </article>
+
+          <article class="problem-item" data-category="teoretyczny">
+            <div class="problem-head">
+              <span class="problem-id">S4</span>
+              <span class="tag tag-teal">obserwacje</span>
+            </div>
+            <h3 class="problem-title">DESI DR2 nie wskazuje na $w &lt; -1$ dziś</h3>
+            <p>
+              W dopasowaniach DESI DR2 parametr równania stanu był mniejszy od $-1$ w przeszłości ($z \gtrsim 0.4$), natomiast dziś przekracza $-1$. W takim reżimie mechanizm BDE zwiększałby masę czarnych dziur zamiast ją zmniejszać.
+            </p>
+          </article>
+
+          <article class="problem-item" data-category="teoretyczny">
+            <div class="problem-head">
+              <span class="problem-id">S5</span>
+              <span class="tag tag-navy">założenie</span>
+            </div>
+            <h3 class="problem-title">Stałość długu a zerowa średnia</h3>
+            <p>
+              Dług transitywny nie może być jednocześnie stały i mieć średniej równej zero. Spełnienie warunku zerowej średniej wymaga naprzemiennych eonów spełniających relację $\eta_{i+1} = -\eta_i$.
+            </p>
+          </article>
+
+          <article class="problem-item" data-category="teoretyczny">
+            <div class="problem-head">
+              <span class="problem-id">S6</span>
+              <span class="tag tag-navy">fizyka cząstek</span>
+            </div>
+            <h3 class="problem-title">Sfalerony i zachowanie $B - L$</h3>
+            <p>
+              Powyżej temperatury około $130\text{ GeV}$ procesy sfaleronowe naruszają $B$ i $L$ oddzielnie, zachowując wyłącznie różnicę $B - L$. Po wystygnięciu zostaje $B = \tfrac{28}{79}(B - L)$.
+            </p>
+          </article>
+
+          <article class="problem-item" data-category="teoretyczny">
+            <div class="problem-head">
+              <span class="problem-id">S7</span>
+              <span class="tag tag-navy">stabilność</span>
+            </div>
+            <h3 class="problem-title">Problem ducha w polu fantomowym</h3>
+            <p>
+              Pole fantomowe ma ujemną energię kinetyczną. Obserwowane tło promieniowania gamma ogranicza skalę ważności takiej teorii efektywnej do około $3\text{ MeV}$ (Cline i in., 2004), daleko poniżej skali Plancka.
+            </p>
+          </article>
+
+          <article class="problem-item" data-category="niekrytyczny">
+            <div class="problem-head">
+              <span class="problem-id">S8</span>
+              <span class="tag tag-neutral">niekrytyczny</span>
+            </div>
+            <h3 class="problem-title">Ograniczenia wzoru BDE blisko nawrotu</h3>
+            <p>
+              Przybliżenie BDE pomija wpływ akrecji na otoczenie, choć blisko nawrotu promień czarnej dziury dochodzi do połowy promienia Hubble’a (Gao i in., 2008). Kwestia ta nie jest krytyczna dla cyklu ze względu na dominujące rozcieńczenie.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="korekty" aria-labelledby="korekty-tytul">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-number">Rozdział 2</span>
+          <h2 id="korekty-tytul">Rejestr korekt K1–K15</h2>
+          <p class="section-lead">
+            K1–K4 to pozycje znane z wersji v100 i sprawdzone ponownie. K5–K15 są nowe. Wartości z kolumny „Było w v100” zostały wycofane.
+          </p>
+        </div>
+
+        <div class="filter-bar" data-filter-group="korekty">
+          <div class="filter-tabs" role="group" aria-label="Filtruj korekty">
+            <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">Wszystkie (15)</button>
+            <button class="filter-btn" type="button" data-filter="v100" aria-pressed="false">Sprawdzone z v100 (K1–K4)</button>
+            <button class="filter-btn" type="button" data-filter="nowa" aria-pressed="false">Nowe w v101 (K5–K15)</button>
+          </div>
+          <label class="sr-only" for="szukaj-korekt">Szukaj w rejestrze korekt</label>
+          <input
+            class="filter-search"
+            id="szukaj-korekt"
+            type="search"
+            placeholder="Szukaj np. K6, LQC, DESI, Big Rip..."
+            data-filter-search="korekty"
+          >
+          <span class="filter-count" data-filter-count="korekty" aria-live="polite">Wyświetlono 15 z 15</span>
+        </div>
+
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th class="col-narrow" scope="col">Pozycja</th>
+                <th class="col-med" scope="col">Było w v100</th>
+                <th class="col-med" scope="col">Jest w v101</th>
+                <th class="col-wide" scope="col">Przyczyna korekty</th>
+              </tr>
+            </thead>
+            <tbody data-filter-target="korekty">
+              <tr data-category="v100">
+                <td><span class="table-id">K1</span><span class="table-sub">(A.5), (A.18), (A.28)</span></td>
+                <td>$\rho_c=\dfrac{3}{4\pi G\gamma^2\bar\mu^2}$, $4\pi G\gamma^2=4.731\times 10^{-12}$</td>
+                <td>$\rho_c=\dfrac{3}{8\pi G\gamma^2\Delta}=0.409\,\rho_{\rm Pl}=2.11\times 10^{96}$ kg/m³, $4\pi G\gamma^2=4.731\times 10^{-11}$</td>
+                <td>Wartość liczbowa była dobra, wzór nie. $\bar\mu^2$ zależy od $p$, więc nie dawał stałej, a czynnik $4\pi$ daje $0.82\,\rho_{\rm Pl}$.</td>
+              </tr>
+              <tr data-category="v100">
+                <td><span class="table-id">K2</span><span class="table-sub">(B.22)</span></td>
+                <td>$\hbar c^4=0.8546$ J·s², „błędna korekta $2.1\times 10^{9}$ yr”</td>
+                <td>$\hbar c^4=0.852$ J·m⁴/s³, wycofana wartość to $2.1\times 10^{93}$ lat</td>
+                <td>Zła jednostka i urwany wykładnik. Wynik $t_{\rm evap}=2.1\times 10^{94}$ lat zostaje.</td>
+              </tr>
+              <tr data-category="v100">
+                <td><span class="table-id">K3</span><span class="table-sub">(B.30), (F.6), (F.14)</span></td>
+                <td>$|\dot M/M|=1.5\times 10^{-25}$/rok, $\varepsilon$ bez definicji</td>
+                <td>$|\dot M/M|=6.1\times 10^{-25}$/rok, $\varepsilon=|1+w|/A=0.05$</td>
+                <td>Milcząco przyjęto $A=1$. Dla pola skalarnego $A=4$.</td>
+              </tr>
+              <tr data-category="v100">
+                <td><span class="table-id">K4</span><span class="table-sub">(E.30), (E.31)</span></td>
+                <td>$a_{\rm rh}/a_0=6.4\times 10^{-21}$, $f=1.3\times 10^{16}$ Hz (UV)</td>
+                <td>$a_{\rm rh}/a_0=7.8\times 10^{-23}$, $f\approx 5\times 10^{5}$ do $6\times 10^{7}$ Hz</td>
+                <td>Odwrócony ułamek z $g_s$ i zgubiony pierwiastek sześcienny. Fale powstają pod koniec inflacji, a nie przy $T_{\rm rh}$, więc dochodzi ekspansja między tymi chwilami.</td>
+              </tr>
+              <tr data-category="nowa">
+                <td><span class="table-id">K5</span><span class="table-sub">(C.33)–(C.36)</span></td>
+                <td>$\rho_0/\rho_c=1.647\times 10^{-123}$, $\delta=0.36\,t_{\rm Pl}$</td>
+                <td>$\rho_{\rm DE}/\rho_c=2.77\times 10^{-123}$, $\delta=9.7\times 10^{-44}$ s $=1.8\,t_{\rm Pl}$</td>
+                <td>Użyto wycofanej wartości $\rho_c$, a pierwiastek policzono dla $10^{-124}$ zamiast $10^{-123}$. Wynik $a_*/a_0\approx 10^{204}$ zostaje.</td>
+              </tr>
+              <tr data-category="nowa">
+                <td><span class="table-id">K6</span><span class="table-sub">(C.18), (C.25)</span></td>
+                <td>do Big Rip 48.4 Gyr, $\alpha$ w dwóch znaczeniach</td>
+                <td>do Big Rip 57.5 Gyr, wykładnik nazwano $s$</td>
+                <td>Pominięto udział materii ($\Omega_m=0.315$).</td>
+              </tr>
+              <tr data-category="nowa">
+                <td><span class="table-id">K7</span><span class="table-sub">(F.11)</span></td>
+                <td>$\dot a/a=2|\dot M|/M$</td>
+                <td>$\dot a/a=|\dot M|/M$, $\dot P/P=2|\dot M|/M$</td>
+                <td>Przy powolnej utracie masy zachodzi $aM=\text{const}$.</td>
+              </tr>
+              <tr data-category="nowa">
+                <td><span class="table-id">K8</span><span class="table-sub">T5</span></td>
+                <td>$dP/dt\sim 10^{-33}$, orbita się rozszerza</td>
+                <td>$+1.2\times 10^{-24}$ od BDE, $-9.3\times 10^{-4}$ od fal grawitacyjnych</td>
+                <td>$10^{-33}$ to $\dot M/M$ w $1/\text{s}$, a nie $dP/dt$. Orbita się zacieśnia (dla $10^9+10^9\,M_\odot$ i $P=1$ rok).</td>
+              </tr>
+              <tr data-category="nowa">
+                <td><span class="table-id">K9</span><span class="table-sub">(F.13)</span></td>
+                <td>$h_c\propto M_c^{5/3}f^{-7/6}$</td>
+                <td>tło: $h_c\propto f^{-2/3}$; jedno źródło: $|\tilde h|\propto M_c^{5/6}f^{-7/6}$</td>
+                <td>Połączono dwa różne wzory.</td>
+              </tr>
+              <tr data-category="nowa">
+                <td><span class="table-id">K10</span><span class="table-sub">(D.23)</span></td>
+                <td>$30.7/4.53=6.78&gt;1$, więc projekcja jest konieczna</td>
+                <td>$30.6/4.53=6.76$, wniosek wycofany</td>
+                <td>$-\log_2\eta$ to nie liczba bitów potrzebna do zapisania $\eta$, a rzut jej nie zmniejsza.</td>
+              </tr>
+              <tr data-category="nowa">
+                <td><span class="table-id">K11</span><span class="table-sub">(D.7)–(D.26)</span></td>
+                <td>$\operatorname{Tr}(\hat P\hat\rho_{\rm inf})\approx\eta$, brak normalizacji</td>
+                <td>$\operatorname{Tr}(\hat P\hat\rho_{\rm inf})=1$, $\operatorname{Tr}(\hat P\hat\rho)=\lambda$, stan po rzucie dzielony przez $\lambda$</td>
+                <td>$\lambda$ to prawdopodobieństwo, a $\eta$ stosunek liczby cząstek. Nic nie wskazuje, że są równe.</td>
+              </tr>
+              <tr data-category="nowa">
+                <td><span class="table-id">K12</span><span class="table-sub">(E.28)</span></td>
+                <td>$m_{\rm eff}=\sqrt{\alpha\beta V_0/M_{\rm Pl}^2}$</td>
+                <td>$m=M_{\rm GUT}^2/m_{\rm Pl}\approx 8.2\times 10^{12}$ GeV, założone dla osobnego inflatonu</td>
+                <td>$V$ jest sumą, więc pochodna mieszana znika. Nie ma też minimum, więc nie ma oscylacji ani rezonansu.</td>
+              </tr>
+              <tr data-category="nowa">
+                <td><span class="table-id">K13</span><span class="table-sub">Klasa I, T1</span></td>
+                <td>$w(z=1)=-1.35$ na poziomie $3.9\sigma$, $\Delta\chi^2=14.3$</td>
+                <td>$2.6\sigma$ dla $w_0=-0.45$, $w_a=-1.79$; $3.9\sigma$ dla $w_0=-0.727$, $w_a=-1.05$</td>
+                <td>Połączono liczby z dwóch dopasowań DR1. $\sigma$ mierzy odchylenie od $\Lambda$CDM, a nie samo $w&lt;-1$.</td>
+              </tr>
+              <tr data-category="nowa">
+                <td><span class="table-id">K14</span><span class="table-sub">Referencje 4 i 13</span></td>
+                <td>„Calmet, Hsu, Sebastianic”, PRD 52, 5743</td>
+                <td>Calmet, Casadio, Hsu, Kuipers, PRL 128, 111301; Rovelli, Smolin, NPB 442, 593</td>
+                <td>Pomylone nazwiska autorów, tytuł oraz czasopismo.</td>
+              </tr>
+              <tr data-category="nowa">
+                <td><span class="table-id">K15</span><span class="table-sub">Rysunki i skład</span></td>
+                <td>$w=-1$ jako linia w $(\varphi_1,\varphi_2)$; $H(t)$ się nasyca; rozsypane (C.33)–(C.36)</td>
+                <td>wykresy z obliczeń numerycznych, wzory złożone od nowa</td>
+                <td>$w=-1$ to warunek na prędkości, $\dot\varphi_1^2=\dot\varphi_2^2$. Po odbiciu $H$ wraca do zera.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="rownania" aria-labelledby="rownania-tytul">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-number">Rozdział 3</span>
+          <h2 id="rownania-tytul">Rdzeń matematyczny</h2>
+          <p class="section-lead">
+            Numeracja równań odpowiada wersji v100. Przyjęto parametr Immirziego $\gamma = 0.2375$ (Meissner, 2004), stałą Hubble’a $H_0 = 67.4\text{ km/s/Mpc}$ oraz $\Omega_m = 0.315$ (Planck, 2020a).
+          </p>
+        </div>
+
+        <div class="eq-group">
+          <h3 class="eq-group-head">3.1. Pętlowa kosmologia kwantowa (LQC)</h3>
+          <p class="eq-group-intro">
+            W schemacie $\bar\mu$ minimalne pole powierzchni wynosi $\Delta = 4\sqrt{3}\,\pi\gamma\,\ell_{\rm Pl}^2 = 5.17\,\ell_{\rm Pl}^2$ (Rovelli i Smolin, 1995; Ashtekar i Singh, 2011).
+          </p>
+          <div class="eq-block">
+            <div class="eq-row">
+              <span class="eq-num">(A.35)</span>
+              <span class="eq-body">$$H^2 = \frac{8\pi G}{3}\,\rho\left(1 - \frac{\rho}{\rho_c}\right)$$</span>
+            </div>
+            <div class="eq-row">
+              <span class="eq-num">(A.36)</span>
+              <span class="eq-body">$$\dot H = -4\pi G\,(\rho + p)\left(1 - \frac{2\rho}{\rho_c}\right)$$</span>
+              <span class="eq-note"><span class="tag tag-brick">nowe</span></span>
+            </div>
+            <div class="eq-row">
+              <span class="eq-num">(A.28)</span>
+              <span class="eq-body">$$\rho_c = \frac{3}{8\pi G\gamma^2\Delta} = \frac{\sqrt{3}}{32\pi^2\gamma^3}\,\rho_{\rm Pl} = 0.409\,\rho_{\rm Pl} = 2.11\times 10^{96}\text{ kg/m}^3$$</span>
+              <span class="eq-note"><span class="tag tag-brick">K1</span></span>
+            </div>
+            <div class="eq-row">
+              <span class="eq-num">(A.41)</span>
+              <span class="eq-body">$$\rho = \frac{\rho_c}{1+x^2},\quad H = \frac{2x}{3(1+w)\,\tau\,(1+x^2)},\quad x = \frac{t}{\tau},\quad \tau = \frac{1}{|1+w|\sqrt{6\pi G\rho_c}}$$</span>
+              <span class="eq-note"><span class="tag tag-brick">nowe</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="eq-group">
+          <h3 class="eq-group-head">3.2. Czarne dziury: parowanie i akrecja BDE</h3>
+          <p class="eq-group-intro">
+            Czas parowania Hawkinga dla supermasywnej czarnej dziury $M_0 = 10^9\,M_\odot$ oraz tempo zmiany masy wskutek akrecji ciemnej energii (dla pola skalarnego $A = 4$).
+          </p>
+          <div class="eq-block">
+            <div class="eq-row">
+              <span class="eq-num">(B.14)</span>
+              <span class="eq-body">$$t_{\rm evap} = \frac{5120\,\pi G^2 M_0^3}{\hbar c^4} = 2.1\times 10^{94}\text{ lat}$$</span>
+              <span class="eq-note"><span class="tag tag-brick">K2</span></span>
+            </div>
+            <div class="eq-row">
+              <span class="eq-num">(B.25)</span>
+              <span class="eq-body">$$\dot M = \frac{4\pi A\,G^2 M^2}{c^3}\,\rho\,(1 + w)$$</span>
+              <span class="eq-note"><span class="tag tag-brick">K3</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="eq-group">
+          <h3 class="eq-group-head">3.3. Pole quintom i czas do Big Rip</h3>
+          <p class="eq-group-intro">
+            Połączenie pola kanonicznego $\varphi_1$ i pola fantomowego $\varphi_2$ z potencjałem sumy wykładniczej. Przy $w = -1.2$ i $\Omega_m = 0.315$ czas do osobliwości Big Rip wynosi $t_{\rm rip} - t_0 = 57.5\text{ Gyr}$.
+          </p>
+          <div class="eq-block">
+            <div class="eq-row">
+              <span class="eq-num">(C.1)</span>
+              <span class="eq-body">$$\mathcal L = \tfrac{1}{2}(\partial\varphi_1)^2 - \tfrac{1}{2}(\partial\varphi_2)^2 - V,\qquad V = V_1 e^{-\alpha\varphi_1/M_{\rm Pl}} + V_2 e^{\beta\varphi_2/M_{\rm Pl}}$$</span>
+            </div>
+            <div class="eq-row">
+              <span class="eq-num">(C.2)</span>
+              <span class="eq-body">$$w = \frac{\dot\varphi_1^2 - \dot\varphi_2^2 - 2V}{\dot\varphi_1^2 - \dot\varphi_2^2 + 2V}$$</span>
+              <span class="eq-note"><span class="tag tag-brick">K15</span></span>
+            </div>
+            <div class="eq-row">
+              <span class="eq-num">(C.25)</span>
+              <span class="eq-body">$$t_{\rm rip} - t_0 = 57.5\text{ Gyr} \quad (\text{dla } w = -1.2,\ \Omega_m = 0.315)$$</span>
+              <span class="eq-note"><span class="tag tag-brick">K6</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="eq-group">
+          <h3 class="eq-group-head">3.4. Operator długu transitywnego i proponowana barionogeneza</h3>
+          <p class="eq-group-intro">
+            Znormalizowany operator z wersji v101 oraz wyrażenie na asymetrię barionową w proponowanym kierunku rozwoju (rozdział 6.1), w którym dług przenosi jednorodne pole skalarne zamiast barionów.
+          </p>
+          <div class="eq-block">
+            <div class="eq-row">
+              <span class="eq-num">(D.26)</span>
+              <span class="eq-body">$$\hat\rho_{i+1} = \frac{\hat C\,\hat P_{\rm debt}\,\hat\rho_i\,\hat P_{\rm debt}\,\hat C^{-1}}{\operatorname{Tr}(\hat P_{\rm debt}\,\hat\rho_i)}$$</span>
+              <span class="eq-note"><span class="tag tag-brick">K11</span></span>
+            </div>
+            <div class="eq-row">
+              <span class="eq-num">(6.1)</span>
+              <span class="eq-body">$$\frac{n_{B-L}}{s} \simeq \frac{15\,g_b}{4\pi^2 g_*}\,\frac{\dot\varphi}{M_* T_D}$$</span>
+              <span class="eq-note"><span class="tag tag-teal">kierunek</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="ryciny" aria-labelledby="ryciny-tytul">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-number">Wykresy i schematy</span>
+          <h2 id="ryciny-tytul">Ryciny numeryczne</h2>
+          <p class="section-lead">
+            Wszystkie cztery ryciny w formacie wektorowym SVG zostały wygenerowane przez skrypt <code>obliczenia.py</code>. Kliknij dowolną rycinę lub przycisk powiększenia, aby otworzyć ją w pełnym rozmiarze.
+          </p>
+        </div>
+
+        <div class="figure-grid">
+          <figure class="figure-plate figure-plate-wide">
+            <div class="figure-frame">
+              <img
+                src="assets/rysunki/rys1_w_od_a.svg"
+                alt="Równanie stanu ciemnej energii w funkcji czynnika skali"
+                loading="lazy"
+              >
+              <button
+                class="figure-zoom-btn"
+                type="button"
+                data-lightbox-src="assets/rysunki/rys1_w_od_a.svg"
+                data-lightbox-title="Rys. 1. Równanie stanu ciemnej energii"
+                data-lightbox-caption="Granatowe pasmo obejmuje najlepsze dopasowania w0wa dla trzech zbiorów supernowych (linia: DES po nowej kalibracji), bez niepewności. Zielona krzywa to rozwiązanie numeryczne dla α = 1, β = √0.6, f = 0.15 (rozdz. 3.3). Nie jest dopasowana do danych."
+              >
+                Powiększ rycinę
+              </button>
+            </div>
+            <figcaption class="figure-caption">
+              <strong>Rys. 1.</strong> Równanie stanu ciemnej energii. Granatowe pasmo obejmuje najlepsze dopasowania $w_0w_a$ dla trzech zbiorów supernowych (linia: DES po nowej kalibracji), bez niepewności. Zielona krzywa to rozwiązanie numeryczne dla $\alpha = 1$, $\beta = \sqrt{0.6}$, $f = 0.15$ (rozdz. 3.3). Nie jest dopasowana do danych.
+            </figcaption>
+          </figure>
+
+          <figure class="figure-plate figure-plate-wide">
+            <div class="figure-frame">
+              <img
+                src="assets/rysunki/rys2_lqc.svg"
+                alt="Gęstość energii i tempo ekspansji Hubble'a w pętlowej kosmologii kwantowej LQC"
+                loading="lazy"
+              >
+              <button
+                class="figure-zoom-btn"
+                type="button"
+                data-lightbox-src="assets/rysunki/rys2_lqc.svg"
+                data-lightbox-title="Rys. 2. Gęstość i tempo ekspansji w LQC"
+                data-lightbox-caption="Po lewej odbicie z kurczenia do ekspansji. W środku nawrót z ekspansji do kurczenia przy stałym w = −1.2, z równania (A.41). Po prawej to samo dla pola fantomowego z rozdz. 3.3, z całkowania numerycznego: po nawrocie nie ma długiego kurczenia, tylko oscylacje szybsze niż czas Plancka. Równania efektywne tracą tam ważność, więc dalszy los takiego Wszechświata jest nieznany."
+              >
+                Powiększ rycinę
+              </button>
+            </div>
+            <figcaption class="figure-caption">
+              <strong>Rys. 2.</strong> Gęstość i tempo ekspansji w LQC. Po lewej odbicie z kurczenia do ekspansji. W środku nawrót z ekspansji do kurczenia przy stałym $w = -1.2$, z (A.41). Po prawej to samo dla pola fantomowego z rozdz. 3.3, z całkowania numerycznego: po nawrocie nie ma długiego kurczenia, tylko oscylacje szybsze niż czas Plancka. Równania efektywne tracą tam ważność, więc dalszy los takiego Wszechświata jest nieznany.
+            </figcaption>
+          </figure>
+
+          <figure class="figure-plate">
+            <div class="figure-frame">
+              <img
+                src="assets/rysunki/rys3_gw.svg"
+                alt="Dzisiejsza częstotliwość fal grawitacyjnych z podgrzewania na tle pasm detektorów"
+                loading="lazy"
+              >
+              <button
+                class="figure-zoom-btn"
+                type="button"
+                data-lightbox-src="assets/rysunki/rys3_gw.svg"
+                data-lightbox-title="Rys. 3. Dzisiejsza częstotliwość fal grawitacyjnych z podgrzewania"
+                data-lightbox-caption="Dzisiejsza częstotliwość fal grawitacyjnych z podgrzewania i przybliżone pasma detektorów. Zielony zakres odpowiada temperaturze podgrzewania Trh od 10^9 GeV do natychmiastowego podgrzania."
+              >
+                Powiększ rycinę
+              </button>
+            </div>
+            <figcaption class="figure-caption">
+              <strong>Rys. 3.</strong> Dzisiejsza częstotliwość fal grawitacyjnych z podgrzewania i przybliżone pasma detektorów. Zielony zakres: $T_{\rm rh}$ od $10^9$ GeV do natychmiastowego podgrzania.
+            </figcaption>
+          </figure>
+
+          <figure class="figure-plate">
+            <div class="figure-frame">
+              <img
+                src="assets/rysunki/rys4_cykl.svg"
+                alt="Schemat cyklu w wersji v100 oraz w dwóch proponowanych wariantach rozwoju"
+                loading="lazy"
+              >
+              <button
+                class="figure-zoom-btn"
+                type="button"
+                data-lightbox-src="assets/rysunki/rys4_cykl.svg"
+                data-lightbox-title="Rys. 4. Schemat cyklu w v100 i dwóch wariantach"
+                data-lightbox-caption="Schemat cyklu w v100 i w dwóch proponowanych wariantach. Oba wymagają jeszcze mechanizmów z ostatniego wiersza tabeli. Rysunek poglądowy, bez skali."
+              >
+                Powiększ rycinę
+              </button>
+            </div>
+            <figcaption class="figure-caption">
+              <strong>Rys. 4.</strong> Schemat cyklu w v100 i w dwóch proponowanych wariantach. Oba wymagają jeszcze mechanizmów z ostatniego wiersza tabeli. Rysunek poglądowy, bez skali.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="kierunek" aria-labelledby="kierunek-tytul">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-number">Rozdział 6</span>
+          <h2 id="kierunek-tytul">Proponowany kierunek rozwoju i testy</h2>
+          <p class="section-lead">
+            Dwie decyzje architektoniczne, które pozwalają ominąć krytyczne problemy S1 i S2, oraz kolejność dalszych prac obliczeniowych.
+          </p>
+        </div>
+
+        <div class="variant-grid">
+          <div class="variant-col">
+            <h3>Wariant A: nawrót i odbicie LQC</h3>
+            <dl>
+              <dt>Zakończenie eonu</dt>
+              <dd>Nawrót przy gęstości krytycznej $\rho_c$ i przejście w fazę kurczenia.</dd>
+              <dt>Szum kwantowy pola</dt>
+              <dd>Około $1.3\,M_{\rm Pl}$ w obszarze nawrotu.</dd>
+              <dt>Główna przeszkoda</dt>
+              <dd>Oscylacje szybsze niż czas Plancka i utrata ważności równań efektywnych (problem S1).</dd>
+            </dl>
+          </div>
+
+          <div class="variant-col variant-col-recommended">
+            <h3>Wariant B: rozpad pola fantomowego</h3>
+            <dl>
+              <dt>Zakończenie eonu</dt>
+              <dd>Rozpad pola fantomowego na gorącą plazmę, np. przy skali energii $(10^{16}\text{ GeV})^4$.</dd>
+              <dt>Skala ekspansji i szumu</dt>
+              <dd>Objętość rośnie około $10^{553}$ razy; szum pola wynosi około $5\times 10^{12}\text{ GeV}$.</dd>
+              <dt>Nośnik długu (decyzja 1)</dt>
+              <dd>Jednorodne pole skalarne $\varphi$ ze sprzężeniem $(\partial_\mu\varphi)J^\mu_{B-L}/M_*$ zamiast barionów: nie rozcieńcza się przez ekspansję, a asymetria powstaje na nowo w każdym eonie.</dd>
+            </dl>
+          </div>
+        </div>
+
+        <div class="note-callout">
+          <strong>Status testów obserwacyjnych (rozdz. 4):</strong> testy <strong>T1</strong> oraz <strong>T3</strong> dotyczące przebiegu $w(z)$ zostają jako testy założeń (dane 5-letnie DESI oraz misja Euclid w 2027 r.). Testy <strong>T2</strong> (PTA), <strong>T4</strong> (masy supermasywnych czarnych dziur) oraz <strong>T5</strong> ($dP/dt &gt; 0$) zostały wycofane.
+        </div>
+
+        <ol class="roadmap-steps">
+          <li>
+            <strong>Funkcja przejścia:</strong> wyprowadzić jawną postać odwzorowania $\varphi_{i+1} = F(\varphi_i)$ między kolejnymi eonami.
+          </li>
+          <li>
+            <strong>Dopasowanie do danych:</strong> dopasować parametry potencjału $(\alpha, \beta, f)$ do danych DESI DR2.
+          </li>
+          <li>
+            <strong>Rozpad i podgrzewanie:</strong> zbudować spójny mechanizm rozpadu pola na plazmę wraz z rozwiązaniem problemu ducha (S7).
+          </li>
+          <li>
+            <strong>Predykcja izokrzywizny barionowej:</strong> wyliczyć amplitudę perturbacji i porównać z ograniczeniem obserwacyjnym $S_B \lesssim 5\times 10^{-5}$ (Planck, 2020b).
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="autor" aria-labelledby="autor-tytul">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-number">Informacje o dokumencie</span>
+          <h2 id="autor-tytul">Autor i źródła</h2>
+          <p class="section-lead">
+            Podsumowanie danych bibliograficznych dokumentu źródłowego bez dopisywania niepotwierdzonych informacji.
+          </p>
+        </div>
+
+        <div class="author-grid">
+          <div class="prose">
+            <p>
+              Autorem modelu kosmologicznego <strong>IDCE v101</strong> (<em>Information-Driven Cyclic Evolution</em>) jest <strong>Tymoteusz Nogal</strong>. Niniejsza witryna prezentuje zweryfikowane treści z kompendium <code>idce_v101.html</code>, opracowanego na podstawie wcześniejszej wersji v100.
+            </p>
+            <p>
+              W plikach źródłowych projektu nie podano adresu e-mail, linków kontaktowych ani biogramu autora. Wszystkie równania, klasy twierdzeń, korekty K1–K15, problemy otwarte S1–S8 oraz cztery ryciny SVG pochodzą bezpośrednio z repozytorium <code>IDCE_v101_zrodla</code>.
+            </p>
+          </div>
+
+          <dl class="author-facts">
+            <div>
+              <dt>Autor modelu</dt>
+              <dd>Tymoteusz Nogal</dd>
+            </div>
+            <div>
+              <dt>Tytuł dokumentu</dt>
+              <dd>IDCE v101: Ewolucja Cykliczna Napędzana Informacją</dd>
+            </div>
+            <div>
+              <dt>Podstawa i data</dt>
+              <dd>IDCE v100; 22 grudnia 2026</dd>
+            </div>
+            <div>
+              <dt>Pliki źródłowe</dt>
+              <dd><code>idce_v101.html</code>, <code>obliczenia.py</code>, <code>zbuduj_pdf.py</code>, <code>rysunki/*.svg</code></dd>
+            </div>
+          </dl>
+        </div>
+
+        <h3 class="section-subhead">Wybrane odniesienia z bibliografii kompendium</h3>
+        <ol class="ref-list">
+          <li>Ashtekar, A., Singh, P. (2011). <em>Loop quantum cosmology: a status report</em>.</li>
+          <li>Calmet, X., Casadio, R., Hsu, S. D. H., Kuipers, F. (2022). PRL 128, 111301 (korekta K14).</li>
+          <li>Cline, J. M., Jeon, S., Moore, G. D. (2004). Ograniczenie pola fantomowego z tła gamma (S7).</li>
+          <li>DESI Collaboration (2025). Wyniki DR2 wraz z CMB i supernowymi (Klasa I, S4).</li>
+          <li>Gao, C., Chen, X., Faraoni, V., Shen, Y.-G. (2008). Akrecja BDE i promień czarnej dziury (S8).</li>
+          <li>Meissner, K. A. (2004). Parametr Immirziego $\gamma = 0.2375$.</li>
+          <li>Planck Collaboration (2020a, 2020b). $H_0 = 67.4$ km/s/Mpc, $\Omega_m = 0.315$, $S_B \lesssim 5\times 10^{-5}$.</li>
+          <li>Popovic i in. (2026). Rekalibracja supernowych DES: odchylenie $3.2\sigma$ (Klasa I).</li>
+          <li>Rovelli, C., Smolin, L. (1995). NPB 442, 593: widmo pola powierzchni $\Delta$ (korekta K14).</li>
+          <li>Sami, M., Singh, P., Tsujikawa, S. (2006). Nawrót zamiast odbicia dla $w &lt; -1$ w LQC (S1).</li>
+          <li>Tolman, R. C. (1934). Problem wzrostu entropii w kosmologii cyklicznej.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-title">IDCE v101</p>
+        <p>
+          Autor: Tymoteusz Nogal. Kompendium poprawione modelu Ewolucji Cyklicznej Napędzanej Informacją (22 grudnia 2026).
+        </p>
+      </div>
+
+      <div>
+        <p class="footer-title">Nawigacja</p>
+        <ul class="footer-links">
+          <li><a href="#idea">Idea i 4 kroki</a></li>
+          <li><a href="#klasy">Klasy twierdzeń I–III</a></li>
+          <li><a href="#problemy">Problemy otwarte S1–S8</a></li>
+          <li><a href="#korekty">Rejestr korekt K1–K15</a></li>
+          <li><a href="#rownania">Rdzeń matematyczny</a></li>
+          <li><a href="#ryciny">Ryciny numeryczne</a></li>
+          <li><a href="#kierunek">Kierunek rozwoju</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer-title">Publikacja na GitHub Pages</p>
+        <p>
+          Statyczna wersja serwisu przygotowana do wdrożenia na GitHub Pages z lokalnymi zasobami KaTeX i rycinami SVG oraz ścieżkami względnymi. Instrukcja publikacji znajduje się w pliku <code>README_GITHUB_PAGES.md</code>.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-tytul">
+    <div class="lightbox-head">
+      <h2 class="lightbox-title" id="lightbox-tytul">Podgląd ryciny</h2>
+      <button class="lightbox-close" type="button" aria-label="Zamknij podgląd ryciny">Zamknij</button>
+    </div>
+    <div class="lightbox-media">
+      <img id="lightbox-img" alt="">
+    </div>
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </dialog>
+
+  <script defer src="assets/katex/katex.min.js"></script>
+  <script defer src="assets/katex/auto-render.min.js"></script>
+  <script defer src="app.js"></script>
+</body>
+</html>

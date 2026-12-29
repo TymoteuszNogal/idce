@@ -1,0 +1,106 @@
+/* IDCE v101 — Design Tokens
+ * Single source of truth for colour, typography, spacing, layout and motion.
+ * Palette harmonized with the Matplotlib SVG figures in assets/rysunki/:
+ *   #1f3b63 (granat), #b3402e (cegla), #1d7a72 (ziel), #eef2f6 (szron).
+ */
+
+:root {
+  /* Surfaces — warm archival monograph paper paired with crisp figure plates */
+  --surface-paper: #f6f4ef;
+  --surface-paper-warm: #efeae1;
+  --surface-tint: #eef2f6;
+  --surface-plate: #ffffff;
+  --surface-header: rgba(246, 244, 239, 0.94);
+  --surface-code: #ebe7de;
+  --surface-backdrop: rgba(17, 28, 46, 0.78);
+  --surface-transparent: transparent;
+
+  /* Ink & text hierarchy */
+  --ink-display: #111c2e;
+  --ink-body: #1c2430;
+  --ink-muted: #4b5563;
+  --ink-subtle: #5b6675;
+  --ink-inverse: #ffffff;
+
+  /* Brand & scientific accents (harmonized with SVG figures) */
+  --accent-navy: #1f3b63;
+  --accent-navy-deep: #152844;
+  --accent-navy-soft: #e6ecf3;
+  --accent-brick: #a63d2c;
+  --accent-brick-svg: #b3402e;
+  --accent-brick-soft: #f7eae7;
+  --accent-teal: #1d7a72;
+  --accent-teal-soft: #e6f2f0;
+
+  /* Borders & hairlines */
+  --rule-hairline: #d4cfc4;
+  --rule-cool: #ccd6e1;
+  --rule-strong: #9aa7b8;
+  --rule-navy: #1f3b63;
+
+  /* Typography — zero external requests, crisp Polish diacritics everywhere */
+  --font-display: "Palatino Linotype", "Book Antiqua", Palatino, "Liberation Serif", Georgia, serif;
+  --font-serif: "Palatino Linotype", "Book Antiqua", Palatino, "Liberation Serif", Georgia, serif;
+  --font-sans: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Cascadia Code", "Consolas", "Liberation Mono", ui-monospace, monospace;
+
+  /* Fluid type scale */
+  --text-xs: 0.78rem;
+  --text-sm: 0.875rem;
+  --text-base: 1.02rem;
+  --text-md: 1.125rem;
+  --text-lg: clamp(1.18rem, 1.4vw, 1.32rem);
+  --text-h3: clamp(1.15rem, 1.5vw, 1.3rem);
+  --text-h2: clamp(1.55rem, 2.5vw, 2.1rem);
+  --text-h1: clamp(2.05rem, 3.8vw, 3.15rem);
+
+  /* Leading */
+  --leading-tight: 1.12;
+  --leading-snug: 1.24;
+  --leading-normal: 1.52;
+  --leading-relaxed: 1.66;
+
+  /* Layout & measure */
+  --container-max: 1180px;
+  --measure-prose: 68ch;
+  --header-height: 4rem;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-section: clamp(3rem, 6vw, 4.75rem);
+  --space-container-x: clamp(1.25rem, 4vw, 2.5rem);
+  --space-hero-top: clamp(2.25rem, 5vh, 3.75rem);
+  --space-hero-bottom: clamp(2rem, 4.5vh, 3.25rem);
+  --space-col-gap: clamp(1.75rem, 3.5vw, 2.5rem);
+  --space-tag-y: 0.14rem;
+
+  /* Radii — restrained academic geometry */
+  --radius-none: 0;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+
+  /* Shadows — minimal, paper-like */
+  --shadow-plate: 0 1px 2px rgba(17, 28, 46, 0.05), 0 8px 24px rgba(17, 28, 46, 0.04);
+  --shadow-dialog: 0 24px 64px rgba(17, 28, 46, 0.28);
+
+  /* Motion */
+  --dur-fast: 140ms;
+  --dur-med: 220ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Layering */
+  --z-base: 1;
+  --z-header: 40;
+  --z-skip: 100;
+}
