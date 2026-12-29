@@ -1,6 +1,6 @@
-# Publikacja strony IDCE v101 na GitHub Pages
+# Publikacja strony IDCE v106 na GitHub Pages
 
-Ten katalog (`site/`) zawiera gotową, statyczną stronę modelu kosmologicznego **IDCE v101** autorstwa **Tymoteusza Nogala**. Wszystkie zasoby (style, skrypt, ryciny SVG oraz lokalna kopia KaTeX wraz z fontami) są osadzone lokalnie i korzystają wyłącznie ze ścieżek względnych. Strona działa zarówno na domenie `https://<użytkownik>.github.io/<repozytorium>/`, jak i w lokalnym podglądzie bez dostępu do sieci.
+Ten katalog (`site/`) zawiera gotową, statyczną stronę projektu kosmologicznego **IDCE v106** (*Information-Driven Cyclic Evolution*) autorstwa **Tymoteusza Nogala**. Wszystkie zasoby (style, skrypt, ryciny SVG v101–v106, lokalna kopia KaTeX wraz z fontami oraz pliki PDF w katalogu `pdf/`) są osadzone lokalnie i korzystają wyłącznie ze ścieżek względnych. Strona działa zarówno na domenie `https://tymeeekkkk.github.io/idce/`, jak i w lokalnym podglądzie bez dostępu do sieci.
 
 Plik `.nojekyll` wyłącza przetwarzanie przez Jekylla, dzięki czemu wszystkie pliki i katalogi są serwowane bez zmian.
 

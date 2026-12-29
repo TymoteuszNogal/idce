@@ -135,6 +135,17 @@
         lightboxTitle.textContent = title;
         lightboxCaption.textContent = caption;
 
+        if (typeof window.renderMathInElement === 'function') {
+          window.renderMathInElement(lightboxCaption, {
+            delimiters: [
+              { left: '$$', right: '$$', display: true },
+              { left: '$', right: '$', display: false }
+            ],
+            throwOnError: false,
+            strict: 'ignore'
+          });
+        }
+
         if (typeof lightbox.showModal === 'function') {
           lightbox.showModal();
         }
