@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>IDCE v106: O czym jest projekt, Twierdzenia I–VI i Monografia | Tymoteusz Nogal</title>
-  <meta name="description" content="IDCE (Information-Driven Cyclic Evolution): otwarty projekt badawczy w kosmologii cyklicznej autorstwa Tymoteusza Nogala. Cel projektu, droga od v100 do v106, sześć twierdzeń (I–VI), symulacja sieciowa 2D FFT, ściśle podświetlny model KGB n_G=2, uczciwy rejestr sukcesów i porażek oraz pliki PDF do pobrania.">
+  <title>IDCE: Ewolucja Cykliczna Napędzana Informacją | Tymoteusz Nogal</title>
+  <meta name="description" content="IDCE (Information-Driven Cyclic Evolution): otwarty projekt badawczy w kosmologii cyklicznej autorstwa Tymoteusza Nogala. O czym jest projekt, co chcemy osiągnąć, sześć twierdzeń (I–VI), symulacja sieciowa 2D FFT, ściśle podświetlny model KGB n_G=2, model UV clockwork i pełna monografia PDF.">
   <meta name="author" content="Tymoteusz Nogal">
-  <meta property="og:title" content="IDCE v106: Czy Wszechświat pamięta swój poprzedni cykl?">
-  <meta property="og:description" content="Otwarty projekt kosmologii cyklicznej: od hipotezy v100 do Twierdzeń I–VI, sieci 2D FFT i pierwszego ściśle podświetlnego modelu KGB bijącego ΛCDM.">
+  <meta property="og:title" content="IDCE: Czy Wszechświat pamięta swój poprzedni cykl?">
+  <meta property="og:description" content="Otwarty projekt kosmologii cyklicznej: fizyczna motywacja, sześć ścisłych twierdzeń (I–VI), symulacja sieciowa 2D FFT, ściśle podświetlny model KGB bijący ΛCDM oraz pełna monografia naukowa PDF.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pl_PL">
   <link rel="stylesheet" href="assets/katex/katex.min.css">
@@ -20,9 +20,8 @@
 
   <header class="site-header" id="gora">
     <div class="container header-inner">
-      <a class="brand" href="#gora" aria-label="IDCE v106, strona główna">
+      <a class="brand" href="#gora" aria-label="IDCE, strona główna">
         <span>IDCE</span>
-        <span class="brand-version">v106</span>
       </a>
 
       <button
@@ -37,12 +36,12 @@
 
       <nav class="site-nav" id="glowna-nawigacja" aria-label="Nawigacja po sekcjach">
         <a href="#o-projekcie">O projekcie</a>
-        <a href="#droga">Droga</a>
+        <a href="#architektura">Architektura</a>
         <a href="#twierdzenia">Twierdzenia</a>
         <a href="#symulacje">Sieć 2D i EFT</a>
         <a href="#status">Uczciwy status</a>
         <a href="#ryciny">Ryciny</a>
-        <a href="#pobierz">Pobierz</a>
+        <a href="#pobierz">Monografia PDF</a>
       </nav>
     </div>
   </header>
@@ -54,7 +53,7 @@
         <div class="hero-main">
           <h1 class="hero-title" id="hero-tytul">Czy Wszechświat pamięta swój poprzedni cykl?</h1>
           <p class="hero-subtitle">
-            <strong>IDCE</strong> (<em>Information-Driven Cyclic Evolution</em>) to otwarty projekt badawczy w kosmologii teoretycznej. Sprawdzamy, czy pole skalarne może przenieść informację o asymetrii materii i antymaterii między kolejnymi eonami — i robimy to tak, jak powinna działać nauka: pokazując równie głośno to, co działa, jak i to, co sami obaliliśmy.
+            <strong>IDCE</strong> (<em>Information-Driven Cyclic Evolution</em>) to otwarty projekt badawczy w kosmologii teoretycznej. Badamy, czy jednorodne pole skalarne może przenieść informację o asymetrii materii i antymaterii między kolejnymi eonami — zastępując luźne hipotezy policzalnymi równaniami, które dadzą się przetestować i obalić obserwacjami.
           </p>
 
           <dl class="hero-meta">
@@ -63,19 +62,19 @@
               <dd>Tymoteusz Nogal</dd>
             </div>
             <div class="hero-meta-item">
-              <dt>Aktualna edycja</dt>
-              <dd>IDCE v106 (od v100)</dd>
+              <dt>Dyscyplina</dt>
+              <dd>Kosmologia teoretyczna i fizyka cząstek</dd>
             </div>
             <div class="hero-meta-item">
-              <dt>Aktualizacja</dt>
-              <dd>29 grudnia 2026</dd>
+              <dt>Publikacja</dt>
+              <dd>Monografia naukowa (grudzień 2026)</dd>
             </div>
           </dl>
 
           <div class="btn-group">
             <a class="btn btn-primary" href="#o-projekcie">O czym jest projekt</a>
             <a class="btn btn-secondary" href="#twierdzenia">6 twierdzeń (I–VI)</a>
-            <a class="btn btn-secondary" href="#pobierz">Pobierz PDF-y</a>
+            <a class="btn btn-secondary" href="#pobierz">Pobierz monografię PDF</a>
           </div>
         </div>
 
@@ -83,16 +82,16 @@
           <h2 class="status-ledger-title" id="stan-tytul">Manifest uczciwości naukowej</h2>
           <ul class="status-ledger-list">
             <li>
-              <strong>Po co to robimy:</strong> chcemy zastąpić luźną hipotezę o „wiecznym cyklu” spójnymi, policzalnymi równaniami, które dadzą się obalić obserwacjami w latach 2027–2040.
+              <strong>Po co to robimy:</strong> chcemy zrozumieć, czy cykliczny Wszechświat może rozwiązać zagadkę przewagi materii nad antymaterią oraz problem wzrostu entropii bez łamania znanych praw fizyki.
             </li>
             <li>
-              <strong>Co zadziałało (v105–v106):</strong> sześć udowodnionych twierdzeń (Tw. I–VI), pierwsza symulacja sieciowa 2D FFT oraz ściśle podświetlny model KGB $n_G = 2$ wygrywający z $\Lambda$CDM ($\chi^2 = 11.27$ vs $15.14$).
+              <strong>Co udało się udowodnić:</strong> sześć ścisłych twierdzeń (Tw. I–VI), symulacja sieciowa 2D FFT z rzeczywistymi ścianami domenowymi oraz ściśle podświetlny model KGB $n_G = 2$ wygrywający z $\Lambda$CDM ($\chi^2 = 11.27$ vs $15.14$).
             </li>
             <li>
-              <strong>Co obaliliśmy po drodze:</strong> odrzuciliśmy własne pomysły z v100–v104 — nawrót LQC jako odbicie, przenoszenie barionów przez ekspansję, czysty quintom ($0/790$ przejść przez $w = -1$) i jednoskalowe EFT w oknie ET × CMB-S4.
+              <strong>Jakie hipotezy odrzucamy:</strong> otwarcie pokazujemy ślepe uliczki fizyczne — nawrót LQC dla pola fantomowego, bariony jako nośnik pamięci, duchy lorentzowskie, czysty quintom ($0/790$ przejść przez $w = -1$) i jednoskalowe EFT w oknie ET × CMB-S4.
             </li>
             <li>
-              <strong>Czego jeszcze nie mamy:</strong> symulacji sieciowej 3D, pełnych łańcuchów MCMC i połączenia dzisiejszego modelu KGB ($2.46\text{ meV}$) z przyszłą skalą rozpadu $E_{\rm dec}$.
+              <strong>Czego jeszcze nie mamy:</strong> symulacji sieciowej 3D, pełnych łańcuchów MCMC z supernowymi oraz płynnego połączenia dzisiejszego modelu KGB ($2.46\text{ meV}$) z przyszłą skalą rozpadu $E_{\rm dec}$.
             </li>
           </ul>
         </aside>
@@ -115,7 +114,7 @@
             <span class="puzzle-label">Zagadka 1 · Materia</span>
             <h3>Dlaczego w ogóle istniejemy?</h3>
             <p>
-              W młodym Wszechświecie materia i antymateria powinny się niemal całkowicie anihilować w promieniowanie. Została jednak maleńka nadwyżka: zaledwie około 6 barionów na 10 miliardów fotonów ($\eta_B \approx 6.1\times 10^{-10}$). Skąd wzięła się ta asymetria — i czy musi powstawać zupełnie przypadkowo?
+              W młodym Wszechświecie materia i antymateria powinny się niemal całkowicie anihilować w promieniowanie. Została jednak maleńka nadwyżka: zaledwie około 6 barionów na 10 miliardów fotonów ($\eta_B \approx 6.1\times 10^{-10}$). Skąd wzięła się ta asymetria — i czy może wynikać z dynamiki poprzedniego eonu?
             </p>
           </article>
 
@@ -123,7 +122,7 @@
             <span class="puzzle-label">Zagadka 2 · Entropia</span>
             <h3>Dlaczego cykl nie gaśnie?</h3>
             <p>
-              Już w 1934 r. Richard Tolman zauważył, że w zwykłym cyklicznym Wszechświecie entropia rośnie z każdym odbiciem. Po kilku cyklach kosmos stałby się chaotyczny i coraz dłuższy. Aby cykl mógł trwać, nowy eon musi zaczynać się „na czysto”, ale bez łamania praw fizyki.
+              Już w 1934 r. Richard Tolman zauważył, że w zwykłym cyklicznym Wszechświecie entropia rośnie z każdym odbiciem. Po kilku cyklach kosmos stałby się chaotyczny i coraz dłuższy. Aby cykl mógł trwać, nowy eon musi zaczynać się „na czysto”, ale bez łamania zasad termodynamiki.
             </p>
           </article>
 
@@ -131,7 +130,7 @@
             <span class="puzzle-label">Hipoteza IDCE · „Dług transitywny”</span>
             <h3>Niech pamięta pole, nie cząstki</h3>
             <p>
-              W v100 liczyliśmy na to, że przetrwają same bariony — to nie działa, bo ekspansja rozcieńcza je $10^{613}$ razy. W IDCE nośnikiem pamięci jest jednorodna faza pola skalarnego $\theta = \varphi/f$: nie rozcieńcza się przez ekspansję, a podczas rozpadu w nowym eonie wytwarza asymetrię materii na nowo.
+              Same bariony nie mogą przetrwać między cyklami — gigantyczna ekspansja rozcieńcza je $10^{613}$ razy, zostawiając średnio $10^{-717}$ barionu w horyzoncie. W IDCE nośnikiem pamięci jest jednorodna faza pola skalarnego $\theta = \varphi/f$: nie rozcieńcza się przez ekspansję, a podczas rozpadu wytwarza asymetrię materii na nowo.
             </p>
           </article>
         </div>
@@ -139,41 +138,41 @@
         <div class="goals-strip" aria-label="Cztery główne cele projektu IDCE">
           <div class="goal-item">
             <span class="goal-num">01</span>
-            <div><strong>Zero „magicznych operatorów”:</strong> zastąpić postulat $\hat P_{\rm debt}$ z v100 jawnym lagrangianem i wyprowadzić z niego przekazywanie informacji oraz zmianę znaku materii i antymaterii.</div>
+            <div><strong>Zero „magicznych operatorów”:</strong> opisać przenoszenie pamięci i zmianę znaku materii i antymaterii jawnym lagrangianem dwóch sprzężonych pól skalarnych zamiast ręcznego postulatu projekcji.</div>
           </div>
           <div class="goal-item">
             <span class="goal-num">02</span>
-            <div><strong>Zgodność z danymi bez oszukiwania:</strong> sprawdzić każdy model na prawdziwym likelihoodzie DESI DR2 + Planck 2018 ($N = 16$) i odrzucić każdy wariant łamiący przyczynowość ($c_s^2 &gt; 1$) lub mający ducha.</div>
+            <div><strong>Zgodność z danymi bez oszukiwania:</strong> sprawdzić każdy model na dokładnym likelihoodzie DESI DR2 + Planck 2018 ($N = 16$) i odrzucić każdy wariant łamiący przyczynowość ($c_s^2 &gt; 1$) lub zawierający ducha.</div>
           </div>
           <div class="goal-item">
             <span class="goal-num">03</span>
-            <div><strong>Spójna fizyka cząstek (UV-EFT):</strong> pokazać, jak rozdzielić skalę pamięci $f$ od skali oddziaływania $M_*$, jak uniknąć niestabilności pętlowych i jak połączyć model z masą neutrin (mechanizm seesaw).</div>
+            <div><strong>Spójna fizyka cząstek (UV-EFT):</strong> pokazać, jak rozdzielić skalę pamięci $f$ od skali oddziaływania $M_*$, jak zachować stabilność 1-pętlową i jak połączyć model z masą neutrin (mechanizm seesaw typu I).</div>
           </div>
           <div class="goal-item">
             <span class="goal-num">04</span>
-            <div><strong>Ostre, falsyfikowalne predykcje:</strong> podać konkretne progi dla <strong>DESI Y5</strong>, <strong>Euclid</strong>, <strong>CMB-S4</strong>, <strong>LISA</strong>, <strong>BBO</strong>, <strong>PTA</strong> i <strong>Einstein Telescope</strong> — tak, aby natura mogła nam powiedzieć „tak” albo „nie”.</div>
+            <div><strong>Ostre, falsyfikowalne predykcje:</strong> podać konkretne progi dla <strong>DESI Y5</strong>, <strong>Euclid</strong>, <strong>CMB-S4</strong>, <strong>LISA</strong>, <strong>BBO</strong>, <strong>PTA</strong> i <strong>Einstein Telescope</strong> — tak, aby natura mogła powiedzieć „tak” albo „nie”.</div>
           </div>
         </div>
 
         <div class="editorial-grid">
           <div class="prose">
-            <h3>Jak przebiega jeden eon w Wariancie B?</h3>
+            <h3>Jak przebiega jeden eon w IDCE?</h3>
             <p>
-              Wersja v100 kończyła każdy eon odbiciem w pętlowej kosmologii kwantowej (LQC). Audyt v101 pokazał jednak, że dla pola fantomowego LQC daje nawrót do kurczenia i oscylacje szybsze niż czas Plancka, więc równania efektywne przestają tam działać.
+              Na pierwszy rzut oka mogłoby się wydawać, że naturalnym końcem eonu jest odbicie kwantowe w pętlowej kosmologii kwantowej (LQC). Dokładny rachunek pokazuje jednak, że dla pola fantomowego ($w &lt; -1$) równania LQC dają nawrót do kurczenia i oscylacje szybsze niż czas Plancka, więc przybliżenie efektywne traci tam ważność.
             </p>
             <p>
-              Dlatego od wersji v102 rozwijamy <strong>Wariant B</strong>: zamiast czekać na gęstość Plancka, eon kończy się kontrolowanym <strong>rozpadem wodospadowym</strong> przy niższej skali energii $E_{\rm dec}$. Wcześniejsza ekspansja rozcieńcza starą materię i entropię, ale zachowuje jednorodną fazę pola pamięci $\theta$. Po rozpadzie pole uruchamia spontaniczną barionogenezę i zapisuje początek następnego eonu.
+              Dlatego rdzeniem architektury IDCE jest <strong>kontrolowany rozpad wodospadowy (Wariant B)</strong> przy energii $E_{\rm dec}$ znacznie niższej niż skala Plancka. Długa faza przyspieszenia rozcieńcza starą materię i entropię, ale zachowuje jednorodną fazę pola pamięci $\theta$. W chwili rozpadu wyzwalacz $\chi$ tworzy gorącą plazmę i uruchamia spontaniczną barionogenezę dla nowego eonu.
             </p>
             <p>
-              Wszystkie obliczenia w projekcie są w pełni odtwarzalne z otwartych skryptów Python/SymPy uruchamianych przez <code>uv run</code>. Nie ma tu rysunków rysowanych „od ręki” pod tezę — każda krzywa i każda liczba pochodzi z zapisanego pliku JSON.
+              Wszystkie wyniki na stronie i w monografii są w pełni odtwarzalne z otwartych skryptów Python/SymPy uruchamianych przez <code>uv run</code>. Każda liczba pochodzi z zapisanego pliku JSON.
             </p>
           </div>
 
-          <ol class="steps-list" aria-label="Cztery etapy jednego eonu w Wariancie B">
+          <ol class="steps-list" aria-label="Cztery etapy jednego eonu w IDCE">
             <li class="step-item">
               <span class="step-index">1</span>
               <div class="step-body">
-                <strong>Długie przyspieszenie i wyczyszczenie entropii</strong>
+                <strong>Długie przyspieszenie i lokalny reset entropii</strong>
                 Ciemna energia rozciąga Wszechświat o setki rzędów wielkości. Stara materia, czarne dziury i entropia w objętości horyzontu znikają niemal do zera (lokalne obejście problemu Tolmana).
               </div>
             </li>
@@ -181,7 +180,7 @@
               <span class="step-index">2</span>
               <div class="step-body">
                 <strong>Wyzwalacz i rozpad wodospadowy ($\mathbb{Z}_2\times\mathbb{Z}_2'$)</strong>
-                Pole wyzwalające $\chi$ traci stabilność i gwałtownie rozpada się na gorącą plazmę przy skali $E_{\rm dec}$, tworząc fale grawitacyjne i ewentualną sieć ścian domenowych $\mathbb{Z}_2$.
+                Pole wyzwalające $\chi$ traci stabilność i gwałtownie rozpada się na gorącą plazmę przy skali $E_{\rm dec}$, generując fale grawitacyjne i ewentualną sieć ścian domenowych $\mathbb{Z}_2$.
               </div>
             </li>
             <li class="step-item">
@@ -203,88 +202,61 @@
       </div>
     </section>
 
-    <!-- ==================== DROGA v100 -> v106 -> DALEJ ==================== -->
-    <section class="section" id="droga" aria-labelledby="droga-tytul">
+    <!-- ==================== ARCHITEKTURA I PLAN BADAŃ ==================== -->
+    <section class="section" id="architektura" aria-labelledby="arch-tytul">
       <div class="container">
         <div class="section-head">
-          <span class="section-number">Historia projektu</span>
-          <h2 id="droga-tytul">Nasza droga: od v100 do v106 i dalej</h2>
+          <span class="section-number">Architektura badań</span>
+          <h2 id="arch-tytul">Trzy filary projektu: co badamy i dokąd zmierzamy</h2>
           <p class="section-lead">
-            Nie ukrywamy ślepych uliczek. Każda kolejna wersja powstała dlatego, że poprzednią bezlitośnie przetestowaliśmy — i poprawiliśmy to, co nie wytrzymało zderzenia z równaniami lub danymi.
+            IDCE łączy trzy wzajemnie sprawdzające się warstwy — od abstrakcyjnej dynamiki pola pamięci, przez twarde dane obserwacyjne, aż po falsyfikowalne eksperymenty w latach 2027–2040.
           </p>
         </div>
 
         <ol class="timeline">
           <li class="timeline-item">
-            <div class="timeline-ver">v100<span class="timeline-date">2026</span></div>
+            <div class="timeline-ver">Filar 1<span class="timeline-date">Fundamenty</span></div>
             <div class="timeline-body">
-              <h3>Pierwsza hipoteza: LQC, quintom i operator długu</h3>
-              <p>Szkic całego cyklu łączącego pętlową kosmologię kwantową, pole fantomowe, akrecję BDE czarnych dziur oraz postulowany operator $\hat P_{\rm debt}$ przenoszący asymetrię barionową.</p>
+              <h3>Gęstość krytyczna, czarne dziury i wybór nośnika informacji</h3>
+              <p>Rygorystyczna analiza LQC (nawrót zamiast odbicia dla $w &lt; -1$), akrecji BDE ($A=4$ dla pola skalarnego) i rozcieńczenia barionów ($10^{-717}$) pokazuje, że nośnikiem pamięci musi być jednorodne pole skalarne, a nie cząstki.</p>
             </div>
-            <div class="timeline-meta"><span class="tag tag-neutral">punkt wyjścia</span></div>
+            <div class="timeline-meta"><span class="tag tag-navy">Rozdz. 1–3</span></div>
           </li>
 
           <li class="timeline-item">
-            <div class="timeline-ver">v101<span class="timeline-date">22 gru 2026</span></div>
+            <div class="timeline-ver">Filar 2<span class="timeline-date">Ciemna energia</span></div>
             <div class="timeline-body">
-              <h3>Uczciwy audyt: 15 korekt i 8 problemów otwartych</h3>
-              <p>Szczegółowy rachunek wycofał błędne wzory z v100 (K1–K15, m.in. $\rho_c$, $A=4$, czas do Big Rip $57.5\text{ Gyr}$) i ujawnił dwa problemy krytyczne: nawrót zamiast odbicia w LQC (S1) oraz rozcieńczenie barionów $10^{-717}$ (S2).</p>
+              <h3>Bezduchowa ciemna energia KGB i dokładny likelihood $N = 16$</h3>
+              <p>Porównujemy klasy modeli na 13 pomiarach BAO DESI DR2 i macierzy kowariancji CMB CHW2019: ekspotencjalny quintom ($0/790$ przejść, duch S7), liniowy KGB $n_G = 1$ ($0/237$ modeli podświetlnych) oraz kwadratowy KGB $n_G = 2$ — <strong>ściśle podświetlny zwycięzca bijący $\Lambda$CDM ($\chi^2 = 11.27$)</strong>.</p>
             </div>
-            <div class="timeline-meta"><span class="tag tag-brick">korekty K1–K15</span></div>
+            <div class="timeline-meta"><span class="tag tag-teal">Rozdz. 4–6 · Tw. VI</span></div>
           </li>
 
           <li class="timeline-item">
-            <div class="timeline-ver">v102<span class="timeline-date">22 gru 2026</span></div>
+            <div class="timeline-ver">Filar 3<span class="timeline-date">Pamięć i chaos</span></div>
             <div class="timeline-body">
-              <h3>Wariant B i pierwszy test na DESI DR2</h3>
-              <p>Zastąpienie odbicia LQC rozpadem pola fantomowego i budowa odwzorowania $\varphi_{i+1}=F(\varphi_i)$. Uczciwy wynik negatywny: czysty quintom wykładniczy z warunkiem <em>thawing</em> daje <strong>0/790</strong> przejść przez $w=-1$.</p>
+              <h3>Parzystość eonów, instantony i fraktalne ściany domenowe</h3>
+              <p>Udowadniamy regułę wyboru znaku asymetrii (Tw. I), skończoność szumu fantomowego (Tw. II), dokładną asymptotykę instantonową Freidlina–Wentzella (Tw. IV, zgodność $0.12\%$) oraz granicę Melnikova z fraktalnymi basenami i podwójnym pikiem GW (Tw. V).</p>
             </div>
-            <div class="timeline-meta"><span class="tag tag-brick">0/790 quintom</span></div>
-          </li>
-
-          <li class="timeline-item">
-            <div class="timeline-ver">v103<span class="timeline-date">22 gru 2026</span></div>
-            <div class="timeline-body">
-              <h3>Ciągły wyzwalacz i odejście od pola-ducha</h3>
-              <p>Wprowadzenie ciągłego potencjału wodospadowego $\mathbb{Z}_2\times\mathbb{Z}_2'$ oraz przejście z pola fantomowego (problem ducha S7) do teorii <em>Kinetic Gravity Braiding</em> (KGB) w klasie Horndeskiego.</p>
-            </div>
-            <div class="timeline-meta"><span class="tag tag-navy">bez ducha</span></div>
-          </li>
-
-          <li class="timeline-item">
-            <div class="timeline-ver">v104<span class="timeline-date">22 gru 2026</span></div>
-            <div class="timeline-body">
-              <h3>Pełny audyt $N=16$ (DESI DR2 + Planck 2018)</h3>
-              <p>Zbudowano dokładny likelihood z 13 pomiarów BAO DESI DR2 i macierzy kowariancji CMB CHW2019. Zbadano 237 stabilnych modeli liniowego KGB ($n_G=1$): <strong>0/237</strong> było ściśle podświetlnych ($c_s^2 \le 1$).</p>
-            </div>
-            <div class="timeline-meta"><span class="tag tag-brick">0/237 $n_G=1$</span></div>
-          </li>
-
-          <li class="timeline-item">
-            <div class="timeline-ver">v105<span class="timeline-date">22 gru 2026</span></div>
-            <div class="timeline-body">
-              <h3>Trzy pierwsze ścisłe twierdzenia (Tw. I–III)</h3>
-              <p>Dowód reguły wyboru parzystości dla naprzemiennych eonów (Tw. I), skończoności szumu fantomowego i luki widmowej Perrona–Frobeniusa (Tw. II) oraz uniwersalnego twierdzenia <em>no-go</em> dla jednoskalowego EFT w oknie ET × CMB-S4 (Tw. III).</p>
-            </div>
-            <div class="timeline-meta"><span class="tag tag-navy">Tw. I–III</span></div>
+            <div class="timeline-meta"><span class="tag tag-navy">Rozdz. 7–9 · Tw. I, II, IV, V</span></div>
           </li>
 
           <li class="timeline-item timeline-item-active">
-            <div class="timeline-ver">v106<span class="timeline-date">29 gru 2026</span></div>
+            <div class="timeline-ver">Filar 4<span class="timeline-date">UV i sieć 2D</span></div>
             <div class="timeline-body">
-              <h3>Twierdzenia IV–VI, sieć 2D FFT, Clockwork UV i monografia</h3>
-              <p>Dokładna asymptotyka instantonowa Freidlina–Wentzella (<strong>0.12%</strong> zgodności), granica Melnikova z fraktalnymi basenami i podwójnym pikiem fal GW, symulacja sieciowa 2D FFT ($N=192$), kompletny model UV <em>clockwork</em> ($3^9 = 19\,683$) oraz przełomowe odkrycie: <strong>$n_G = 2$ łamie zniesienie $c_4,\lambda$ i bije $\Lambda$CDM ściśle podświetlnie ($\chi^2 = 11.27$)</strong>.</p>
+              <h3>Granice EFT, drabina <em>clockwork</em> i symulacja sieciowa 2D FFT</h3>
+              <p>Twierdzenie <em>no-go</em> (Tw. III) zamyka jednoskalowe EFT w oknie ET/CE × CMB-S4, więc budujemy kompletny model UV z drabiną <em>clockwork</em> ($3^9 = 19\,683$) i seesaw typu I, a dynamikę rozpadu i fal grawitacyjnych weryfikujemy nieparametryczną symulacją sieciową 2D FFT ($N = 64, 128, 192$).</p>
             </div>
-            <div class="timeline-meta"><span class="tag tag-teal">aktualna · przełom</span></div>
+            <div class="timeline-meta"><span class="tag tag-teal">Rozdz. 10–12 · Tw. III</span></div>
           </li>
 
           <li class="timeline-item">
-            <div class="timeline-ver">v107+<span class="timeline-date">2027–2040</span></div>
+            <div class="timeline-ver">Dalej<span class="timeline-date">2027–2040</span></div>
             <div class="timeline-body">
-              <h3>Co chcemy zrobić dalej</h3>
-              <p>Symulacja sieciowa <strong>3D HPC</strong> (dwie polaryzacje GW, dyfuzja barionów), pełne łańcuchy MCMC z danymi supernowych, unifikacja KGB z wyzwalaczem rozpadu oraz weryfikacja w danych DESI DR5, Euclid, CMB-S4, LISA/BBO i Einstein Telescope.</p>
+              <h3>Co badamy w następnym etapie</h3>
+              <p>Symulacja sieciowa <strong>3D HPC</strong> (dwie polaryzacje GW, dyfuzja barionów), pełne łańcuchy MCMC z danymi supernowych, unifikacja sektora KGB z wyzwalaczem rozpadu oraz konfrontacja z danymi DESI DR5, Euclid, CMB-S4, LISA/BBO i Einstein Telescope.</p>
             </div>
-            <div class="timeline-meta"><span class="tag tag-neutral">plan</span></div>
+            <div class="timeline-meta"><span class="tag tag-neutral">kierunki badań</span></div>
           </li>
         </ol>
       </div>
@@ -315,12 +287,12 @@
           <!-- Twierdzenie VI (Breakthrough featured full-width) -->
           <article class="theorem-card theorem-card-breakthrough" data-category="kgb">
             <div class="theorem-head">
-              <span class="theorem-id">Twierdzenie VI · v106</span>
+              <span class="theorem-id">Twierdzenie VI</span>
               <span class="tag tag-teal">przełom przyczynowości</span>
             </div>
             <h3>Dyskryminator podświetlności KGB i pierwszy ściśle podświetlny model $n_G = 2$</h3>
             <p class="theorem-plain">
-              Przez lata wydawało się, że dołożenie członu $c_4 X^2$ albo wykładnika $\lambda$ w liniowym KGB ($G \propto e^{-\lambda\varphi} X$) pozwoli „zepchnąć” prędkość dźwięku poniżej prędkości światła. <strong>Udowodniliśmy symbolicznie, że to niemożliwe</strong>: oba parametry znoszą się dokładnie ze znaku $(1 - c_s^2)$! Dopiero kwadratowy braiding <strong>$n_G = 2$ ($G = g_3 e^{-\lambda\varphi} X^2$)</strong> łamie to zniesienie i daje pierwszy w projekcie ściśle podświetlny, bezduchowy model, który pokonuje $\Lambda$CDM na dokładnym likelihoodzie DESI DR2 + Planck 2018.
+              Mogłoby się wydawać, że dołożenie członu $c_4 X^2$ albo wykładnika $\lambda$ w liniowym KGB ($G \propto e^{-\lambda\varphi} X$) pozwoli „zepchnąć” prędkość dźwięku poniżej prędkości światła. <strong>Udowodniliśmy symbolicznie, że to niemożliwe</strong>: oba parametry znoszą się dokładnie ze znaku $(1 - c_s^2)$! Dopiero kwadratowy braiding <strong>$n_G = 2$ ($G = g_3 e^{-\lambda\varphi} X^2$)</strong> łamie to zniesienie i daje ściśle podświetlny, bezduchowy model, który pokonuje $\Lambda$CDM na dokładnym likelihoodzie DESI DR2 + Planck 2018.
             </p>
             <div class="theorem-eq">
               $$\Delta_{\rm sub} \equiv D_{\rm BS}(1 - c_s^2) = 2b^2 - 4b + 2h_\varphi - 2x_{\rm lin} \qquad (\text{dla } n_G = 1:\ \text{brak } c_4 \text{ i } \lambda)$$
@@ -336,7 +308,7 @@
           <!-- Twierdzenie I -->
           <article class="theorem-card" data-category="pamiec">
             <div class="theorem-head">
-              <span class="theorem-id">Twierdzenie I · v105</span>
+              <span class="theorem-id">Twierdzenie I</span>
               <span class="tag tag-navy">parzystość</span>
             </div>
             <h3>Reguła wyboru parzystości między eonami</h3>
@@ -356,7 +328,7 @@
           <!-- Twierdzenie II -->
           <article class="theorem-card" data-category="pamiec">
             <div class="theorem-head">
-              <span class="theorem-id">Twierdzenie II · v105</span>
+              <span class="theorem-id">Twierdzenie II</span>
               <span class="tag tag-navy">trwałość pamięci</span>
             </div>
             <h3>Skończony szum fantomowy i luka widmowa</h3>
@@ -375,7 +347,7 @@
           <!-- Twierdzenie III -->
           <article class="theorem-card theorem-card-nogo" data-category="kgb">
             <div class="theorem-head">
-              <span class="theorem-id">Twierdzenie III · v105</span>
+              <span class="theorem-id">Twierdzenie III</span>
               <span class="tag tag-brick">wynik no-go</span>
             </div>
             <h3>No-go dla jednoskalowego EFT w ET/CE × CMB-S4</h3>
@@ -395,12 +367,12 @@
           <!-- Twierdzenie IV -->
           <article class="theorem-card" data-category="pamiec">
             <div class="theorem-head">
-              <span class="theorem-id">Twierdzenie IV · v106</span>
-              <span class="tag tag-teal">nowe w v106</span>
+              <span class="theorem-id">Twierdzenie IV</span>
+              <span class="tag tag-teal">instanton</span>
             </div>
             <h3>Asymptotyka instantonowa Freidlina–Wentzella</h3>
             <p class="theorem-plain">
-              Naiwne przybliżenie $\tfrac{1}{2}\operatorname{erfc}$ myliło się o czynnik do $7.2\times 10^5$, a nawet liniowy model Ornsteina–Uhlenbecka o $1.03\times 10^5$. Prawdziwe przeskoki pamięci idą wzdłuż nieliniowego instantonu heteroklinicznego — i zgadzają się z dokładnym operatorem Perrona–Frobeniusa ($M=512$) na poziomie <strong>0.12%</strong>!
+              Naiwne przybliżenie $\tfrac{1}{2}\operatorname{erfc}$ myli się o czynnik do $7.2\times 10^5$, a nawet liniowy model Ornsteina–Uhlenbecka o $1.03\times 10^5$. Prawdziwe przeskoki pamięci idą wzdłuż nieliniowego instantonu heteroklinicznego — i zgadzają się z dokładnym operatorem Perrona–Frobeniusa ($M=512$) na poziomie <strong>0.12%</strong>.
             </p>
             <div class="theorem-eq">
               $$\begin{gathered} p_{\rm eff} = A_0\,(1 + c_1\sigma^2)\,\exp\!\left(-\frac{S_{\rm FW}(\kappa)}{\sigma^2}\right) \\ S_{\rm FW}(0.40) = 0.76231359 \end{gathered}$$
@@ -415,12 +387,12 @@
           <!-- Twierdzenie V -->
           <article class="theorem-card theorem-card-breakthrough" data-category="gw">
             <div class="theorem-head">
-              <span class="theorem-id">Twierdzenie V · v106</span>
-              <span class="tag tag-teal">nowe w v106</span>
+              <span class="theorem-id">Twierdzenie V</span>
+              <span class="tag tag-teal">chaos i GW</span>
             </div>
             <h3>Granica Melnikova, fraktalne baseny i podwójny pik fal GW</h3>
             <p class="theorem-plain">
-              Kiedy pole pamięci zaczyna się „przewijać” nad barierą zamiast odbijać w jednej dolinie? Metoda Melnikova podaje dokładny próg w parametrach tłumienia i sprzężenia, a granica między basenami nawinięcia okazuje się prawdziwie <strong>fraktalna</strong>. Co więcej, jeśli rozpad tworzy ściany domenowe $\mathbb{Z}_2$, ich późniejsza anihilacja dokłada <strong>drugi pik fal grawitacyjnych</strong> — w zupełnie innym paśmie detektorów!
+              Kiedy pole pamięci zaczyna się „przewijać” nad barierą zamiast odbijać w jednej dolinie? Metoda Melnikova podaje dokładny próg w parametrach tłumienia i sprzężenia, a granica między basenami nawinięcia okazuje się prawdziwie <strong>fraktalna</strong>. Co więcej, jeśli rozpad tworzy ściany domenowe $\mathbb{Z}_2$, ich późniejsza anihilacja dokłada <strong>drugi pik fal grawitacyjnych</strong> — w zupełnie innym paśmie detektorów.
             </p>
             <div class="theorem-eq">
               $$\gamma_c^{(\tanh^2)} = \frac{\sqrt{2}\,\omega_0\,r}{6}, \qquad \sigma_{\rm DW} = \frac{2\sqrt{2}}{3}\sqrt{\lambda_\chi}\,v_\chi^3, \qquad \Omega_{\rm GW}^{\rm DW}(t_{\rm ann}) = \frac{3\tilde\varepsilon_{\rm gw}}{32\pi}\!\left(\frac{\rho_{\rm DW}}{\rho_r}\right)^2$$
@@ -443,7 +415,7 @@
           <span class="section-number">Symulacje i fizyka mikroskopowa</span>
           <h2 id="sym-tytul">Od sieci 2D FFT do kompletnej teorii UV-EFT</h2>
           <p class="section-lead">
-            Sama analiza jednorodnego tła nie wystarcza. W wersji v106 uruchomiliśmy rzeczywistą symulację pól klasycznych na rozszerzającej się sieci 2D oraz zbudowaliśmy kompletny model UV z drabiną <em>clockwork</em> i mechanizmem seesaw.
+            Sama analiza jednorodnego tła nie wystarcza. W projekcie rozwiązujemy nieliniowe równania dwóch pól na rozszerzającej się sieci 2D FFT oraz budujemy kompletny model UV z drabiną <em>clockwork</em> i mechanizmem seesaw typu I.
           </p>
         </div>
 
@@ -456,7 +428,7 @@
               Rozwiązaliśmy nieliniowe równania dwóch pól ($\chi$ i $\theta$) na siatce 2D w rozszerzającym się Wszechświecie FLRW metodą FFT, z dokładnym rzutowaniem poprzeczno-bezśladowym (TT) dla fal grawitacyjnych i lokalnym wyliczeniem asymetrii barionowej $\eta_B(x,y)$.
             </p>
             <p>
-              Wynik zaskoczył również nas: gdy pole startuje dokładnie na szczycie potencjału ($u_0=0$) z pamięcią ($\theta_0=0.40$), w przestrzeni powstają realne <strong>ściany domenowe $\mathbb{Z}_2$</strong> ($f_{\rm wall} = 7.7\%$). Naiwny portal parzysty ($\partial_\mu\varphi J^\mu$) rozbija asymetrię na sprzeczne wyspy ($f_+ = 17.5\%$), natomiast <strong>portal $\mathbb{Z}_2$-nieparzysty ($(u/v_\chi)\partial_\mu\varphi J^\mu$) odzyskuje wyraźny znak netto</strong> ($f_+ = 72.7\%$, silna niegaussowość: eksces kurtozy $+7.61$)!
+              Gdy pole startuje na szczycie potencjału ($u_0=0$) z pamięcią ($\theta_0=0.40$), w przestrzeni powstają realne <strong>ściany domenowe $\mathbb{Z}_2$</strong> ($f_{\rm wall} = 7.7\%$). Portal parzysty ($\partial_\mu\varphi J^\mu$) rozbija asymetrię na przeciwne wyspy ($f_+ = 17.5\%$), natomiast <strong>portal $\mathbb{Z}_2$-nieparzysty ($(u/v_\chi)\partial_\mu\varphi J^\mu$) odzyskuje wyraźny znak netto</strong> ($f_+ = 72.7\%$, silna niegaussowość: eksces kurtozy $+7.61$).
             </p>
 
             <div class="metric-strip">
@@ -479,7 +451,7 @@
             </div>
 
             <div class="caveat-note">
-              <strong>Uczciwe zastrzeżenie (2D → 3D):</strong> symulacja planarno-dwuwymiarowa wzbudza tylko jedną polaryzację GW ($h_+$) i daje nachylenie IR $\sim k^2$ zamiast trójwymiarowego $k^3$. Z kolei strome nachylenie UV ($-3.98$) wynika z gładkich, dobrze rozdzielonych ścian domenowych. Pełna weryfikacja wymaga sieci 3D HPC w v107+.
+              <strong>Uczciwe zastrzeżenie (2D → 3D):</strong> symulacja planarno-dwuwymiarowa wzbudza tylko jedną polaryzację GW ($h_+$) i daje nachylenie IR $\sim k^2$ zamiast trójwymiarowego $k^3$. Z kolei strome nachylenie UV ($-3.98$) wynika z gładkich, dobrze rozdzielonych ścian domenowych. Pełna weryfikacja wymaga sieci 3D HPC.
             </div>
           </div>
 
@@ -566,7 +538,7 @@
         </div>
 
         <!-- 3. Porównanie modeli z DESI DR2 + Planck 2018 -->
-        <h3 class="section-subhead">Porównanie z danymi DESI DR2 + Planck 2018 ($N = 16$)</h3>
+        <h3 class="section-subhead">Porównanie klas modeli z danymi DESI DR2 + Planck 2018 ($N = 16$)</h3>
         <div class="table-scroll">
           <table class="data-table">
             <thead>
@@ -594,25 +566,25 @@
                 <td>Parametryzacja dopasowana bez lagrangianu i bez gwarancji stabilności.</td>
               </tr>
               <tr>
-                <td><span class="table-id">Quintom v102</span><span class="table-sub">potencjał wykł.</span></td>
+                <td><span class="table-id">Quintom wykładniczy</span><span class="table-sub">warunek thawing</span></td>
                 <td>$15.14$</td>
                 <td>$0.00$</td>
                 <td>$1$ (duch!)</td>
-                <td><span class="tag tag-brick">porażka</span> 0/790 przejść w przeszłości; problem ducha (S7).</td>
+                <td><span class="tag tag-brick">wykluczony</span> 0/790 przejść w przeszłości; problem ducha (S7).</td>
               </tr>
               <tr>
-                <td><span class="table-id">KGB $n_G = 1$ (v104)</span><span class="table-sub">$G \propto e^{-\lambda\varphi} X$</span></td>
+                <td><span class="table-id">KGB $n_G = 1$</span><span class="table-sub">$G \propto e^{-\lambda\varphi} X$</span></td>
                 <td>$13.35$</td>
                 <td>$-1.79$</td>
                 <td>$&gt; 1.28$</td>
-                <td><span class="tag tag-brick">nadświetlne</span> 0/237 stabilnych modeli spełnia $c_s^2 \le 1$.</td>
+                <td><span class="tag tag-brick">nadświetlny</span> 0/237 stabilnych modeli spełnia $c_s^2 \le 1$.</td>
               </tr>
               <tr class="row-highlight">
-                <td><span class="table-id">KGB $n_G = 2$ (v106)</span><span class="table-sub">$G = 0.04\,e^{+\varphi} X^2$</span></td>
+                <td><span class="table-id">KGB $n_G = 2$</span><span class="table-sub">$G = 0.04\,e^{+\varphi} X^2$</span></td>
                 <td><strong>$11.27$</strong></td>
                 <td><strong>$-3.87$</strong></td>
                 <td><strong>$[0.102, 0.335]$</strong></td>
-                <td><span class="tag tag-teal">zwycięzca v106</span> Ściśle podświetlny, bezduchowy, $z_\times = 0.374$, $w_0 = -0.925$. W przyszłości dąży do de Sittera ($w_{\rm end} = -0.9953$, $E_{\max} = 2.46\text{ meV}$) — luka do $E_{\rm dec}$ otwarta!</td>
+                <td><span class="tag tag-teal">zwycięzca</span> Ściśle podświetlny, bezduchowy, $z_\times = 0.374$, $w_0 = -0.925$. W przyszłości dąży do de Sittera ($w_{\rm end} = -0.9953$, $E_{\max} = 2.46\text{ meV}$) — luka do $E_{\rm dec}$ otwarta!</td>
               </tr>
             </tbody>
           </table>
@@ -620,14 +592,14 @@
       </div>
     </section>
 
-    <!-- ==================== UCZCIWY STATUS (DZIAŁA / OBALONO / OTWARTE) ==================== -->
+    <!-- ==================== UCZCIWY STATUS (DZIAŁA / WYKLUCZONE / OTWARTE) ==================== -->
     <section class="section section-tint" id="status" aria-labelledby="status-tytul">
       <div class="container">
         <div class="section-head">
           <span class="section-number">Rozliczenie naukowe</span>
-          <h2 id="status-tytul">Uczciwy status: co działa, co obaliliśmy, co jest otwarte</h2>
+          <h2 id="status-tytul">Uczciwy status: co działa, co wykluczyliśmy, co jest otwarte</h2>
           <p class="section-lead">
-            Zamiast marketingowych obietnic — krótka, sprawdzalna tablica wyników całego projektu IDCE po siedmiu iteracjach (v100–v106).
+            Zamiast marketingowych obietnic — zwięzła, sprawdzalna tablica wyników fizycznych projektu IDCE.
           </p>
         </div>
 
@@ -644,20 +616,20 @@
           </div>
 
           <div class="status-col status-col-fail">
-            <h3>Co obaliliśmy lub wycofaliśmy</h3>
+            <h3>Co wykluczają równania i dane</h3>
             <ul>
               <li><strong>Odbicie LQC dla $w &lt; -1$ (S1):</strong> równania dają nawrót i oscylacje szybsze niż czas Plancka — nie długie odbicie.</li>
               <li><strong>Bariony jako nośnik długu (S2):</strong> objętość rośnie $10^{613}$ razy, więc w horyzoncie zostaje $10^{-717}$ barionu.</li>
-              <li><strong>Ręczny operator $\hat P_{\rm debt}$ i K1–K15 (S3):</strong> wycofane z v100, zastąpione jawną dynamiką dwóch pól.</li>
-              <li><strong>Czysty quintom (v102):</strong> $0/790$ przejść przez $w = -1$ i poważny problem ducha (S7, ograniczenie $\gamma$-ray $\sim 3\text{ MeV}$).</li>
-              <li><strong>Liniowe KGB $n_G = 1$ (v104):</strong> $0/237$ modeli podświetlnych; $c_4$ i $\lambda$ znoszą się tożsamościowo.</li>
+              <li><strong>Nieunitarny operator projekcji (S3):</strong> musi zostać zastąpiony jawną dynamiką dwóch pól skalarnych.</li>
+              <li><strong>Quintom wykładniczy i duchy (S7):</strong> $0/790$ przejść przez $w = -1$ oraz silne ograniczenie Fermi-LAT / $\gamma$-ray ($\sim 3\text{ MeV}$).</li>
+              <li><strong>Liniowe KGB $n_G = 1$:</strong> $0/237$ modeli podświetlnych; $c_4$ i $\lambda$ znoszą się tożsamościowo.</li>
               <li><strong>Jednoskalowe EFT w ET × CMB-S4 (Tw. III):</strong> obalone ($\sup = 0.2478 &lt; 1$).</li>
-              <li><strong>Stare testy T2 (PTA), T4 (SMBH), T5 ($dP/dt &gt; 0$):</strong> wycofane już w v101.</li>
+              <li><strong>Akrecja BDE w układach podwójnych SMBH:</strong> zdominowana przez emisję GW dla wszystkich ciasnych orbit ($P &lt; 6.77\times 10^7\text{ lat}$).</li>
             </ul>
           </div>
 
           <div class="status-col">
-            <h3>Co pozostaje otwarte (v107+)</h3>
+            <h3>Co pozostaje otwarte</h3>
             <ul>
               <li><strong>Połączenie $n_G = 2$ z rozpadem $E_{\rm dec}$:</strong> zwycięzca KGB kończy w stanie de Sittera ($2.46\text{ meV}$) — brak jeszcze płynnego mostu do skali rozpadu wodospadowego.</li>
               <li><strong>Sieć 3D HPC:</strong> uwzględnienie dwóch polaryzacji GW ($h_+, h_\times$), trójwymiarowej przestrzeni fazowej ($k^3$) i dyfuzji barionów.</li>
@@ -668,33 +640,6 @@
             </ul>
           </div>
         </div>
-
-        <details class="archive-details">
-          <summary>Archiwum v101: skrócony rejestr korekt K1–K15 (dlaczego rygorystyczny audyt był tak ważny)</summary>
-          <div class="archive-details-body">
-            <div class="table-scroll">
-              <table class="data-table">
-                <thead>
-                  <tr>
-                    <th class="col-narrow" scope="col">Pozycja</th>
-                    <th class="col-med" scope="col">Błąd w v100</th>
-                    <th class="col-med" scope="col">Stan poprawny od v101</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr><td><span class="table-id">K1</span></td><td>Zły wzór na $\rho_c$ (czynnik $4\pi$ i $\bar\mu^2$)</td><td>$\rho_c = \frac{3}{8\pi G\gamma^2\Delta} = 0.409\,\rho_{\rm Pl}$</td></tr>
-                  <tr><td><span class="table-id">K2</span></td><td>Zła jednostka $\hbar c^4$, urwany wykładnik</td><td>$t_{\rm evap} = 2.1\times 10^{94}\text{ lat}$ ($10^9 M_\odot$)</td></tr>
-                  <tr><td><span class="table-id">K3</span></td><td>Milcząco $A = 1$ w akrecji BDE</td><td>Dla pola skalarnego $A = 4$ ($|\dot M/M| = 6.1\times 10^{-25}$/rok)</td></tr>
-                  <tr><td><span class="table-id">K4</span></td><td>Odwrócony ułamek $g_s$, częstotliwość UV</td><td>$a_{\rm rh}/a_0 = 7.8\times 10^{-23}$, $f \approx 5\times 10^5\text{–}6\times 10^7\text{ Hz}$</td></tr>
-                  <tr><td><span class="table-id">K5–K6</span></td><td>Brak $\Omega_m$ w Big Rip ($48.4\text{ Gyr}$)</td><td>$t_{\rm rip} - t_0 = 57.5\text{ Gyr}$ ($\Omega_m = 0.315, w=-1.2$)</td></tr>
-                  <tr><td><span class="table-id">K7–K9</span></td><td>Błędne $dP/dt &gt; 0$ i zmieszane wzory $h_c$</td><td>Orbita zacieśnia się przez GW; $h_c \propto f^{-2/3}$ (tło)</td></tr>
-                  <tr><td><span class="table-id">K10–K12</span></td><td>Błędna interpretacja $-\log_2\eta$ i $m_{\rm eff}$</td><td>Znormalizowane rzutowanie; oddzielny inflaton</td></tr>
-                  <tr><td><span class="table-id">K13–K15</span></td><td>Zmieszane dopasowania DESI DR1 i cytowania</td><td>Rozdzielone liczby, poprawione cytowania Calmet i Rovelli–Smolin</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </details>
       </div>
     </section>
 
@@ -703,7 +648,7 @@
       <div class="container">
         <div class="section-head">
           <span class="section-number">Wykresy źródłowe</span>
-          <h2 id="ryciny-tytul">Galeria rycin wektorowych (v105–v106)</h2>
+          <h2 id="ryciny-tytul">Galeria rycin wektorowych</h2>
           <p class="section-lead">
             Wszystkie ryciny SVG pochodzą bezpośrednio z obliczeń Python/Matplotlib i zachowują pełną ostrość przy powiększeniu. Kliknij „Powiększ rycinę”, aby otworzyć podgląd w pełnym rozmiarze.
           </p>
@@ -712,14 +657,14 @@
         <div class="filter-bar" data-filter-group="ryciny">
           <div class="filter-tabs" role="group" aria-label="Filtruj ryciny">
             <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">Wszystkie (5)</button>
-            <button class="filter-btn" type="button" data-filter="v106" aria-pressed="false">Nowe v106 (3)</button>
-            <button class="filter-btn" type="button" data-filter="v105" aria-pressed="false">Archiwum v105 (2)</button>
+            <button class="filter-btn" type="button" data-filter="kgb-gw" aria-pressed="false">KGB i fale GW (2)</button>
+            <button class="filter-btn" type="button" data-filter="pamiec-eft" aria-pressed="false">Pamięć i granice EFT (3)</button>
           </div>
           <span class="filter-count" data-filter-count="ryciny" aria-live="polite">Wyświetlono 5 z 5</span>
         </div>
 
         <div class="figure-grid" data-filter-target="ryciny">
-          <figure class="figure-plate figure-plate-wide" data-category="v106">
+          <figure class="figure-plate figure-plate-wide" data-category="kgb-gw">
             <div class="figure-frame">
               <img
                 src="assets/rysunki/fig_thm6_kgb_discriminant.svg"
@@ -737,11 +682,11 @@
               </button>
             </div>
             <figcaption class="figure-caption">
-              <strong>Rys. 1 (v106 · Tw. VI).</strong> Dyskryminator podświetlności KGB, przełomowy model $n_G = 2$ ($\chi^2 = 11.27$, $c_s^2 \in [0.102, 0.335]$) i wieloeksperymentalne prognozy Fishera (2025–2040).
+              <strong>Rys. 1 (Tw. VI).</strong> Dyskryminator podświetlności KGB, przełomowy model $n_G = 2$ ($\chi^2 = 11.27$, $c_s^2 \in [0.102, 0.335]$) i wieloeksperymentalne prognozy Fishera (2025–2040).
             </figcaption>
           </figure>
 
-          <figure class="figure-plate" data-category="v106">
+          <figure class="figure-plate" data-category="pamiec-eft">
             <div class="figure-frame">
               <img
                 src="assets/rysunki/fig_thm4_pf_asymptotics.svg"
@@ -759,11 +704,11 @@
               </button>
             </div>
             <figcaption class="figure-caption">
-              <strong>Rys. 2 (v106 · Tw. IV).</strong> Instanton Freidlina–Wentzella ($S_{\rm FW} = 0.7623$, zgodność $0.12\%$ z PF $M=512$) i zaostrzone granice czasu życia pamięci.
+              <strong>Rys. 2 (Tw. IV).</strong> Instanton Freidlina–Wentzella ($S_{\rm FW} = 0.7623$, zgodność $0.12\%$ z PF $M=512$) i zaostrzone granice czasu życia pamięci.
             </figcaption>
           </figure>
 
-          <figure class="figure-plate" data-category="v106">
+          <figure class="figure-plate" data-category="kgb-gw">
             <div class="figure-frame">
               <img
                 src="assets/rysunki/fig_thm5_melnikov_dw.svg"
@@ -781,78 +726,54 @@
               </button>
             </div>
             <figcaption class="figure-caption">
-              <strong>Rys. 3 (v106 · Tw. V).</strong> Granica Melnikova, fraktalne baseny nawinięć ($\alpha_{\rm unc} = 0.161$) i podwójne piki SGWB ścian domenowych $\mathbb{Z}_2$ (BBO/LISA/PTA + ET/CE).
+              <strong>Rys. 3 (Tw. V).</strong> Granica Melnikova, fraktalne baseny nawinięć ($\alpha_{\rm unc} = 0.161$) i podwójne piki SGWB ścian domenowych $\mathbb{Z}_2$ (BBO/LISA/PTA + ET/CE).
             </figcaption>
           </figure>
 
-          <figure class="figure-plate" data-category="v105">
+          <figure class="figure-plate" data-category="pamiec-eft">
             <div class="figure-frame">
               <img
                 src="assets/rysunki/fig1_thm1_thm2.svg"
-                alt="Twierdzenia I i II (v105): reguła wyboru parzystości i zbieżność wariancji szumu fantomowego"
+                alt="Twierdzenia I i II: reguła wyboru parzystości i zbieżność wariancji szumu fantomowego"
                 loading="lazy"
               >
               <button
                 class="figure-zoom-btn"
                 type="button"
                 data-lightbox-src="assets/rysunki/fig1_thm1_thm2.svg"
-                data-lightbox-title="Tw. I i II (v105) — Parzystość i trwałość pamięci"
+                data-lightbox-title="Tw. I i II — Parzystość i trwałość pamięci"
                 data-lightbox-caption="Weryfikacja reguły wyboru znaku asymetrii (reszta ≤ 2.93×10⁻¹²) oraz zgodności luki widmowej operatora Perrona–Frobeniusa z symulacjami Monte Carlo."
               >
                 Powiększ rycinę
               </button>
             </div>
             <figcaption class="figure-caption">
-              <strong>Rys. 4 (v105 · Tw. I–II).</strong> Reguła wyboru parzystości i luka widmowa operatora Perrona–Frobeniusa.
+              <strong>Rys. 4 (Tw. I–II).</strong> Reguła wyboru parzystości i luka widmowa operatora Perrona–Frobeniusa.
             </figcaption>
           </figure>
 
-          <figure class="figure-plate" data-category="v105">
+          <figure class="figure-plate" data-category="pamiec-eft">
             <div class="figure-frame">
               <img
                 src="assets/rysunki/fig2_thm3_nogo.svg"
-                alt="Twierdzenie III (v105): granice jednoskalowego EFT w oknie ET/CE x CMB-S4"
+                alt="Twierdzenie III: granice jednoskalowego EFT w oknie ET/CE x CMB-S4"
                 loading="lazy"
               >
               <button
                 class="figure-zoom-btn"
                 type="button"
                 data-lightbox-src="assets/rysunki/fig2_thm3_nogo.svg"
-                data-lightbox-title="Tw. III (v105) — Uniwersalne no-go jednoskalowego EFT"
+                data-lightbox-title="Tw. III — Uniwersalne no-go jednoskalowego EFT"
                 data-lightbox-caption="Górne ograniczenie na stosunek f_eff/M_* w oknach czułości LVK O5, DECIGO, BBO, ET i CE względem ograniczeń na izokrzywiznę barionową CMB-S4 i Planck."
               >
                 Powiększ rycinę
               </button>
             </div>
             <figcaption class="figure-caption">
-              <strong>Rys. 5 (v105 · Tw. III).</strong> Uniwersalne twierdzenie <em>no-go</em> dla jednoskalowego EFT w detektorach fal GW i CMB.
+              <strong>Rys. 5 (Tw. III).</strong> Uniwersalne twierdzenie <em>no-go</em> dla jednoskalowego EFT w detektorach fal GW i CMB.
             </figcaption>
           </figure>
         </div>
-
-        <details class="archive-details">
-          <summary>Klasyczne ryciny v101 (rys. 1–4): pierwotny quintom, nawrót LQC, GW i schemat cyklu</summary>
-          <div class="archive-details-body">
-            <div class="figure-grid">
-              <figure class="figure-plate">
-                <div class="figure-frame"><img src="assets/rysunki/rys1_w_od_a.svg" alt="Rysunek 1 z v101: równanie stanu w(a)" loading="lazy"></div>
-                <figcaption class="figure-caption"><strong>v101 Rys. 1.</strong> Równanie stanu $w(a)$.</figcaption>
-              </figure>
-              <figure class="figure-plate">
-                <div class="figure-frame"><img src="assets/rysunki/rys2_lqc.svg" alt="Rysunek 2 z v101: gęstość i H w LQC" loading="lazy"></div>
-                <figcaption class="figure-caption"><strong>v101 Rys. 2.</strong> Odbicie a nawrót w LQC.</figcaption>
-              </figure>
-              <figure class="figure-plate">
-                <div class="figure-frame"><img src="assets/rysunki/rys3_gw.svg" alt="Rysunek 3 z v101: częstotliwość fal GW z podgrzewania" loading="lazy"></div>
-                <figcaption class="figure-caption"><strong>v101 Rys. 3.</strong> Fale GW z podgrzewania.</figcaption>
-              </figure>
-              <figure class="figure-plate">
-                <div class="figure-frame"><img src="assets/rysunki/rys4_cykl.svg" alt="Rysunek 4 z v101: schemat cyklu v100 i Wariantu B" loading="lazy"></div>
-                <figcaption class="figure-caption"><strong>v101 Rys. 4.</strong> Schemat cyklu: v100 vs Wariant B.</figcaption>
-              </figure>
-            </div>
-          </div>
-        </details>
       </div>
     </section>
 
@@ -890,7 +811,7 @@
               <tr>
                 <td><span class="table-id">Euclid + pełne CMB (opt.)</span><span class="table-sub">projekcja</span></td>
                 <td>DE + CMB</td>
-                <td>$\mathrm{FoM} = 4300$: <strong>$17.9\sigma$</strong> (DES-Dovekie) oraz <strong>$4.8\sigma$</strong> dla łagodnej ewolucji KGB $n_G=2$!</td>
+                <td>$\mathrm{FoM} = 4300$: <strong>$17.9\sigma$</strong> (DES-Dovekie) oraz <strong>$4.8\sigma$</strong> dla łagodnej ewolucji KGB $n_G=2$.</td>
               </tr>
               <tr>
                 <td><span class="table-id">CMB-S4 / LiteBIRD</span><span class="table-sub">projekcja</span></td>
@@ -913,99 +834,25 @@
       </div>
     </section>
 
-    <!-- ==================== POBIERZ PUBLIKACJE ==================== -->
+    <!-- ==================== MONOGRAFIA PDF ==================== -->
     <section class="section" id="pobierz" aria-labelledby="pobierz-tytul">
       <div class="container">
         <div class="section-head">
-          <span class="section-number">Biblioteka PDF</span>
-          <h2 id="pobierz-tytul">Pobierz publikacje i archiwum wersji</h2>
+          <span class="section-number">Publikacja</span>
+          <h2 id="pobierz-tytul">Pobierz pełną monografię naukową</h2>
           <p class="section-lead">
-            Kompletny zapis rozwoju projektu — od poprawionego kompendium v101 po twierdzenia v105 i przygotowywaną monografię naukową v106.
+            Kompletne, samodzielne opracowanie teoretyczne i obliczeniowe projektu IDCE w jednym pliku PDF z interaktywnymi zakładkami i wyprowadzeniami krok po kroku.
           </p>
         </div>
 
         <div class="downloads-featured">
           <div>
-            <h3>IDCE v106 — Monografia Naukowa i Dowody (PL)</h3>
+            <h3>IDCE — Monografia Naukowa i Dowody (PL)</h3>
             <p>
-              Pełna monografia (<strong>205 stron A4</strong>, 11.3 MB, 23 zakładki PDF) łącząca historię v100–v106, kompletne dowody twierdzeń I–VI, symulację sieciową 2D FFT, model UV-EFT <em>clockwork</em>, dodatki SymPy i zweryfikowaną bibliografię 52 źródeł.
+              Pełna monografia naukowa (<strong>197 stron A4</strong>, 10.6 MB, 23 zakładki PDF) obejmująca fundamenty modelu, analizę danych DESI DR2 + Planck 2018, sześć ścisłych twierdzeń (Tw. I–VI), symulację sieciową 2D FFT, kompletny model UV-EFT <em>clockwork</em> + seesaw, dodatki symboliczne SymPy, słownik pojęć oraz 52 zweryfikowane źródła.
             </p>
           </div>
-          <a class="btn btn-primary" href="pdf/idce_v106_monografia_pl.pdf" download>Pobierz PDF (11.3 MB)</a>
-        </div>
-
-        <div class="downloads-grid">
-          <article class="download-card">
-            <div>
-              <div class="download-head">
-                <span class="tag tag-navy">PL · v105</span>
-                <span class="download-size">233 KB</span>
-              </div>
-              <h3>Trzy nowe twierdzenia (I–III)</h3>
-              <p>Polskie opracowanie reguły parzystości, skończonego szumu fantomowego i twierdzenia <em>no-go</em> dla jednoskalowego EFT.</p>
-            </div>
-            <a class="download-link" href="pdf/idce_v105_pl.pdf" download>Pobierz PDF (PL) →</a>
-          </article>
-
-          <article class="download-card">
-            <div>
-              <div class="download-head">
-                <span class="tag tag-navy">EN · v105</span>
-                <span class="download-size">689 KB</span>
-              </div>
-              <h3>Three Exact Theorems (EN)</h3>
-              <p>Anglojęzyczna wersja pracy v105 z pełnymi wyprowadzeniami, wykresami wektorowymi i bibliografią 40 zweryfikowanych źródeł.</p>
-            </div>
-            <a class="download-link" href="pdf/idce_v105_en.pdf" download>Pobierz PDF (EN) →</a>
-          </article>
-
-          <article class="download-card">
-            <div>
-              <div class="download-head">
-                <span class="tag tag-neutral">PL · v104</span>
-                <span class="download-size">268 KB</span>
-              </div>
-              <h3>Weryfikacja dowodu i podsumowanie pracy</h3>
-              <p>Audyt likelihoodu $N=16$ (DESI DR2 + Planck 2018) oraz analiza podświetlności liniowego KGB ($n_G = 1$).</p>
-            </div>
-            <a class="download-link" href="pdf/idce_v104_pl.pdf" download>Pobierz PDF (PL) →</a>
-          </article>
-
-          <article class="download-card">
-            <div>
-              <div class="download-head">
-                <span class="tag tag-neutral">PL · v103</span>
-                <span class="download-size">1008 KB</span>
-              </div>
-              <h3>Kompendium modelu (wersja zamknięta)</h3>
-              <p>Ciągły wyzwalacz $\mathbb{Z}_2\times\mathbb{Z}_2'$ oraz przejście z pola fantomowego do bezduchowego KGB.</p>
-            </div>
-            <a class="download-link" href="pdf/idce_v103_pl.pdf" download>Pobierz PDF (PL) →</a>
-          </article>
-
-          <article class="download-card">
-            <div>
-              <div class="download-head">
-                <span class="tag tag-neutral">PL · v102</span>
-                <span class="download-size">1.34 MB</span>
-              </div>
-              <h3>Wariant B i funkcja przejścia</h3>
-              <p>Rozpad pola zamiast odbicia LQC, odwzorowanie $\varphi_{i+1}=F(\varphi_i)$ oraz pierwszy test quintomu na DESI DR2.</p>
-            </div>
-            <a class="download-link" href="pdf/idce_v102_pl.pdf" download>Pobierz PDF (PL) →</a>
-          </article>
-
-          <article class="download-card">
-            <div>
-              <div class="download-head">
-                <span class="tag tag-neutral">PL · v101</span>
-                <span class="download-size">651 KB</span>
-              </div>
-              <h3>Kompendium poprawione (audyt v100)</h3>
-              <p>Punkt zwrotny projektu: 15 korekt (K1–K15) i uczciwa diagnoza 8 problemów otwartych (S1–S8).</p>
-            </div>
-            <a class="download-link" href="pdf/idce_v101_pl.pdf" download>Pobierz PDF (PL) →</a>
-          </article>
+          <a class="btn btn-primary" href="pdf/idce_monografia_pl.pdf" download>Pobierz PDF (10.6 MB)</a>
         </div>
       </div>
     </section>
@@ -1017,17 +864,17 @@
           <span class="section-number">Informacje i źródła</span>
           <h2 id="autor-tytul">Autor, reprodukowalność i wybrane źródła</h2>
           <p class="section-lead">
-            Wszystkie liczby, tabele i wykresy na tej stronie pochodzą wyłącznie z zapisanych wyników SymPy i symulacji numerycznych w projekcie IDCE.
+            Wszystkie liczby, tabele i wykresy na tej stronie pochodzą wyłącznie z zapisanych wyników SymPy i symulacji numerycznych projektu IDCE.
           </p>
         </div>
 
         <div class="author-grid">
           <div class="prose">
             <p>
-              Autorem projektu badawczego <strong>IDCE</strong> (<em>Information-Driven Cyclic Evolution</em>) jest <strong>Tymoteusz Nogal</strong>. Strona internetowa pełni rolę przystępnego przewodnika po celu, historii i aktualnym stanie pracy — bez ukrywania porażek i niepewności.
+              Autorem projektu badawczego <strong>IDCE</strong> (<em>Information-Driven Cyclic Evolution</em>) jest <strong>Tymoteusz Nogal</strong>. Strona internetowa pełni rolę przystępnego przewodnika po celu, architekturze i aktualnych wynikach pracy — bez ukrywania ograniczeń i otwartych pytań.
             </p>
             <p>
-              Repozytorium strony (GitHub Pages): <a href="https://github.com/Tymeeekkkk/idce" rel="noopener noreferrer">github.com/Tymeeekkkk/idce</a>. Moduły obliczeniowe v106 obejmują skrypty <code>thm4_pf_asymptotics.py</code>, <code>thm5_melnikov_dw.py</code>, <code>thm6_kgb_discriminant.py</code>, <code>lattice_2d_waterfall.py</code> oraz <code>uv_complete_eft_v106.py</code>.
+              Repozytorium strony (GitHub Pages): <a href="https://github.com/Tymeeekkkk/idce" rel="noopener noreferrer">github.com/Tymeeekkkk/idce</a>. Główne moduły obliczeniowe obejmują skrypty <code>thm4_pf_asymptotics.py</code>, <code>thm5_melnikov_dw.py</code>, <code>thm6_kgb_discriminant.py</code>, <code>lattice_2d_waterfall.py</code> oraz <code>uv_complete_eft_v106.py</code>.
             </p>
           </div>
 
@@ -1037,8 +884,8 @@
               <dd>Tymoteusz Nogal</dd>
             </div>
             <div>
-              <dt>Wersja strony</dt>
-              <dd>IDCE v106 (przegląd projektu + Tw. I–VI)</dd>
+              <dt>Projekt</dt>
+              <dd>IDCE — Information-Driven Cyclic Evolution</dd>
             </div>
             <div>
               <dt>Ostatnia aktualizacja</dt>
@@ -1073,9 +920,9 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <p class="footer-title">IDCE v106</p>
+        <p class="footer-title">IDCE</p>
         <p>
-          Autor: Tymoteusz Nogal. Otwarty projekt badawczy w kosmologii cyklicznej — uczciwe zestawienie sukcesów, porażek i otwartych pytań (29 grudnia 2026).
+          Autor: Tymoteusz Nogal. Otwarty projekt badawczy w kosmologii cyklicznej — uczciwe zestawienie wyników, ograniczeń i otwartych pytań (29 grudnia 2026).
         </p>
       </div>
 
@@ -1083,12 +930,12 @@
         <p class="footer-title">Nawigacja</p>
         <ul class="footer-links">
           <li><a href="#o-projekcie">O projekcie</a></li>
-          <li><a href="#droga">Droga v100→v106</a></li>
+          <li><a href="#architektura">Architektura</a></li>
           <li><a href="#twierdzenia">Twierdzenia I–VI</a></li>
           <li><a href="#symulacje">Sieć 2D i EFT</a></li>
           <li><a href="#status">Uczciwy status</a></li>
           <li><a href="#ryciny">Ryciny</a></li>
-          <li><a href="#pobierz">Pobierz PDF-y</a></li>
+          <li><a href="#pobierz">Monografia PDF</a></li>
         </ul>
       </div>
     </div>
