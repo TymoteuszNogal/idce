@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tymeeekkkk.github.io/idce/sitemap.xml
