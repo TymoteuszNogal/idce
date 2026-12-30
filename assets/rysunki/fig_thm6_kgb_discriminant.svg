@@ -1784,8 +1784,21 @@ z
     </g>
    </g>
    <g id="text_15">
+    <g id="patch_5">
+     <path d="M 70.937077 144.913702 
+L 91.857858 144.913702 
+Q 92.669858 144.913702 92.669858 144.101702 
+L 92.669858 128.451898 
+Q 92.669858 127.639898 91.857858 127.639898 
+L 70.937077 127.639898 
+Q 70.125077 127.639898 70.125077 128.451898 
+L 70.125077 144.101702 
+Q 70.125077 144.913702 70.937077 144.913702 
+z
+" style="fill: #cfe8e4; opacity: 0.92"/>
+    </g>
     <!-- sublum. -->
-    <g style="fill: #1d7a72" transform="translate(54.914148 145.456435) scale(0.058 -0.058)">
+    <g style="fill: #1d7a72" transform="translate(70.937077 133.662835) scale(0.058 -0.058)">
      <defs>
       <path id="PalatinoLinotype-Roman-1ef" d="M 800 691 
 Q 950 691 1061 584 
@@ -1808,7 +1821,7 @@ z
      <use xlink:href="#PalatinoLinotype-Roman-1ef" transform="translate(335.703125 0)"/>
     </g>
     <!-- ($c_2&lt;0$) -->
-    <g style="fill: #1d7a72" transform="translate(56.384539 153.281337) scale(0.058 -0.058)">
+    <g style="fill: #1d7a72" transform="translate(72.407467 141.487737) scale(0.058 -0.058)">
      <defs>
       <path id="PalatinoLinotype-Roman-1fb" d="M 1744 -1478 
 Q 1091 -925 734 -148 
@@ -2169,7 +2182,7 @@ z
     </g>
    </g>
    <g id="legend_1">
-    <g id="patch_5">
+    <g id="patch_6">
      <path d="M 35.633438 35.095789 
 L 94.393438 35.095789 
 Q 95.433438 35.095789 95.433438 34.055789 
@@ -2401,7 +2414,7 @@ z
    </g>
   </g>
   <g id="axes_2">
-   <g id="patch_6">
+   <g id="patch_7">
     <path d="M 176.705407 159.864 
 L 281.38854 159.864 
 L 281.38854 15.72 
@@ -3434,12 +3447,12 @@ L 281.38854 169.355511
 L 281.38854 111.816 
 " clip-path="url(#pb9fb7213e8)" style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #111827; stroke-width: 0.8"/>
    </g>
-   <g id="patch_7">
+   <g id="patch_8">
     <path d="M 176.705407 159.864 
 L 176.705407 15.72 
 " style="fill: none; stroke: #4b5563; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
-   <g id="patch_8">
+   <g id="patch_9">
     <path d="M 176.705407 159.864 
 L 281.38854 159.864 
 " style="fill: none; stroke: #4b5563; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
@@ -3652,7 +3665,7 @@ z
     </g>
    </g>
    <g id="legend_2">
-    <g id="patch_9">
+    <g id="patch_10">
      <path d="M 180.485407 157.164 
 L 230.273407 157.164 
 Q 231.353407 157.164 231.353407 156.084 
@@ -3763,7 +3776,7 @@ z
    </g>
   </g>
   <g id="axes_3">
-   <g id="patch_10">
+   <g id="patch_11">
     <path d="M 319.280985 159.864 
 L 442.123437 159.864 
 L 442.123437 15.72 
@@ -3771,7 +3784,7 @@ L 319.280985 15.72
 z
 " style="fill: #ffffff"/>
    </g>
-   <g id="patch_11">
+   <g id="patch_12">
     <path d="M 324.864733 159.864 
 L 331.893227 159.864 
 L 331.893227 152.71129 
@@ -3779,7 +3792,7 @@ L 324.864733 152.71129
 z
 " clip-path="url(#pba14b8bbe8)" style="fill: #1f3b63; opacity: 0.88"/>
    </g>
-   <g id="patch_12">
+   <g id="patch_13">
     <path d="M 344.388327 159.864 
 L 351.416821 159.864 
 L 351.416821 136.732323 
@@ -3787,7 +3800,7 @@ L 344.388327 136.732323
 z
 " clip-path="url(#pba14b8bbe8)" style="fill: #1f3b63; opacity: 0.88"/>
    </g>
-   <g id="patch_13">
+   <g id="patch_14">
     <path d="M 363.911921 159.864 
 L 370.940415 159.864 
 L 370.940415 130.482087 
@@ -3795,7 +3808,7 @@ L 363.911921 130.482087
 z
 " clip-path="url(#pba14b8bbe8)" style="fill: #1f3b63; opacity: 0.88"/>
    </g>
-   <g id="patch_14">
+   <g id="patch_15">
     <path d="M 383.435515 159.864 
 L 390.464008 159.864 
 L 390.464008 127.041768 
@@ -3803,7 +3816,7 @@ L 383.435515 127.041768
 z
 " clip-path="url(#pba14b8bbe8)" style="fill: #1f3b63; opacity: 0.88"/>
    </g>
-   <g id="patch_15">
+   <g id="patch_16">
     <path d="M 402.959108 159.864 
 L 409.987602 159.864 
 L 409.987602 104.068981 
@@ -3811,7 +3824,7 @@ L 402.959108 104.068981
 z
 " clip-path="url(#pba14b8bbe8)" style="fill: #1f3b63; opacity: 0.88"/>
    </g>
-   <g id="patch_16">
+   <g id="patch_17">
     <path d="M 422.482702 159.864 
 L 429.511196 159.864 
 L 429.511196 31.164 
@@ -3819,7 +3832,7 @@ L 422.482702 31.164
 z
 " clip-path="url(#pba14b8bbe8)" style="fill: #1f3b63; opacity: 0.88"/>
    </g>
-   <g id="patch_17">
+   <g id="patch_18">
     <path d="M 331.893227 159.864 
 L 338.921721 159.864 
 L 338.921721 158.501003 
@@ -3827,7 +3840,7 @@ L 331.893227 158.501003
 z
 " clip-path="url(#pba14b8bbe8)" style="fill: #1d7a72; opacity: 0.88"/>
    </g>
-   <g id="patch_18">
+   <g id="patch_19">
     <path d="M 351.416821 159.864 
 L 358.445315 159.864 
 L 358.445315 155.45775 
@@ -3835,7 +3848,7 @@ L 351.416821 155.45775
 z
 " clip-path="url(#pba14b8bbe8)" style="fill: #1d7a72; opacity: 0.88"/>
    </g>
-   <g id="patch_19">
+   <g id="patch_20">
     <path d="M 370.940415 159.864 
 L 377.968908 159.864 
 L 377.968908 153.402156 
@@ -3843,7 +3856,7 @@ L 370.940415 153.402156
 z
 " clip-path="url(#pba14b8bbe8)" style="fill: #1d7a72; opacity: 0.88"/>
    </g>
-   <g id="patch_20">
+   <g id="patch_21">
     <path d="M 390.464008 159.864 
 L 397.492502 159.864 
 L 397.492502 153.336245 
@@ -3851,7 +3864,7 @@ L 390.464008 153.336245
 z
 " clip-path="url(#pba14b8bbe8)" style="fill: #1d7a72; opacity: 0.88"/>
    </g>
-   <g id="patch_21">
+   <g id="patch_22">
     <path d="M 409.987602 159.864 
 L 417.016096 159.864 
 L 417.016096 145.13623 
@@ -3859,7 +3872,7 @@ L 409.987602 145.13623
 z
 " clip-path="url(#pba14b8bbe8)" style="fill: #1d7a72; opacity: 0.88"/>
    </g>
-   <g id="patch_22">
+   <g id="patch_23">
     <path d="M 429.511196 159.864 
 L 436.53969 159.864 
 L 436.53969 125.677476 
@@ -4652,12 +4665,12 @@ z
 L 442.123437 123.952185 
 " clip-path="url(#pba14b8bbe8)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #b3402e; stroke-width: 0.9"/>
    </g>
-   <g id="patch_23">
+   <g id="patch_24">
     <path d="M 319.280985 159.864 
 L 319.280985 15.72 
 " style="fill: none; stroke: #4b5563; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
-   <g id="patch_24">
+   <g id="patch_25">
     <path d="M 319.280985 159.864 
 L 442.123437 159.864 
 " style="fill: none; stroke: #4b5563; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
@@ -4826,7 +4839,7 @@ z
     </g>
    </g>
    <g id="legend_3">
-    <g id="patch_25">
+    <g id="patch_26">
      <path d="M 322.990985 42.507049 
 L 369.713798 42.507049 
 Q 370.773798 42.507049 370.773798 41.447049 
@@ -4954,7 +4967,7 @@ z
       <use xlink:href="#PalatinoLinotype-Roman-a2" transform="translate(498.239365 0.6875)"/>
      </g>
     </g>
-    <g id="patch_26">
+    <g id="patch_27">
      <path d="M 323.255985 31.640496 
 L 333.855985 31.640496 
 L 333.855985 27.930496 
@@ -4978,7 +4991,7 @@ z
       <use xlink:href="#PalatinoLinotype-Roman-8e" transform="translate(543.65625 0)"/>
      </g>
     </g>
-    <g id="patch_27">
+    <g id="patch_28">
      <path d="M 323.255985 39.675896 
 L 333.855985 39.675896 
 L 333.855985 35.965896 
@@ -4987,52 +5000,9 @@ z
 " style="fill: #1d7a72; opacity: 0.88"/>
     </g>
     <g id="text_59">
-     <!-- v104 KGB -->
+     <!-- KGB ($n_G=1$) -->
      <g transform="translate(338.095985 39.675896) scale(0.053 -0.053)">
       <defs>
-       <path id="PalatinoLinotype-Roman-15a" d="M 1028 -25 
-L 1003 0 
-L 1003 134 
-L 1028 159 
-Q 1491 172 1577 187 
-Q 1663 203 1703 253 
-Q 1744 303 1764 497 
-Q 1784 691 1784 909 
-L 1784 1141 
-L 1100 1141 
-Q 503 1141 91 1122 
-L 38 1291 
-Q 581 2309 1853 4241 
-L 2294 4419 
-L 2372 4381 
-Q 2338 3850 2338 3066 
-L 2328 2184 
-L 2328 1538 
-Q 2759 1541 2994 1556 
-L 3022 1525 
-Q 3016 1406 3016 1353 
-Q 3019 1250 3025 1150 
-L 2994 1122 
-Q 2691 1141 2488 1141 
-L 2328 1141 
-L 2328 931 
-Q 2328 581 2347 434 
-Q 2366 288 2406 245 
-Q 2447 203 2570 183 
-Q 2694 163 2997 159 
-L 3025 134 
-L 3025 0 
-L 3000 -25 
-Q 2450 0 2078 0 
-Q 1472 0 1028 -25 
-z
-M 450 1538 
-L 1784 1538 
-L 1813 3759 
-Q 1513 3331 1056 2584 
-Q 600 1838 450 1538 
-z
-" transform="scale(0.015625)"/>
        <path id="PalatinoLinotype-Roman-d" d="M 1378 2263 
 Q 2163 2972 2511 3320 
 Q 2859 3669 3086 3895 
@@ -5150,15 +5120,53 @@ Q 4306 1709 4650 1728
 L 4681 1703 
 z
 " transform="scale(0.015625)"/>
+       <path id="STIXGeneral-Italic-51" d="M 2944 749 
+L 3034 666 
+Q 2707 218 2534 80 
+Q 2362 -58 2138 -58 
+Q 2010 -58 1923 28 
+Q 1837 115 1837 288 
+Q 1837 390 1939 768 
+L 2221 1805 
+Q 2310 2150 2310 2310 
+Q 2310 2496 2157 2496 
+Q 1971 2496 1750 2275 
+Q 1530 2054 1210 1587 
+Q 998 1274 899 1024 
+Q 800 774 570 0 
+L 90 0 
+L 704 2240 
+Q 717 2304 717 2349 
+Q 717 2445 630 2480 
+Q 544 2515 301 2522 
+L 301 2624 
+Q 550 2675 857 2729 
+Q 1165 2784 1338 2822 
+L 1363 2810 
+L 934 1414 
+Q 1408 2170 1753 2496 
+Q 2099 2822 2413 2822 
+Q 2611 2822 2720 2716 
+Q 2829 2611 2829 2432 
+Q 2829 2272 2765 2048 
+L 2406 749 
+Q 2317 429 2317 358 
+Q 2317 243 2419 243 
+Q 2541 243 2810 582 
+Q 2854 634 2944 749 
+z
+" transform="scale(0.015625)"/>
       </defs>
-      <use xlink:href="#PalatinoLinotype-Roman-9f"/>
-      <use xlink:href="#PalatinoLinotype-Roman-157" transform="translate(56.5 0)"/>
-      <use xlink:href="#PalatinoLinotype-Roman-156" transform="translate(106.5 0)"/>
-      <use xlink:href="#PalatinoLinotype-Roman-15a" transform="translate(156.5 0)"/>
-      <use xlink:href="#PalatinoLinotype-Roman-231" transform="translate(206.5 0)"/>
-      <use xlink:href="#PalatinoLinotype-Roman-d" transform="translate(231.5 0)"/>
-      <use xlink:href="#PalatinoLinotype-Roman-9" transform="translate(304.109375 0)"/>
-      <use xlink:href="#PalatinoLinotype-Roman-4" transform="translate(380.421875 0)"/>
+      <use xlink:href="#PalatinoLinotype-Roman-d" transform="translate(0 0.59375)"/>
+      <use xlink:href="#PalatinoLinotype-Roman-9" transform="translate(72.607422 0.59375)"/>
+      <use xlink:href="#PalatinoLinotype-Roman-4" transform="translate(148.925781 0.59375)"/>
+      <use xlink:href="#PalatinoLinotype-Roman-231" transform="translate(210.009766 0.59375)"/>
+      <use xlink:href="#PalatinoLinotype-Roman-1fb" transform="translate(235.009766 0.59375)"/>
+      <use xlink:href="#STIXGeneral-Italic-51" transform="translate(268.310547 0.59375)"/>
+      <use xlink:href="#STIXGeneral-Italic-2a" transform="translate(318.310501 -14.40625) scale(0.7)"/>
+      <use xlink:href="#STIXGeneral-Regular-20" transform="translate(393.350456 0.59375)"/>
+      <use xlink:href="#STIXGeneral-Regular-14" transform="translate(481.850395 0.59375)"/>
+      <use xlink:href="#PalatinoLinotype-Roman-1fc" transform="translate(531.850349 0.59375)"/>
      </g>
     </g>
    </g>
