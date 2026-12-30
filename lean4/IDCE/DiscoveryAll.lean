@@ -8,6 +8,7 @@ import IDCE.CyclicNoGo
 import IDCE.Identifiability
 import IDCE.ISWIsland
 import IDCE.KGBClassification
+import IDCE.GlobalNoGo
 
 -- Approach A: ISWNoGo (KGB g-ISW Sign Theorem)
 #print axioms IDCE.ISWNoGo.tracker_csN2_pos
@@ -87,3 +88,17 @@ import IDCE.KGBClassification
 #print axioms IDCE.KGBClassification.nG2_minus_nG1_c4_zero
 #print axioms IDCE.KGBClassification.nG2_strictly_shrinks_forbidden_c4_zero
 #print axioms IDCE.KGBClassification.subluminal_preserved_all_nG_ge_2
+
+-- Contrapositive / Inverse Impossibility Proofs: GlobalNoGo
+#print axioms IDCE.GlobalNoGo.lqc_phantom_forbids_bounce
+#print axioms IDCE.GlobalNoGo.nec_forbids_energy_climb
+#print axioms IDCE.GlobalNoGo.cyclic_return_impossible_under_nec
+#print axioms IDCE.GlobalNoGo.canonical_nonzero_velocity_forbids_cycle
+#print axioms IDCE.GlobalNoGo.canonical_cycle_contradiction
+#print axioms IDCE.GlobalNoGo.linear_term_forbids_S2_invariance
+#print axioms IDCE.GlobalNoGo.same_branch_forbids_alternation
+#print axioms IDCE.GlobalNoGo.kgb_tracker_forbids_nonpos_isw
+#print axioms IDCE.GlobalNoGo.noslip_propODE_pos_cM_forbids_stability
+#print axioms IDCE.GlobalNoGo.marginal_fit_forbids_bic_win
+#print axioms IDCE.GlobalNoGo.kgb_nG2_disqualified_by_BIC_N16
+#print axioms IDCE.GlobalNoGo.idce_classical_cycle_impossible

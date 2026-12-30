@@ -1,0 +1,100 @@
+{
+  "exact_polynomials_scaled_2nG": {
+    "two_nG_D_BS": "3*b**2*n_G + 4*b*ell*n_G + 4*b*ell + 12*b*n_G**2 + 12*n_G*x_4 + 2*n_G*x_lin",
+    "two_nG_c_sN2": "-b**2*n_G + 4*b*ell*n_G + 4*b*ell + 12*b*n_G**2 + 8*b*n_G - 4*h_phi*n_G**2 + 8*n_G**2*x_4 + 4*n_G**2*x_lin + 4*n_G*x_4 + 2*n_G*x_lin",
+    "two_nG_Delta_sub": "4*b**2*n_G - 8*b*n_G + 4*h_phi*n_G**2 - 8*n_G**2*x_4 - 4*n_G**2*x_lin + 8*n_G*x_4",
+    "simultaneous_feasibility": [
+      "2 * n_G * D_BS > 0",
+      "2 * n_G * c_sN2 > 0",
+      "2 * n_G * Delta_sub >= 0",
+      "b * (2 * b' * c_sN2 - b * (c_sN2)') < (1 - f) * c_sN2 * (2 * c_sN2 + b^2)"
+    ]
+  },
+  "phase_boundary_theorem": {
+    "dx4_of_2nG_D_BS": "12 * n_G",
+    "dx4_of_2nG_c_sN2": "n_G * (8 * n_G + 4)",
+    "dx4_of_2nG_Delta_sub": "-8 * n_G * (n_G - 1)",
+    "dell_of_2nG_D_BS_equals_2nG_c_sN2": "4 * b * (n_G + 1)",
+    "dell_of_2nG_Delta_sub": "0",
+    "x4_subluminal_upper_bound_nG_ge_2": "(b**2 - 2*b + h_phi*n_G - n_G*x_lin)/(2*(n_G - 1))",
+    "nG1_vs_nG_ge_2_rule": "For n_G = 1, x_4 cancels identically from Delta_sub. For all n_G >= 2, x_4 enters 2*n_G*Delta_sub with coefficient -8*n_G*(n_G - 1) < 0, establishing the exact subluminal ceiling x_4 <= (b^2 - 2*b + h_phi*n_G - n_G*x_lin)/(2*(n_G - 1))."
+  },
+  "isw_sign_theorem": {
+    "cleared_denom_iff": "b * (2 * b' * c_sN2 - b * (c_sN2)') < (1 - f) * c_sN2 * (2 * c_sN2 + b^2)",
+    "quadratic_form_in_c_sN2": "2*(1 - f)*(c_sN2)^2 + b*((1 - f)*b - 2*b')*c_sN2 + b^2*(c_sN2)' > 0",
+    "qdS_crossing_c_sN2": "b * (2 - b - 3 * Omega_m) / 2",
+    "qdS_crossing_b_max": "2 - 3 * Omega_m",
+    "qdS_crossing_b_max_at_Om03": 1.1,
+    "tracker_b_crit": "4 * (1 - f) / (3 * Omega_m + 2 * (1 - f))",
+    "tracker_b_crit_at_Om03_f052": 1.032258064516129,
+    "tracker_b_crit_exact_rational": "32/31",
+    "pure_kinetic_dS_b_at_Om03": 1.4,
+    "pure_kinetic_dS_gap_exact": "2 * Omega_m * (2 * f + 1 - 3 * Omega_m) / (3 * Omega_m + 2 * (1 - f))",
+    "note_correction": "Note: 4*(1-0.52)/(3*0.3+2*(1-0.52)) = 1.92/1.86 = 96/93 = 32/31 = 1.0322580645."
+  },
+  "nG2_vs_nG1_c4_zero_comparison": {
+    "two_Delta_diff_nG2_minus_nG1": "4*h_phi - 4*x_lin",
+    "two_Delta_diff_general_nG2_minus_nG1": "-4*h_phi*n_G1 + 4*h_phi*n_G2 + 4*n_G1*x_lin - 4*n_G2*x_lin",
+    "grid_stats_c4_0_ell_0_hphi_0": {
+      "nG_1": {
+        "viable_fraction": 0.5466,
+        "superluminal_fraction": 0.223625,
+        "ghost_or_grad_fraction": 0.229775
+      },
+      "nG_2": {
+        "viable_fraction": 0.650175,
+        "superluminal_fraction": 0.1131,
+        "ghost_or_grad_fraction": 0.236725
+      },
+      "nG_3": {
+        "viable_fraction": 0.68395,
+        "superluminal_fraction": 0.076225,
+        "ghost_or_grad_fraction": 0.239825
+      }
+    },
+    "statement": "At c_4 = 0 (x_4 = 0), 2*Delta_sub(n_G=2) - 2*Delta_sub(n_G=1) = 4*(h_phi - x_lin). For any h_phi >= 0 and x_lin <= 0 (not both zero), n_G = 2 strictly enlarges the subluminal margin Delta_sub >= 0 and strictly shrinks the superluminal forbidden region."
+  },
+  "tracker_benchmark_table_b03": [
+    {
+      "n_G": 1,
+      "b": 0.3,
+      "D_BS": 1.035,
+      "c_sN2": 0.255,
+      "c_s2": 0.2463768115942029,
+      "Delta_sub": 0.7799999999999998,
+      "Sigma": 1.1764705882352942,
+      "x4_subluminal_max": null
+    },
+    {
+      "n_G": 2,
+      "b": 0.3,
+      "D_BS": 2.835,
+      "c_sN2": 0.255,
+      "c_s2": 0.08994708994708996,
+      "Delta_sub": 2.5799999999999996,
+      "Sigma": 1.1764705882352942,
+      "x4_subluminal_max": 0.6449999999999999
+    },
+    {
+      "n_G": 3,
+      "b": 0.3,
+      "D_BS": 4.635,
+      "c_sN2": 0.255,
+      "c_s2": 0.05501618122977347,
+      "Delta_sub": 4.379999999999999,
+      "Sigma": 1.1764705882352942,
+      "x4_subluminal_max": 0.5474999999999999
+    },
+    {
+      "n_G": 4,
+      "b": 0.3,
+      "D_BS": 6.435,
+      "c_sN2": 0.255,
+      "c_s2": 0.03962703962703963,
+      "Delta_sub": 6.18,
+      "Sigma": 1.1764705882352942,
+      "x4_subluminal_max": 0.5149999999999999
+    }
+  ],
+  "all_sympy_assertions_passed": true
+}

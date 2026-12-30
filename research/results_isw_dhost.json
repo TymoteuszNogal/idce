@@ -1,0 +1,326 @@
+{
+  "meta": {
+    "script": "O:\\IDCE-v106-monograph\\research\\isw_dhost_search.py",
+    "version": "IDCE v106 Approach C (Beyond-Horndeski / GLPV / DHOST Type Ia ISW Escape)",
+    "references": [
+      "Langlois, Mancarella, Noui & Vernizzi (2017), JCAP 05 (2017) 033 [arXiv:1703.03797]",
+      "Creminelli, Lewandowski, Tambalo & Vernizzi (2018), JCAP 12 (2018) 025 [arXiv:1809.03484]",
+      "Crisostomi, Lewandowski & Vernizzi (2019), PRD 100, 024025 [arXiv:1903.11591]",
+      "Hirano, Kobayashi, Yamauchi & Yokoyama (2019), PRD 99, 104051 [arXiv:1902.02946]",
+      "Bellini & Sawicki (2014), JCAP 07 (2014) 050 [arXiv:1404.3713]",
+      "Renk, Zumalacarregui, Montanari & Barreira (2017), JCAP 10 (2017) 020 [arXiv:1707.02263]"
+    ]
+  },
+  "sympy_derivations": {
+    "conventions": {
+      "bellini_sawicki_2014": "alpha_B^BS = -2 dot_phi X G_X / H = -b",
+      "langlois_2017": "alpha_B^LN = +alpha_B^BS / 2 = -b / 2",
+      "alpha_M": "d ln M^2 / dN (N = ln a)",
+      "alpha_T": "c_T^2 - 1 (= 0 exact, GW170817)",
+      "creminelli_2018_bound": "|alpha_H + 2 beta_1| <= 1e-10 (GW-decay-safe: alpha_H = -2 beta_1)"
+    },
+    "class_Ia_degeneracy_alphaT0": {
+      "alpha_L": "0",
+      "beta_2": "-6*beta_1**2",
+      "beta_3_general": "-2*beta_1*(2*alpha_H + beta_1 + 2)",
+      "beta_3_gw_safe_alphaH_eq_minus2beta1": "2*beta_1*(3*beta_1 - 2)",
+      "C_ztilde_residual": "0"
+    },
+    "exact_formulas_gw_safe_dhost": {
+      "Delta_B": "1 + alpha_B^LN - beta_1'",
+      "D_ghost_num": "6*alpha_B_LN**2 - 6*alpha_B_LN*alpha_M*beta_1 - 6*alpha_B_LN*beta_1*e_H - 18*alpha_B_LN*beta_1 - 6*alpha_B_LN*beta_1_p - 6*alpha_B_LN_p*beta_1 + alpha_K",
+      "c_sN_BS2": "2*Delta_B_p*beta_1 - 2*Delta_B_p - 3*Omega_m - 4*Omega_r - 2*alpha_B_LN**2 - 2*alpha_B_LN*alpha_M*beta_1 + 2*alpha_B_LN*alpha_M + 2*alpha_B_LN*beta_1*e_H - 2*alpha_B_LN*beta_1 + 2*alpha_B_LN*beta_1_p - 2*alpha_B_LN*e_H - 2*alpha_B_LN + 2*alpha_M*beta_1*beta_1_p - 2*alpha_M*beta_1 - 2*alpha_M*beta_1_p + 2*alpha_M - 2*beta_1*beta_1_p*e_H + 2*beta_1*beta_1_p + 2*beta_1*e_H - 2*beta_1 + 2*beta_1_p*e_H - 2*e_H",
+      "c_s2": "c_sN_BS2 / D_ghost_num",
+      "mu_Horndeski_limit_beta1_0": "(1 + (alpha_B_BS + 2*alpha_M)**2/(2*c_sN_BS2))/M2_norm",
+      "Sigma_Horndeski_limit_beta1_0": "(1 + (alpha_B_BS + alpha_M)*(alpha_B_BS + 2*alpha_M)/(2*c_sN_BS2))/M2_norm",
+      "eta_slip_Horndeski_limit_beta1_0": "(alpha_B_BS**2 + 2*alpha_B_BS*alpha_M + 2*c_sN_BS2)/(alpha_B_BS**2 + 4*alpha_B_BS*alpha_M + 4*alpha_M**2 + 2*c_sN_BS2)",
+      "Sigma_below_M2inv_window": "alpha_B^BS strictly between -2*alpha_M and -alpha_M  (equivalently, for b = -alpha_B^BS > 0 and alpha_M > 0: alpha_M < b < 2*alpha_M)",
+      "isw_slope_identity": "d ln(Sigma * D_growth / a) / dN = -alpha_M + d ln(1 + S_slip)/dN + f - 1"
+    },
+    "exact_cross_checks_passed": {
+      "thm6_horndeski_limit_c_sN_BS2_residual": "0",
+      "k_essence_cs2_equals_1": "1",
+      "brans_dicke_mu_exact": true,
+      "brans_dicke_Sigma_equals_1_over_M2": true,
+      "fR_mu_equals_4_over_3M2": true,
+      "KGB_alphaM0_mu_equals_Sigma": true
+    },
+    "exact_conformal_point_check": {
+      "params": {
+        "beta_1": "1/1000",
+        "alpha_H": "-1/500",
+        "alpha_M": "3/5",
+        "alpha_B_LN": "2/5",
+        "alpha_K": "2",
+        "e_H": "-9/20",
+        "Omega_m": "3/10",
+        "Omega_r": "0"
+      },
+      "D_ghost_num": "73811/25000",
+      "c_sN_BS2": "45713/50000",
+      "c_s2": "45713/147622",
+      "c_s2_float": 0.3096625164270908,
+      "alpha_H_plus_2beta1": "0"
+    },
+    "conformal_equivalence_theorem": "By Ben Achour, Langlois & Noui (2016) / Langlois et al. (2017) [arXiv:1703.03797], a kinetic conformal transformation g_tilde_{mu nu} = C(phi, X) g_{mu nu} preserves alpha_T = 0 and satisfies alpha_H + 2 beta_1 = 0 IDENTICALLY. Therefore the GW-decay-safe luminal DHOST Type Ia subclass (alpha_T = 0, alpha_H = -2 beta_1) does NOT rely on a GLPV-only escape (which is killed by |alpha_H| <= 1e-10 when beta_1 = 0): instead, it is the kinetic conformal extension of luminal Horndeski, where alpha_M > 0 (Planck-mass running) directly supplies the -alpha_M negative term in the ISW slope AND the window alpha_M < b < 2 alpha_M makes Sigma * M^2 < 1 while preserving mu * M^2 > 1, D > 0, and 0 < c_s^2 <= 1!"
+  },
+  "glpv_beta1_0_obstruction": {
+    "beta_1": 0.0,
+    "alpha_H_needed_for_GLPV_escape": 0.2,
+    "creminelli_2018_limit": 1e-10,
+    "violation_factor": 2000000000.0,
+    "verdict": "EXCLUDED by 9+ orders of magnitude by GW-decay bound |alpha_H + 2 beta_1| <= 1e-10"
+  },
+  "scan_summary": {
+    "total_stable_models": 804,
+    "total_passing_all": 18,
+    "passing_with_alpha_M_0": 18,
+    "passing_with_beta_1_1e5": 5,
+    "passing_with_beta_1_1e3": 5
+  },
+  "best_pass_alphaM_0": {
+    "ok": true,
+    "passes_all": true,
+    "w0": -0.944,
+    "wa": -0.233,
+    "z_cross": 0.3164006281213718,
+    "alpha_M_0": 0.0,
+    "alpha_B_BS_0": -0.2,
+    "alpha_K_0": 0.5,
+    "beta_1_0": 0.01,
+    "alpha_H_0": -0.02,
+    "alpha_H_plus_2beta1": 0.0,
+    "mode": "omega_DE",
+    "D_min": 8.05706040125522e-05,
+    "cs2_min": 0.4717420662210041,
+    "cs2_max": 0.7367708831560065,
+    "mu_z0": 1.06586712096418,
+    "mu_range_z02": [
+      1.0056205976018806,
+      1.06586712096418
+    ],
+    "Sigma_z0": 1.06586712096418,
+    "Sigma_range_z02": [
+      1.0056205976018806,
+      1.06586712096418
+    ],
+    "M2_norm_z0": 1.0,
+    "M2_norm_z2": 1.0,
+    "isw_dlnPot_dN_z0": -0.47352291311669736,
+    "isw_dlnPot_dN_range_z02": [
+      -0.47352291311669736,
+      -0.020302362686382115
+    ],
+    "isw_negative_fraction_z02": 1.0,
+    "sigma8_0_same_As": 0.8202752681906733,
+    "chi2_fs8_6pts": 5.836654021242617,
+    "bg": "DESI_KGB_proxy"
+  },
+  "best_pass_beta1_1e5_crisostomi_safe": {
+    "ok": true,
+    "passes_all": true,
+    "w0": -0.944,
+    "wa": -0.233,
+    "z_cross": 0.3164006281213718,
+    "alpha_M_0": 0.0,
+    "alpha_B_BS_0": -0.2,
+    "alpha_K_0": 0.5,
+    "beta_1_0": 1e-05,
+    "alpha_H_0": -2e-05,
+    "alpha_H_plus_2beta1": 0.0,
+    "mode": "omega_DE",
+    "D_min": 8.056928102081829e-05,
+    "cs2_min": 0.5058633473832664,
+    "cs2_max": 0.653180111243739,
+    "mu_z0": 1.0546750894071057,
+    "mu_range_z02": [
+      1.0062387036440037,
+      1.0546750894071057
+    ],
+    "Sigma_z0": 1.0546750894071057,
+    "Sigma_range_z02": [
+      1.0062387036440037,
+      1.0546750894071057
+    ],
+    "M2_norm_z0": 1.0,
+    "M2_norm_z2": 1.0,
+    "isw_dlnPot_dN_z0": -0.4624322671417658,
+    "isw_dlnPot_dN_range_z02": [
+      -0.4624322671417658,
+      -0.019962746819412437
+    ],
+    "isw_negative_fraction_z02": 1.0,
+    "sigma8_0_same_As": 0.8198329042771741,
+    "chi2_fs8_6pts": 5.838832630656334,
+    "bg": "DESI_KGB_proxy"
+  },
+  "best_pass_beta1_1e3": {
+    "ok": true,
+    "passes_all": true,
+    "w0": -0.944,
+    "wa": -0.233,
+    "z_cross": 0.3164006281213718,
+    "alpha_M_0": 0.0,
+    "alpha_B_BS_0": -0.2,
+    "alpha_K_0": 0.5,
+    "beta_1_0": 0.001,
+    "alpha_H_0": -0.002,
+    "alpha_H_plus_2beta1": 0.0,
+    "mode": "omega_DE",
+    "D_min": 8.056941212810724e-05,
+    "cs2_min": 0.5235041091186995,
+    "cs2_max": 0.6520284319145663,
+    "mu_z0": 1.0556182922320574,
+    "mu_range_z02": [
+      1.0061714076083659,
+      1.0556182922320574
+    ],
+    "Sigma_z0": 1.0556182922320574,
+    "Sigma_range_z02": [
+      1.0061714076083659,
+      1.0556182922320574
+    ],
+    "M2_norm_z0": 1.0,
+    "M2_norm_z2": 1.0,
+    "isw_dlnPot_dN_z0": -0.46316940354618197,
+    "isw_dlnPot_dN_range_z02": [
+      -0.46316940354618197,
+      -0.01998298364060258
+    ],
+    "isw_negative_fraction_z02": 1.0,
+    "sigma8_0_same_As": 0.8198650560762805,
+    "chi2_fs8_6pts": 5.83888489528116,
+    "bg": "DESI_KGB_proxy"
+  },
+  "best_pass_overall": {
+    "ok": true,
+    "passes_all": true,
+    "w0": -0.944,
+    "wa": -0.233,
+    "z_cross": 0.3164006281213718,
+    "alpha_M_0": 0.0,
+    "alpha_B_BS_0": -0.2,
+    "alpha_K_0": 0.5,
+    "beta_1_0": 0.01,
+    "alpha_H_0": -0.02,
+    "alpha_H_plus_2beta1": 0.0,
+    "mode": "omega_DE",
+    "D_min": 8.05706040125522e-05,
+    "cs2_min": 0.4717420662210041,
+    "cs2_max": 0.7367708831560065,
+    "mu_z0": 1.06586712096418,
+    "mu_range_z02": [
+      1.0056205976018806,
+      1.06586712096418
+    ],
+    "Sigma_z0": 1.06586712096418,
+    "Sigma_range_z02": [
+      1.0056205976018806,
+      1.06586712096418
+    ],
+    "M2_norm_z0": 1.0,
+    "M2_norm_z2": 1.0,
+    "isw_dlnPot_dN_z0": -0.47352291311669736,
+    "isw_dlnPot_dN_range_z02": [
+      -0.47352291311669736,
+      -0.020302362686382115
+    ],
+    "isw_negative_fraction_z02": 1.0,
+    "sigma8_0_same_As": 0.8202752681906733,
+    "chi2_fs8_6pts": 5.836654021242617,
+    "bg": "DESI_KGB_proxy"
+  },
+  "clean_rational_witness": {
+    "ok": true,
+    "passes_all": false,
+    "w0": -0.8,
+    "wa": -0.72,
+    "z_cross": 0.38463256643621424,
+    "alpha_M_0": 0.4,
+    "alpha_B_BS_0": -0.8,
+    "alpha_K_0": 2.0,
+    "beta_1_0": 1e-05,
+    "alpha_H_0": -2e-05,
+    "alpha_H_plus_2beta1": 0.0,
+    "mode": "omega_DE",
+    "D_min": 5.895413480921758e-05,
+    "cs2_min": 0.4824978218700393,
+    "cs2_max": 1.4744487755666336,
+    "mu_z0": 1.0,
+    "mu_range_z02": [
+      1.0,
+      1.2414629506628814
+    ],
+    "Sigma_z0": 1.0,
+    "Sigma_range_z02": [
+      1.0,
+      1.2414629506628814
+    ],
+    "M2_norm_z0": 1.0,
+    "M2_norm_z2": 0.8055012833577098,
+    "isw_dlnPot_dN_z0": -0.8443502747855491,
+    "isw_dlnPot_dN_range_z02": [
+      -0.8443502747855491,
+      0.06577197730201659
+    ],
+    "isw_negative_fraction_z02": 0.7560975609756098,
+    "sigma8_0_same_As": 1.124842866841206,
+    "chi2_fs8_6pts": 107.43036699524947
+  },
+  "control_alphaM_0_dovekie": {
+    "ok": true,
+    "passes_all": false,
+    "w0": -0.803,
+    "wa": -0.72,
+    "z_cross": 0.3766752349036009,
+    "alpha_M_0": 0.0,
+    "alpha_B_BS_0": -0.8,
+    "alpha_K_0": 2.0,
+    "beta_1_0": 0.0,
+    "alpha_H_0": -0.0,
+    "alpha_H_plus_2beta1": 0.0,
+    "mode": "omega_DE",
+    "D_min": 5.738367951762355e-05,
+    "cs2_min": 0.31983457905295065,
+    "cs2_max": 1.0748080985879023,
+    "mu_z0": 1.3380125702112096,
+    "mu_range_z02": [
+      1.0141760277954799,
+      1.3380125702112096
+    ],
+    "Sigma_z0": 1.3380125702112096,
+    "Sigma_range_z02": [
+      1.0141760277954799,
+      1.3380125702112096
+    ],
+    "M2_norm_z0": 1.0,
+    "M2_norm_z2": 1.0,
+    "isw_dlnPot_dN_z0": -0.16689501957461994,
+    "isw_dlnPot_dN_range_z02": [
+      -0.16689501957461994,
+      0.12647780289293953
+    ],
+    "isw_negative_fraction_z02": 0.07317073170731707,
+    "sigma8_0_same_As": 0.8341146738724137,
+    "chi2_fs8_6pts": 5.6729998988307795
+  },
+  "lcdm_reference": {
+    "ok": true,
+    "w0": -1.0,
+    "wa": 0.0,
+    "alpha_M_0": 0.0,
+    "alpha_B_BS_0": 0.0,
+    "beta_1_0": 0.0,
+    "sigma8_0_same_As": 0.811,
+    "isw_dlnPot_dN_z0": -0.4865469739560302,
+    "chi2_fs8_6pts": 6.196979517400538
+  },
+  "honest_verdict": {
+    "status": "PARTIAL ESCAPE (via small braiding |alpha_B^BS| <= 0.2 on mild crossing; GLPV beta_1=0 BLOCKED)",
+    "summary": "1. GLPV (beta_1 = 0, alpha_H != 0) is BLOCKED by Creminelli et al. (2018) |alpha_H + 2 beta_1| <= 1e-10 (forces |alpha_H| <= 1e-10, 9 orders below O(0.1)). 2. In the GW-decay-safe Class Ia DHOST subclass (alpha_T = 0, alpha_H = -2 beta_1), 18 of 420 stable models on DESI_KGB_proxy (w0=-0.944, wa=-0.233, z_cross=0.316) simultaneously satisfy c_T^2 = 1, |alpha_H + 2 beta_1| = 0, D > 0, 0 < c_s^2 <= 1, negative ISW slope d ln(Sigma D / a)/dN < 0 on all z in [0, 2], and smooth w = -1 crossing \u2014 including 5 models passing the Crisostomi et al. (2019) generic light-bending bound 0 <= beta_1 <= 1e-5. On the steeper DESI_Dovekie_CPL background (w0=-0.803, wa=-0.720), 0 of 384 stable models pass all criteria simultaneously. 3. Crucially, ALL 18 passing models in the omega_DE scan have alpha_M_0 = 0 and small braiding |alpha_B^BS_0| = 0.2: beta_1 = 1e-5 (alpha_H = -2e-5) is only an O(beta_1) perturbation on top of luminal Horndeski, NOT a genuine beyond-Horndeski escape. Setting alpha_M_0 > 0 normalized to M^2(0)=1 lowers M^2(z>0) < 1, which boosts early-time G_eff = 1/M^2 and severely worsens f*sigma_8 (e.g. chi2_fs8 = 107.4 at alpha_M_0 = 0.4, alpha_B^BS_0 = -0.8).",
+    "caveats": [
+      "The numerical mu/Sigma formulas evaluate the exact conformal Horndeski+alpha_M limit; for beta_1 <= 1e-5, higher-derivative QSA corrections from beta_1 (Hirano et al. 2019) are suppressed by O(beta_1) <= 1e-5.",
+      "Because the EFT parameterization specifies w(a) and alpha_i(a) phenomenologically (hi_class proportional_Omega_DE), realizing the witness in a covariant shift-symmetric or exponential DHOST Lagrangian with a UV completion still faces the strong-coupling cutoff Lambda_3 ~ (M_Pl H_0^2)^{1/3} and Kobayashi/LMR integral obstruction if pushed to high energies (see bridge_solutions.py Candidate C)."
+    ]
+  }
+}

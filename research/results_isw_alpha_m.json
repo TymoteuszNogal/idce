@@ -1,0 +1,389 @@
+{
+  "sympy_verification": {
+    "convention": "BS14 (alpha_B^BS14 = -alpha_B^thm6; alpha_T = 0 identically)",
+    "D_BS": "3*alpha_B**2/2 + alpha_K",
+    "csN2": "-3*Omega_m - 4*Omega_r + alpha_Bp + (2 - alpha_B)*(alpha_B/2 + alpha_M - eH)",
+    "mu_times_M2": "2*(alpha_B/2 + alpha_M)**2/(-3*Omega_m - 4*Omega_r + alpha_Bp + (2 - alpha_B)*(alpha_B/2 + alpha_M - eH)) + 1",
+    "Sigma_times_M2": "(alpha_B/2 + alpha_M)*(alpha_B + alpha_M)/(-3*Omega_m - 4*Omega_r + alpha_Bp + (2 - alpha_B)*(alpha_B/2 + alpha_M - eH)) + 1",
+    "kgb_limit_matches_thm6": true,
+    "brans_dicke_cs2_exact_unity": true,
+    "brans_dicke_mu_times_M2": "2*(omega_BD + 2)/(2*omega_BD + 3)",
+    "brans_dicke_Sigma_times_M2": "1",
+    "fR_mu_times_M2": "4/3",
+    "fR_Sigma_times_M2": "1",
+    "no_slip_mu_times_M2": "1",
+    "no_slip_Sigma_times_M2": "1",
+    "no_slip_const_aM_csN2_general_w": "-3*Omega_m - 4*Omega_r + (alpha_M + 1)*(3*Omega_m + 4*Omega_r - 3*(w + 1)*(Omega_m + Omega_r - 1))",
+    "no_slip_const_aM_csN2_at_w_minus1": "alpha_M*(3*Omega_m + 4*Omega_r)",
+    "no_slip_prop_ODE_csN2_general_w": "-2*Omega_DE**2*c_M**2 - 3*Omega_DE**2*c_M*w + 2*Omega_DE*alpha_M*c_M + 6*Omega_DE*c_M*w + Omega_DE*c_M + 3*Omega_DE*w + 3*Omega_DE + 2*alpha_M",
+    "no_slip_prop_ODE_csN2_at_w_minus1": "-2*Omega_DE**2*c_M**2 + 3*Omega_DE**2*c_M + 2*Omega_DE*alpha_M*c_M - 5*Omega_DE*c_M + 2*alpha_M",
+    "all_sympy_assertions_passed": true
+  },
+  "lcdm_reference": {
+    "mode": "const",
+    "aK_p": 1.0,
+    "aB_p": 0.0,
+    "aM_p": 0.0,
+    "w": -0.999,
+    "om0": 0.3,
+    "D_min": 1.0,
+    "cs2_min": 4.352807758678523e-08,
+    "cs2_max": 0.0020999999999999908,
+    "mu_z0": 1.0,
+    "Sigma_z0": 1.0,
+    "f_z0": 0.512776692909579,
+    "I_z0": -0.48722330709042105,
+    "I_max_z01": -0.13094506335429446,
+    "I_min_z01": -0.48722330709042105,
+    "all_isw_neg_z01": true,
+    "isw_neg_z0": true,
+    "M2_at_Nini": 1.0,
+    "M2_at_0": 1.0
+  },
+  "slice_1_no_slip_const": {
+    "n_total": 600,
+    "n_pass_all_4": 394,
+    "n_pass_w_le_minus1": 286,
+    "boundary_Om_m_0p30_aK_1": [
+      {
+        "w": -1.2,
+        "aM_min": 0.88,
+        "aM_max": 2.0,
+        "cs2_at_aM_min": [
+          0.0004250495891188017,
+          0.46755368012012005
+        ],
+        "cs2_at_aM_max": [
+          0.0216,
+          0.2399995942203388
+        ],
+        "I_z0_at_aM_min": -1.2271612350195997,
+        "I_max_z01_at_aM_min": -0.3838292396690316
+      },
+      {
+        "w": -1.1,
+        "aM_min": 0.31,
+        "aM_max": 2.0,
+        "cs2_at_aM_min": [
+          0.00247367753393365,
+          0.5898733269179064
+        ],
+        "cs2_at_aM_max": [
+          0.046799999999999946,
+          0.23999880821797498
+        ],
+        "I_z0_at_aM_min": -0.745653691654653,
+        "I_max_z01_at_aM_min": -0.228658392684151
+      },
+      {
+        "w": -1.05,
+        "aM_min": 0.14,
+        "aM_max": 2.0,
+        "cs2_at_aM_min": [
+          0.005637079455977169,
+          0.3758011363883134
+        ],
+        "cs2_at_aM_max": [
+          0.059399999999999994,
+          0.23999797006280063
+        ],
+        "I_z0_at_aM_min": -0.6035110248123647,
+        "I_max_z01_at_aM_min": -0.17582419436051344
+      },
+      {
+        "w": -1.0,
+        "aM_min": 0.01,
+        "aM_max": 2.0,
+        "cs2_at_aM_min": [
+          0.008994603238057175,
+          0.029981580962723738
+        ],
+        "cs2_at_aM_max": [
+          0.072,
+          0.23999655929040992
+        ],
+        "I_z0_at_aM_min": -0.49556023749051736,
+        "I_max_z01_at_aM_min": -0.13486935271352218
+      },
+      {
+        "w": -0.95,
+        "aM_min": 0.01,
+        "aM_max": 2.0,
+        "cs2_at_aM_min": [
+          0.029985182727406766,
+          0.11498101139316443
+        ],
+        "cs2_at_aM_max": [
+          0.0846,
+          0.23999420089034051
+        ],
+        "I_z0_at_aM_min": -0.4965555471102575,
+        "I_max_z01_at_aM_min": -0.14685023867421365
+      }
+    ]
+  },
+  "slice_1b_no_slip_propODE": {
+    "n_total": 840,
+    "n_pass_all_4": 153,
+    "n_pass_w_le_minus1": 42,
+    "obstruction_note": "For No-Slip Gravity (aB = -2 aM) with aM = c_M * Om_DE(a) at w = -1, c_sN^2 = -3 c_M Om_DE (1 - Om_DE), so positive c_M > 0 hits a gradient instability (c_s^2 < 0)! Constant aM > 0 (or breaking the exact aB = -2 aM relation as in general propODE) completely avoids this."
+  },
+  "slice_2_general_const": {
+    "n_total": 768,
+    "n_pass_all_4": 118,
+    "n_pass_w_le_minus1": 79,
+    "n_pass_w_le_minus1_aM_neg": 0,
+    "n_pass_w_le_minus1_aM_zero": 0,
+    "n_pass_w_le_minus1_aM_pos": 79,
+    "n_pass_kgb_conformal_aB_pos_aM_pos_w_le_minus1": 14
+  },
+  "slice_3_general_propODE": {
+    "n_total": 1944,
+    "n_pass_all_4": 149,
+    "n_pass_w_le_minus1": 35,
+    "n_pass_w_le_minus1_cM_neg": 7,
+    "n_pass_w_le_minus1_cM_zero": 6,
+    "n_pass_w_le_minus1_cM_pos": 22,
+    "n_pass_kgb_conformal_cB_pos_cM_pos_w_le_minus1": 7
+  },
+  "slice_4_brans_dicke_fR": [
+    {
+      "omega_BD": 0.0,
+      "n_hits": 5,
+      "sample_hits": [
+        {
+          "aM": 0.1,
+          "I_z0": -0.4724316690606678,
+          "I_max_z01": -0.002772029504734097
+        },
+        {
+          "aM": 0.2,
+          "I_z0": -0.5556117585293872,
+          "I_max_z01": -0.03595981246095992
+        },
+        {
+          "aM": 0.3,
+          "I_z0": -0.6389329410211568,
+          "I_max_z01": -0.06762992598854911
+        }
+      ]
+    },
+    {
+      "omega_BD": 1.0,
+      "n_hits": 7,
+      "sample_hits": [
+        {
+          "aM": 0.02,
+          "I_z0": -0.4436146756226059,
+          "I_max_z01": -0.03804483245065027
+        },
+        {
+          "aM": 0.05,
+          "I_z0": -0.46858150612093996,
+          "I_max_z01": -0.049218220198184115
+        },
+        {
+          "aM": 0.1,
+          "I_z0": -0.510224016357531,
+          "I_max_z01": -0.06757025891050106
+        }
+      ]
+    },
+    {
+      "omega_BD": 10.0,
+      "n_hits": 7,
+      "sample_hits": [
+        {
+          "aM": 0.02,
+          "I_z0": -0.49036325241698886,
+          "I_max_z01": -0.11629496918998428
+        },
+        {
+          "aM": 0.05,
+          "I_z0": -0.5154186214019536,
+          "I_max_z01": -0.12837669615940717
+        },
+        {
+          "aM": 0.1,
+          "I_z0": -0.5572078916443248,
+          "I_max_z01": -0.14825628609945118
+        }
+      ]
+    },
+    {
+      "omega_BD": 100.0,
+      "n_hits": 7,
+      "sample_hits": [
+        {
+          "aM": 0.02,
+          "I_z0": -0.5023688713425929,
+          "I_max_z01": -0.13641397089027751
+        },
+        {
+          "aM": 0.05,
+          "I_z0": -0.5274484995341466,
+          "I_max_z01": -0.14873207841421476
+        },
+        {
+          "aM": 0.1,
+          "I_z0": -0.5692778441150668,
+          "I_max_z01": -0.16900851049704946
+        }
+      ]
+    }
+  ],
+  "exact_rational_witnesses": [
+    {
+      "mode": "noslip_const",
+      "params_exact": {
+        "alpha_K": "1",
+        "alpha_B": "-1",
+        "alpha_M": "1/2",
+        "w": "-1",
+        "Omega_m0": "3/10",
+        "alpha_T": "0"
+      },
+      "z0_exact_rational": {
+        "eH": "-9/20",
+        "alpha_K_0": "1",
+        "alpha_B_0": "-1",
+        "alpha_M_0": "1/2",
+        "D_BS_0": "5/2",
+        "csN2_0": "9/20",
+        "cs2_0": "9/50",
+        "cs2_0_float": 0.18,
+        "mu_0": "1",
+        "Sigma_0": "1",
+        "eta_slip_0": "1",
+        "ghost_free_exact": true,
+        "subluminal_exact": true,
+        "gw170817_safe_exact": true
+      },
+      "dynamical_N_minus4_to_0": {
+        "mode": "noslip_const",
+        "aK_p": 1.0,
+        "aB_p": -1.0,
+        "aM_p": 0.5,
+        "w": -1.0,
+        "om0": 0.3,
+        "D_min": 2.5,
+        "cs2_min": 0.18,
+        "cs2_max": 0.5999913982260248,
+        "mu_z0": 1.0,
+        "Sigma_z0": 1.0,
+        "f_z0": 0.5932387366582382,
+        "I_z0": -0.9067612633417618,
+        "I_max_z01": -0.3223476658398192,
+        "I_min_z01": -0.9067612633417618,
+        "all_isw_neg_z01": true,
+        "isw_neg_z0": true,
+        "M2_at_Nini": 0.1353352832366127,
+        "M2_at_0": 1.0
+      }
+    },
+    {
+      "mode": "noslip_const",
+      "params_exact": {
+        "alpha_K": "1",
+        "alpha_B": "-1",
+        "alpha_M": "1/2",
+        "w": "-11/10",
+        "Omega_m0": "3/10",
+        "alpha_T": "0"
+      },
+      "z0_exact_rational": {
+        "eH": "-69/200",
+        "alpha_K_0": "1",
+        "alpha_B_0": "-1",
+        "alpha_M_0": "1/2",
+        "D_BS_0": "5/2",
+        "csN2_0": "27/200",
+        "cs2_0": "27/500",
+        "cs2_0_float": 0.054,
+        "mu_0": "1",
+        "Sigma_0": "1",
+        "eta_slip_0": "1",
+        "ghost_free_exact": true,
+        "subluminal_exact": true,
+        "gw170817_safe_exact": true
+      },
+      "dynamical_N_minus4_to_0": {
+        "mode": "noslip_const",
+        "aK_p": 1.0,
+        "aB_p": -1.0,
+        "aM_p": 0.5,
+        "w": -1.1,
+        "om0": 0.3,
+        "D_min": 2.5,
+        "cs2_min": 0.053999999999999916,
+        "cs2_max": 0.599996631920364,
+        "mu_z0": 1.0,
+        "Sigma_z0": 1.0,
+        "f_z0": 0.5941687284058773,
+        "I_z0": -0.9058312715941227,
+        "I_max_z01": -0.2952438108588691,
+        "I_min_z01": -0.9058312715941227,
+        "all_isw_neg_z01": true,
+        "isw_neg_z0": true,
+        "M2_at_Nini": 0.1353352832366127,
+        "M2_at_0": 1.0
+      }
+    },
+    {
+      "mode": "propODE",
+      "params_exact": {
+        "alpha_K": "1",
+        "alpha_B": "-1/2",
+        "alpha_M": "1/2",
+        "w": "-1",
+        "Omega_m0": "3/10",
+        "alpha_T": "0"
+      },
+      "z0_exact_rational": {
+        "eH": "-9/20",
+        "alpha_K_0": "7/10",
+        "alpha_B_0": "-7/20",
+        "alpha_M_0": "7/20",
+        "D_BS_0": "707/800",
+        "csN2_0": "203/800",
+        "cs2_0": "29/101",
+        "cs2_0_float": 0.2871287128712871,
+        "mu_0": "36/29",
+        "Sigma_0": "1",
+        "eta_slip_0": "11/18",
+        "ghost_free_exact": true,
+        "subluminal_exact": true,
+        "gw170817_safe_exact": true
+      },
+      "dynamical_N_minus4_to_0": null
+    },
+    {
+      "mode": "propODE",
+      "params_exact": {
+        "alpha_K": "1",
+        "alpha_B": "1/4",
+        "alpha_M": "1",
+        "w": "-1",
+        "Omega_m0": "3/10",
+        "alpha_T": "0"
+      },
+      "z0_exact_rational": {
+        "eH": "-9/20",
+        "alpha_K_0": "7/10",
+        "alpha_B_0": "7/40",
+        "alpha_M_0": "7/10",
+        "D_BS_0": "2387/3200",
+        "csN2_0": "4851/3200",
+        "cs2_0": "63/31",
+        "cs2_0_float": 2.032258064516129,
+        "mu_0": "20/11",
+        "Sigma_0": "16/11",
+        "eta_slip_0": "3/5",
+        "ghost_free_exact": true,
+        "subluminal_exact": false,
+        "gw170817_safe_exact": true
+      },
+      "dynamical_N_minus4_to_0": null
+    }
+  ]
+}

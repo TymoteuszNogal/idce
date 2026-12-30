@@ -1,0 +1,105 @@
+{
+  "sympy_analysis": {
+    "conventions": {
+      "b": "2 X dot_phi G_X / H = -alpha_B^BS",
+      "D_BS": "alpha_K + (3/2) alpha_B^2 = alpha_K + (3/2) b^2",
+      "c_sN2": "D_BS * c_s^2",
+      "Sigma_equals_mu": "1 + alpha_B^2 / (2 c_sN^2) = 1 + b^2 / (2 c_sN^2)",
+      "I_ISW": "d ln(Sigma * D / a) / d ln a = Sigma'/Sigma + f - 1",
+      "sign_rule": "I_ISW < 0 => positive g-ISW (LCDM-like, good); I_ISW > 0 => negative g-ISW (Renk 2017 wrong sign)"
+    },
+    "general_nG_expressions": {
+      "D_BS_nG": "3*b**2/2 + 2*b*ell + 2*b*ell/n_G + 6*b*n_G + 6*x_4 + x_lin",
+      "c_sN2_nG": "-b**2/2 + 2*b*ell + 2*b*ell/n_G + 6*b*n_G + 4*b - 2*h_phi*n_G + 4*n_G*x_4 + 2*n_G*x_lin + 2*x_4 + x_lin",
+      "Delta_sub_nG": "2*b**2 - 4*b + 2*h_phi*n_G - 4*n_G*x_4 - 2*n_G*x_lin + 4*x_4",
+      "ell_coeff_D_equals_csN2": "2*b*(n_G + 1)/n_G",
+      "x4_coeff_Delta_sub": "4 - 4*n_G",
+      "dlnSigma_dN": "b*(-b*csN2_p + 2*b_p*c_sN2)/(c_sN2*(b**2 + 2*c_sN2))"
+    },
+    "tracker_crossing_universal_theorem": {
+      "scope": "Uncoupled shift-symmetric/potential-free tracker (c_2=-1, c_4=0, lam=0, h_phi=0, Om_r=0), ANY n_G >= 1",
+      "c_sN2_at_crossing": "b*(2 - b)/2",
+      "Sigma_at_crossing": "-2/(b - 2)",
+      "b_prime_at_crossing_BS": "3*Omega_m*b/2",
+      "I_ISW_at_crossing": "3*Omega_m*b/(2*(2 - b)) + f - 1",
+      "b_crit_for_I_ISW_zero": "4*(1 - f)/(3*Omega_m - 2*f + 2)",
+      "b_crit_at_Om03_f052": 1.0322580645161292,
+      "pure_kinetic_dS_b": "2 * (1 - Omega_m)  (for ALL n_G >= 1)",
+      "b_dS_minus_b_crit_exact": "2*Omega_m*(3*Omega_m - 2*f - 1)/(-3*Omega_m + 2*f - 2)",
+      "no_go_statement": "On the pure kinetic/shift-symmetric tracker (V=0, c_4=0, lam=0, h_phi=0, Om_r=0) for ANY n_G >= 1, b = 2*(1 - Om_m) strictly exceeds b_crit = 4*(1-f)/(2(1-f)+3*Om_m) whenever 2*f + 1 - 3*Om_m > 0 (in particular, ALWAYS for Om_m <= 1/3 and any f > 0!). At Om_m=0.3, f=0.52: b=1.40, Sigma=10/3=3.333, Sigma'/Sigma=1.050, I_ISW=+0.570 > 0 (WRONG SIGN)!"
+    },
+    "general_pointwise_verdict": {
+      "strict_no_go_for_all_KGB_with_V_or_lam": false,
+      "reason": "Pointwise at fixed (b, h_phi=0, x_lin), conditions (1) D_BS > 0, (2) 0 < c_s^2 <= 1, (3) w = -1, alpha_B != 0 do NOT force Sigma > 1 + eps: sending b*ell -> +infty leaves Delta_sub = D_BS - c_sN^2 identically unchanged (for ALL n_G >= 1) while sending c_s^2 -> 1^- (if Delta_sub >= 0) and Sigma -> 1^+ (GR limit!). Furthermore, with a potential V(phi) (as in n_G=2 IDCE), V_0 dominates rho_phi at z=0 so b = O(0.05..0.5) << b_crit, allowing I_ISW < 0 (RIGHT sign) dynamically!"
+    },
+    "exact_sympy_assertions_passed": true
+  },
+  "dynamical_scan_summary": {
+    "nG_1": {
+      "n_stable": 0,
+      "n_subluminal": 0,
+      "n_subluminal_crossing": 0,
+      "n_counterexamples_right_sign_z0": 0,
+      "n_counterexamples_right_sign_all_z02": 0,
+      "best_counterexample": null
+    },
+    "nG_2": {
+      "n_stable": 20,
+      "n_subluminal": 20,
+      "n_subluminal_crossing": 13,
+      "n_counterexamples_right_sign_z0": 10,
+      "n_counterexamples_right_sign_all_z02": 10,
+      "best_counterexample": {
+        "n_G": 2,
+        "c2": -1.0,
+        "c4": 0.0,
+        "g3": 1.0,
+        "lam": -1.0,
+        "alpha": 0.8,
+        "V0": 2.4261159967702266,
+        "w0": -0.88506065845136,
+        "z_cross": 3.0234063601299805,
+        "cs2_min": 0.2651305494233842,
+        "cs2_max": 0.38843090327758206,
+        "is_subluminal": true,
+        "b_z0": 0.2732066362442328,
+        "Sigma_z0": 1.0535363841266803,
+        "I_ISW_z0": -0.38486191591219354,
+        "I_ISW_min_z02": -0.38486191591219354,
+        "I_ISW_max_z02": -0.044705702983102794,
+        "all_right_sign_z02": true,
+        "right_sign_at_z0": true
+      }
+    },
+    "nG_3": {
+      "n_stable": 26,
+      "n_subluminal": 26,
+      "n_subluminal_crossing": 13,
+      "n_counterexamples_right_sign_z0": 9,
+      "n_counterexamples_right_sign_all_z02": 9,
+      "best_counterexample": {
+        "n_G": 3,
+        "c2": -1.0,
+        "c4": 0.0,
+        "g3": 0.35,
+        "lam": 0.0,
+        "alpha": 0.8,
+        "V0": 2.3788032302478817,
+        "w0": -0.8713632755948023,
+        "z_cross": 2.959210874036334,
+        "cs2_min": 0.1270313630805106,
+        "cs2_max": 0.20587158210815262,
+        "is_subluminal": true,
+        "b_z0": 0.5137507687329532,
+        "Sigma_z0": 1.123207406353168,
+        "I_ISW_z0": -0.247486618351056,
+        "I_ISW_min_z02": -0.247486618351056,
+        "I_ISW_max_z02": -0.03518320217507509,
+        "all_right_sign_z02": true,
+        "right_sign_at_z0": true
+      }
+    }
+  },
+  "total_models_stable": 46,
+  "verdict": "PARTIAL NO-GO + COUNTEREXAMPLE REGION: (A) On the uncoupled pure-kinetic/tracker branch (c_2=-1, c_4=0, lam=0, h_phi=0, Om_r=0) for ALL n_G >= 1, b_dS = 2(1 - Om_m) strictly exceeds b_crit = 4(1-f)/(2(1-f)+3*Om_m) whenever 2*f + 1 - 3*Om_m > 0 (always for Om_m <= 1/3!), strictly forcing I_ISW > 0 (wrong g-ISW sign, recovering Renk et al. 2017 and extending it to all n_G >= 1). (B) However, this is NOT a universal no-go for all Horndeski KGB: both algebraically (sending b*ell -> +inf sends Sigma -> 1^+ at invariant Delta_sub) and dynamically (with V_0 > 0 in n_G >= 2, keeping b << b_crit), strictly subluminal phantom-crossing KGB models achieve I_ISW < 0 across ALL z in [0, 2]."
+}

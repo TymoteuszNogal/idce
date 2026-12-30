@@ -1,0 +1,473 @@
+{
+  "meta": {
+    "script": "O:\\IDCE-v106-monograph\\research\\cyclic_return_map.py",
+    "version": "IDCE v106 \u2014 Approach D (Cyclic Return-Map Existence vs No-Go)",
+    "constants": {
+      "M_Pl_reduced_GeV": 2.435e+18,
+      "E_DE_GeV": 2.46277514e-12,
+      "H0_GeV": 1.4379119334826242e-42
+    }
+  },
+  "part1_single_field_horndeski_kgb_nogo": {
+    "sympy_obstructions": {
+      "rho_dot_FLRW": "-3*H*rho*(w + 1)",
+      "H_dot_fluid": "-3*H**2*(w + 1)/2",
+      "H_dot_canonical": "-phi_dot**2/(2*M_pl**2)",
+      "NEC_implies": "1 + w >= 0 and H > 0 and rho > 0 => rho_dot <= 0 and H_dot <= 0",
+      "MVT_obstruction": "Any C^1 expanding trajectory (H > 0) with rho(t_1) > rho(t_0) must contain an open interval where 1 + w(t) < 0 (NEC violation).",
+      "LaSalle_canonical_obstruction": "For canonical single-field FLRW, H is a strict Lyapunov function; the largest invariant set with H_dot = 0 is phi_dot = 0, V'(phi) = 0 (static de Sitter fixed points). No non-trivial periodic orbit exists.",
+      "KGB_nG1_two_Delta_sub": "4*b**2 - 8*b + 4*h_phi - 4*x_lin",
+      "KGB_nG1_dDelta_dell": "0",
+      "KGB_nG1_dDelta_dx4": "0",
+      "KGB_nG1_cancellation_exact": true
+    },
+    "canonical_lyapunov_rk2_check": {
+      "H_initial": 1.241638702145945,
+      "H_final": 0.08029020323771624,
+      "H_ratio_final_over_initial": 0.0646647072928295,
+      "max_H_dot": -1.2968835153751581e-08,
+      "strictly_monotone_nonincreasing": true
+    },
+    "kobayashi_climb_matrix": [
+      {
+        "E_target_GeV": 1000000000.0,
+        "log10_E_ratio": 20.60857523895879,
+        "log10_rho_ratio": 82.43430095583516,
+        "log10_H_ratio": 41.21715047791758,
+        "w_scan": [
+          {
+            "w": -1.01,
+            "eps_phantom": 0.01,
+            "N_efolds": 6327.0664177430235,
+            "log10_a_ratio": 2747.8100318611696,
+            "kobayashi_exponent_1_minus_1p5eps": 0.985,
+            "log10_Kobayashi_I_norm": 2706.599445152754,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          },
+          {
+            "w": -1.03,
+            "eps_phantom": 0.03,
+            "N_efolds": 2109.022139247674,
+            "log10_a_ratio": 915.9366772870565,
+            "kobayashi_exponent_1_minus_1p5eps": 0.955,
+            "log10_Kobayashi_I_norm": 874.7395234375551,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          },
+          {
+            "w": -1.05,
+            "eps_phantom": 0.05,
+            "N_efolds": 1265.4132835486046,
+            "log10_a_ratio": 549.5620063722339,
+            "kobayashi_exponent_1_minus_1p5eps": 0.925,
+            "log10_Kobayashi_I_norm": 508.37871416157725,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          },
+          {
+            "w": -1.1,
+            "eps_phantom": 0.1,
+            "N_efolds": 632.7066417743023,
+            "log10_a_ratio": 274.78100318611695,
+            "kobayashi_exponent_1_minus_1p5eps": 0.85,
+            "log10_Kobayashi_I_norm": 233.63443378248508,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          },
+          {
+            "w": -1.2,
+            "eps_phantom": 0.2,
+            "N_efolds": 316.3533208871515,
+            "log10_a_ratio": 137.39050159305862,
+            "kobayashi_exponent_1_minus_1p5eps": 0.7,
+            "log10_Kobayashi_I_norm": 96.32825307512678,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          },
+          {
+            "w": -1.5,
+            "eps_phantom": 0.5,
+            "N_efolds": 126.54132835486055,
+            "log10_a_ratio": 54.95620063722343,
+            "kobayashi_exponent_1_minus_1p5eps": 0.25,
+            "log10_Kobayashi_I_norm": 14.341110150633819,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          },
+          {
+            "w": -2.0,
+            "eps_phantom": 1.0,
+            "N_efolds": 63.27066417743028,
+            "log10_a_ratio": 27.478100318611716,
+            "kobayashi_exponent_1_minus_1p5eps": -0.5,
+            "log10_Kobayashi_I_norm": 0.3010299956639812,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          }
+        ]
+      },
+      {
+        "E_target_GeV": 10000000000.0,
+        "log10_E_ratio": 21.60857523895879,
+        "log10_rho_ratio": 86.43430095583516,
+        "log10_H_ratio": 43.21715047791758,
+        "w_scan": [
+          {
+            "w": -1.01,
+            "eps_phantom": 0.01,
+            "N_efolds": 6634.077763475562,
+            "log10_a_ratio": 2881.1433651945026,
+            "kobayashi_exponent_1_minus_1p5eps": 0.985,
+            "log10_Kobayashi_I_norm": 2837.9327784860875,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          },
+          {
+            "w": -1.03,
+            "eps_phantom": 0.03,
+            "N_efolds": 2211.359254491854,
+            "log10_a_ratio": 960.3811217315008,
+            "kobayashi_exponent_1_minus_1p5eps": 0.955,
+            "log10_Kobayashi_I_norm": 917.1839678819994,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          },
+          {
+            "w": -1.05,
+            "eps_phantom": 0.05,
+            "N_efolds": 1326.8155526951123,
+            "log10_a_ratio": 576.2286730389004,
+            "kobayashi_exponent_1_minus_1p5eps": 0.925,
+            "log10_Kobayashi_I_norm": 533.0453808282439,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          },
+          {
+            "w": -1.1,
+            "eps_phantom": 0.1,
+            "N_efolds": 663.4077763475561,
+            "log10_a_ratio": 288.1143365194502,
+            "kobayashi_exponent_1_minus_1p5eps": 0.85,
+            "log10_Kobayashi_I_norm": 244.9677671158184,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          },
+          {
+            "w": -1.2,
+            "eps_phantom": 0.2,
+            "N_efolds": 331.7038881737784,
+            "log10_a_ratio": 144.05716825972527,
+            "kobayashi_exponent_1_minus_1p5eps": 0.7,
+            "log10_Kobayashi_I_norm": 100.99491974179344,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          },
+          {
+            "w": -1.5,
+            "eps_phantom": 0.5,
+            "N_efolds": 132.68155526951134,
+            "log10_a_ratio": 57.62286730389009,
+            "kobayashi_exponent_1_minus_1p5eps": 0.25,
+            "log10_Kobayashi_I_norm": 15.007776817300485,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          },
+          {
+            "w": -2.0,
+            "eps_phantom": 1.0,
+            "N_efolds": 66.34077763475567,
+            "log10_a_ratio": 28.811433651945045,
+            "kobayashi_exponent_1_minus_1p5eps": -0.5,
+            "log10_Kobayashi_I_norm": 0.3010299956639812,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          }
+        ]
+      },
+      {
+        "E_target_GeV": 10000000000000.0,
+        "log10_E_ratio": 24.60857523895879,
+        "log10_rho_ratio": 98.43430095583516,
+        "log10_H_ratio": 49.21715047791758,
+        "w_scan": [
+          {
+            "w": -1.01,
+            "eps_phantom": 0.01,
+            "N_efolds": 7555.1118006731795,
+            "log10_a_ratio": 3281.143365194502,
+            "kobayashi_exponent_1_minus_1p5eps": 0.985,
+            "log10_Kobayashi_I_norm": 3231.9327784860866,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          },
+          {
+            "w": -1.03,
+            "eps_phantom": 0.03,
+            "N_efolds": 2518.370600224393,
+            "log10_a_ratio": 1093.714455064834,
+            "kobayashi_exponent_1_minus_1p5eps": 0.955,
+            "log10_Kobayashi_I_norm": 1044.5173012153327,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          },
+          {
+            "w": -1.05,
+            "eps_phantom": 0.05,
+            "N_efolds": 1511.0223601346358,
+            "log10_a_ratio": 656.2286730389004,
+            "kobayashi_exponent_1_minus_1p5eps": 0.925,
+            "log10_Kobayashi_I_norm": 607.0453808282439,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          },
+          {
+            "w": -1.1,
+            "eps_phantom": 0.1,
+            "N_efolds": 755.5111800673179,
+            "log10_a_ratio": 328.1143365194502,
+            "kobayashi_exponent_1_minus_1p5eps": 0.85,
+            "log10_Kobayashi_I_norm": 278.96776711581833,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          },
+          {
+            "w": -1.2,
+            "eps_phantom": 0.2,
+            "N_efolds": 377.75559003365936,
+            "log10_a_ratio": 164.05716825972527,
+            "kobayashi_exponent_1_minus_1p5eps": 0.7,
+            "log10_Kobayashi_I_norm": 114.99491974179344,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          },
+          {
+            "w": -1.5,
+            "eps_phantom": 0.5,
+            "N_efolds": 151.1022360134637,
+            "log10_a_ratio": 65.62286730389009,
+            "kobayashi_exponent_1_minus_1p5eps": 0.25,
+            "log10_Kobayashi_I_norm": 17.007776817300485,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          },
+          {
+            "w": -2.0,
+            "eps_phantom": 1.0,
+            "N_efolds": 75.55111800673185,
+            "log10_a_ratio": 32.811433651945045,
+            "kobayashi_exponent_1_minus_1p5eps": -0.5,
+            "log10_Kobayashi_I_norm": 0.3010299956639812,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          }
+        ]
+      },
+      {
+        "E_target_GeV": 1e+16,
+        "log10_E_ratio": 27.60857523895879,
+        "log10_rho_ratio": 110.43430095583516,
+        "log10_H_ratio": 55.21715047791758,
+        "w_scan": [
+          {
+            "w": -1.01,
+            "eps_phantom": 0.01,
+            "N_efolds": 8476.145837870798,
+            "log10_a_ratio": 3681.143365194502,
+            "kobayashi_exponent_1_minus_1p5eps": 0.985,
+            "log10_Kobayashi_I_norm": 3625.9327784860866,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          },
+          {
+            "w": -1.03,
+            "eps_phantom": 0.03,
+            "N_efolds": 2825.381945956932,
+            "log10_a_ratio": 1227.0477883981673,
+            "kobayashi_exponent_1_minus_1p5eps": 0.955,
+            "log10_Kobayashi_I_norm": 1171.850634548666,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          },
+          {
+            "w": -1.05,
+            "eps_phantom": 0.05,
+            "N_efolds": 1695.2291675741592,
+            "log10_a_ratio": 736.2286730389003,
+            "kobayashi_exponent_1_minus_1p5eps": 0.925,
+            "log10_Kobayashi_I_norm": 681.0453808282437,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          },
+          {
+            "w": -1.1,
+            "eps_phantom": 0.1,
+            "N_efolds": 847.6145837870796,
+            "log10_a_ratio": 368.11433651945015,
+            "kobayashi_exponent_1_minus_1p5eps": 0.85,
+            "log10_Kobayashi_I_norm": 312.9677671158183,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          },
+          {
+            "w": -1.2,
+            "eps_phantom": 0.2,
+            "N_efolds": 423.80729189354025,
+            "log10_a_ratio": 184.05716825972527,
+            "kobayashi_exponent_1_minus_1p5eps": 0.7,
+            "log10_Kobayashi_I_norm": 128.99491974179344,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          },
+          {
+            "w": -1.5,
+            "eps_phantom": 0.5,
+            "N_efolds": 169.52291675741606,
+            "log10_a_ratio": 73.62286730389009,
+            "kobayashi_exponent_1_minus_1p5eps": 0.25,
+            "log10_Kobayashi_I_norm": 19.00777681730048,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          },
+          {
+            "w": -2.0,
+            "eps_phantom": 1.0,
+            "N_efolds": 84.76145837870803,
+            "log10_a_ratio": 36.811433651945045,
+            "kobayashi_exponent_1_minus_1p5eps": -0.5,
+            "log10_Kobayashi_I_norm": 0.3010299956639812,
+            "requires_NEC_violation": true,
+            "exceeds_unit_bound": true
+          }
+        ]
+      }
+    ],
+    "verdict": "NO_GO_CONFIRMED",
+    "verdict_summary": "No smooth cyclic return map exists in single-field canonical or Horndeski/KGB cosmology linking rho_DE to rho_dec without either violating NEC (phantom w < -1) and encountering the Kobayashi (2016) / LMR obstruction (c_s^2 <= 0, D_BS <= 0, or braiding singularity Theta = 0), with log10(I_Kob) = 917.2 at w = -1.03 and 101.0 at w = -1.20 for E_dec = 10^10 GeV."
+  },
+  "part2_bridge_b_decoupled_return_map": {
+    "energy_scale_hierarchy": {
+      "E_DE_GeV": 2.46277514e-12,
+      "H0_GeV": 1.4379119334826242e-42,
+      "Starobinsky_N_e": 55.0,
+      "H_inf_GeV": 14663228764933.197,
+      "V_inf_14_GeV": 7864541746957681.0,
+      "M_scalaron_GeV": 29701999713698.793,
+      "T_rh_max_GeV": 3230627075543611.0,
+      "log10_H_inf_over_H0": 55.00849732215643,
+      "log10_rho_inf_over_rho_DE": 110.01699464431286,
+      "log10_Hawking_Moss_exponent_B_HM": 232.37191773176983,
+      "spontaneous_dS_tunneling_feasible": false
+    },
+    "sympy_potential_structure": {
+      "sigma_Z2_even_residual": "0",
+      "S2_invariance_residual": "0",
+      "dV_dsigma": "2*sigma*u*(g2*u - kappa_s*cos(theta))",
+      "dV_dsigma_at_sigma_0": "0",
+      "d2V_dsigma2_at_sigma_0": "2*u*(g2*u - kappa_s*cos(theta))",
+      "sigma_0_is_exact_invariant_hyperplane": true,
+      "H_saddle_symbolic": [
+        [
+          "-2*Lambda0",
+          "-r0",
+          "0"
+        ],
+        [
+          "-r0",
+          "-4*lam",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    "parameters_from_bridge_json": {
+      "f": 0.35,
+      "mu0_H": 1.25,
+      "v2": 1.5,
+      "gam_u": 2.5,
+      "g_reset_max": 6.0,
+      "sigma_hat_c": 0.6666666666666666,
+      "N_active": 7.5,
+      "N_reset": 2.0,
+      "r0_portal": 6.0,
+      "kappa_s_dyn_working": 300.0,
+      "phase_jitter": 0.05
+    },
+    "fixed_points_and_eigenvalues": {
+      "symmetric_saddle_pi2_0_0": {
+        "coords": {
+          "theta": 1.5707963267948966,
+          "u": 0.0,
+          "sigma": 0.0
+        },
+        "hessian_eigenvalues": [
+          -9.816223142000794,
+          0.0,
+          3.433410642000794
+        ],
+        "classification": "unstable saddle in (theta, u), marginal in sigma"
+      },
+      "late_eon_vacuum_plus": {
+        "coords": {
+          "theta": 3.141592653589793,
+          "u": 1.0,
+          "sigma": 0.0
+        },
+        "hessian_eigenvalues": [
+          6.3828125,
+          12.0,
+          672.0
+        ],
+        "m_sigma_eff_sq": 672.0,
+        "all_eigenvalues_positive": true,
+        "classification": "strictly locally asymptotically stable minimum"
+      },
+      "late_eon_vacuum_minus": {
+        "coords": {
+          "theta": 0.0,
+          "u": -1.0,
+          "sigma": 0.0
+        },
+        "hessian_eigenvalues": [
+          6.3828125,
+          12.0,
+          672.0
+        ],
+        "m_sigma_eff_sq": 672.0,
+        "all_eigenvalues_positive": true,
+        "classification": "strictly locally asymptotically stable minimum"
+      },
+      "high_energy_reset_regime": {
+        "sigma_test": 1.0,
+        "sigma_hat_c_trigger": 0.6666666666666666,
+        "sigma_portal_flip_threshold": 0.1414213562373095,
+        "r_eff_at_sigma_0": 6.0,
+        "r_eff_at_sigma_1": -294.0,
+        "sign_flip_verified": true,
+        "m_u_eff_sq_at_sigma_1": 66.0,
+        "u_restored_to_zero": true
+      }
+    },
+    "conditional_discrete_return_map": {
+      "deterministic_map": "u_{n+1} = -u_n  (given external reset sigma: 0 -> sigma_init > sigma_c)",
+      "eigenvalues_zero_noise": [
+        1.0,
+        -1.0
+      ],
+      "eigenvalues_with_jitter_p": [
+        1.0,
+        -0.9
+      ],
+      "jitter_p_from_bridge": 0.05,
+      "ten_eon_strict_alternation_conditional": true
+    },
+    "autonomous_closed_return_map_exists": false,
+    "conditional_return_map_exists": true,
+    "verdict": "CONDITIONAL_ONLY_REQUIRES_EXTERNAL_RESET",
+    "verdict_summary": "A single coherent Bridge B parameter set (r_0=6, kappa_s=300, sigma_c=2/3, Starobinsky R^2 at N_e=55) yields a well-defined, S_2-invariant, period-2 conditional return map u_{n+1} = -u_n once sigma is externally reset above sigma_c. It does NOT yield an autonomous classical closed cyclic return map from sigma=0 back to the Starobinsky plateau because sigma=0 is an exact invariant hyperplane (dV/dsigma|_{sigma=0}=0) with strictly positive transverse mass squared (m_sigma^2 = 2(g^2 u^2 - kappa_s u c) > 0 at the anti-aligned late-eon vacua), separated by log10(rho_inf/rho_DE) = 110.0 decades and a Hawking-Moss exponent log10(B_HM) = 232.4."
+  }
+}
