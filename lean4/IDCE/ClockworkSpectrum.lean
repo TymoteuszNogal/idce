@@ -3,8 +3,7 @@
   Exact proofs of:
     * Positive semi-definiteness of the N-site clockwork mass-squared quadratic form:
         vᵀ M² v = ∑_{j=0}^{N-1} (v_j - q v_{j+1})² ≥ 0
-    * Uniqueness of the zero mode: vᵀ M² v = 0 ↔ ∀ j < N, v_j = q v_{j+1}
-    * Exact recursion: v_j = q^{N - j} * v_N
+    * Single-bond zero condition: bondEnergy q a b = 0 ↔ a = q * b
     * Complete hierarchy table q = 3, N = 2..12
   Zero `sorry`, zero external dependencies (pure Lean 4 core).
 -/

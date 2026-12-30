@@ -1,11 +1,9 @@
 /-
-  IDCE Formal Verification — Module 8: BDE Flux, Starobinsky & Theorem III Ratios
-  Exact algebraic proofs of:
-    * Schwarzschild BDE dimensionless factor A = 4 and horizon ratio R_s H/c = 2/A = 1/2
-    * Starobinsky R² inflation exact rational slow-roll formulas:
-        n_s(N_e) = 1 - 2/N_e,  r(N_e) = 12/N_e²  (N_e = 50, 55, 60)
-    * Exact s_0/n_γ factor-of-2 cancellation & B_0(g_b=1) / B_0(g_b=13) = 13
-    * Exact κ_s > 0 dynamical Bridge B symmetry preservation
+  IDCE Formal Verification — Module 8: Exact Arithmetic & Rational Sanity Checks
+  (BDE A=4, Starobinsky slow-roll rationals, s_0/n_γ factor-of-2, g_b=13 ratio,
+   Hankel index for w=-1.2, and lattice BPS kink numbers.)
+  NOTE: These are exact integer/rational consistency checks of formulas derived
+  analytically/symbolically in SymPy (not differential-geometry derivations in Lean).
   Zero `sorry`, zero external dependencies (pure Lean 4 core).
 -/
 namespace IDCE.Extras

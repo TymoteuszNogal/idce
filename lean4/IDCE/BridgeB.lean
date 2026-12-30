@@ -60,12 +60,12 @@ theorem ten_eon_strict_alternation :
 theorem ten_eon_zero_net_branch :
     (List.range 10).foldl (fun acc n => acc + branch n) 0 = 0 := by decide
 
-/-- Exact exponent check for Bridge A failure:
-    log10(ξ_u) > 103 at UV-1 (catastrophic Planck-mass / unitarity breakdown). -/
+/-- Arithmetic threshold record for Bridge A failure (from Python audit):
+    log10(ξ_u) > 103 at UV-1 and > 114 at UV-4 (not derived from QFT inside Lean). -/
 theorem bridge_a_catastrophic_xi : (103 : Int) > 2 ∧ (114 : Int) > 103 := by decide
 
-/-- Exact exponent check for Bridge C failure (Kobayashi integral):
-    log10(I_Kob) = 101 > 0 (and 917 at w = -1.03). -/
+/-- Arithmetic threshold record for Bridge C failure (from Python audit):
+    log10(I_Kob) = 101 at w = -1.20 and 917 at w = -1.03 (not derived from ODE inside Lean). -/
 theorem bridge_c_kobayashi_violation : (101 : Int) > 0 ∧ (917 : Int) > 101 := by decide
 
 end IDCE.BridgeB

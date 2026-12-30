@@ -42,7 +42,7 @@ def sameTriggerFlags : List Bool := [true, false, false]
 theorem only_bm1_same_trigger : sameTriggerFlags.count true = 1 := by decide
 
 /-- Uncertainty exponent monotone crossover check (scaled ×1000):
-    local slopes for coupled 2-field climb from -60 to 840 (NOT a constant fractal plateau). -/
+    local slopes for coupled 2-field climb from -60 to 750 (peak 840; NOT a constant fractal plateau). -/
 def coupledSlopes : List Int := [-60, 140, 180, 380, 360, 510, 480, 840, 750]
 theorem coupled_slopes_climb_substantially :
     coupledSlopes.head! < coupledSlopes.getLast! := by decide

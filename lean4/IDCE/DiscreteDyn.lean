@@ -2,8 +2,8 @@
   IDCE Formal Verification — Module 16: Discrete Markov Chains & Memory Lifetime
   Exact proofs of:
     * Column-sum conservation for convex combinations of probability vectors
-    * Geometric decay of period-2 signed correlation: (-λ)^k alternates sign
-    * Strict positivity of memory-lifetime proxy N_mem = -1/ln|λ_2| when 0 < |λ_2| < 1
+    * Geometric decay of period-2 signed correlation: (-r)^n alternates sign
+    * Spectral gap λ_2 lies strictly inside (-S, S) for 0 < p < S
     * Exact invariance of circle winding parity W mod 2 under 2π shifts
   Zero `sorry`, zero external dependencies (pure Lean 4 core).
 -/

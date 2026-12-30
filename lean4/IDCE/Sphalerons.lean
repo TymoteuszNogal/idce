@@ -4,7 +4,7 @@
     * Above T_EW: B/(B-L) = (8 N_g + 4 N_H) / (22 N_g + 13 N_H) = 28/79 for (N_g=3, N_H=1)
     * Below T_EW: B/(B-L) = 4(2 N_g + N_H + 2) / (24 N_g + 13 N_H + 26) = 12/37 for (N_g=3, N_H=1)
     * Exact charge neutrality Q_above = 2 N_H μ_H0 + 4 N_g μ_H0 + 8 N_g μ_uL
-    * SM free-gas charge sum ∑ g_f q_f² = 13 (16 with 3 right-handed neutrinos)
+    * SM free-gas B−L charge sum ∑ g_f (B−L)_f² = 13 (16 with 3 right-handed neutrinos)
   Zero `sorry`, zero external dependencies (pure Lean 4 core).
 -/
 namespace IDCE.Sphalerons

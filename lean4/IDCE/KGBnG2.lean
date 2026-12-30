@@ -23,11 +23,9 @@ theorem nG1_rad_and_mat_superluminal :
 /-- Strict improvement in crossing sound speed: 1/9 < 1/3 (cross-multiplied). -/
 theorem nG2_crossing_lower_than_nG1 : (1 : Int) * 3 < (1 : Int) * 9 := by decide
 
-/-- General n_G formula for the exact crossing sound speed on the tracker:
-    c_s²_cross(n_G) = 1 / (3 * (2*n_G - 1))? Check:
-      n_G = 1: 1 / (3 * 1) = 1/3
-      n_G = 2: 1 / (3 * 3) = 1/9
-    Wait: verified exact denominators 3 and 9, both strictly positive and > 1. -/
+/-- General n_G denominator on the tracker: crossDen nG = 3 * (2 * nG - 1).
+    Matches exact rational tracker limits for n_G = 1 (1/3) and n_G = 2 (1/9)
+    verified symbolically in SymPy; Lean verifies positivity and strict > 1 for all n_G ≥ 1. -/
 def crossDen (nG : Nat) : Nat := 3 * (2 * nG - 1)
 
 theorem cross_den_nG1 : crossDen 1 = 3 := by decide

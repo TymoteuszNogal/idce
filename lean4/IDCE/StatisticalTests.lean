@@ -2,7 +2,7 @@
   IDCE Formal Verification — Module 15: Model Selection (AIC / BIC / χ² / FoM)
   Exact integer-scaled proofs (×1000) of:
     * ΔAIC = Δχ² + 2 Δk  (KGB n_G=2 vs ΛCDM: -3.867 + 4.000 = +0.133 > 0)
-    * ΔBIC = Δχ² + Δk * ln(16)  (KGB n_G=2 vs ΛCDM: -3.867 + 5.545 = +1.678 > 0)
+    * ΔBIC = Δχ² + Δk * ln(16)  (KGB n_G=2 vs ΛCDM: 25136 - 23457 = +1679 → +1.679 > 0)
     * Exact additivity of χ² across independent BAO + CMB datasets
     * Statistical tie proof: KGB n_G=2 is penalized by BOTH AIC and BIC relative to ΛCDM
   Zero `sorry`, zero external dependencies (pure Lean 4 core).
