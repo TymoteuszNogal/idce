@@ -12,4 +12,6 @@ lean_lib IDCE where
              `IDCE.TheoremIV, `IDCE.TheoremV, `IDCE.BridgeB,
              `IDCE.StatisticalTests, `IDCE.DiscreteDyn, `IDCE.Extras, `IDCE.All,
              `IDCE.ISWNoGo, `IDCE.CyclicNoGo, `IDCE.Identifiability,
-             `IDCE.ISWIsland, `IDCE.KGBClassification, `IDCE.GlobalNoGo, `IDCE.DiscoveryAll]
+             `IDCE.ISWIsland, `IDCE.KGBClassification, `IDCE.GlobalNoGo, `IDCE.DiscoveryAll,
+             `IDCE.ImpossibilityBridge, `IDCE.ImpossibilityKGBDesi,
+             `IDCE.ImpossibilityBaryo, `IDCE.ImpossibilityGWObs, `IDCE.ImpossibilityAll]
