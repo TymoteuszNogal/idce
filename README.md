@@ -1,7 +1,7 @@
-# IDCE — Information-Driven Cyclic Evolution (Cyclic Cosmology & Lean 4 Formal Proofs)
+﻿# IDCE — Information-Driven Cyclic Evolution (Cyclic Cosmology & Lean 4 Formal Proofs)
 
 **Author:** Tymoteusz Nogal  
-**Live site:** https://tymeeekkkk.github.io/idce/  
+**Live site:** https://TymoteuszNogal.github.io/idce/  
 **Full Monograph PDF (502 pp., PL):** [`pdf/idce_monografia_pl.pdf`](pdf/idce_monografia_pl.pdf)
 
 > Note on naming: the project uses **IDCE** (*Information-Driven Cyclic Evolution* / *Ewolucja Cykliczna Napędzana Informacją*; also discussed in earlier notes as *Informational Debt in a Cyclic Universe* — cyclic cosmology, scalar-field memory, baryon asymmetry alternation, Horndeski/KGB dark energy, and machine-checked Lean 4 proofs).
