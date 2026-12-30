@@ -106,7 +106,7 @@
               <strong>Co udało się udowodnić:</strong> sześć twierdzeń i analiz (Tw. I–VI), dwuetapowy most resetu cyklu (Bridge B: $10/10$ aktywnych eonów), zespół 20 symulacji sieciowych 2D FFT oraz ściśle podświetlny model KGB $n_G = 2$ (statystyczny remis z $\Lambda$CDM: $\Delta\mathrm{AIC}=+0.13$, $\Delta\mathrm{BIC}=+1.68$).
             </li>
             <li>
-              <strong>Co obaliliśmy i jakie są napięcia:</strong> odrzucamy nawrót LQC jako odbicie, bariony jako nośnik pamięci, duchy lorentzowskie, czysty quintom ($0/790$ przejść), most krzywiznowy $\xi_u R$, beyond-Horndeski/DHOST oraz jednoskalowe EFT ($\kappa \ge 10^{-4}$). Uczciwie raportujemy też napięcie ISW dla KGB $n_G=2$ ($\mathrm{g\text{-}ISW} = 0$) i brak fraktalnego plateau dla granic basenów.
+              <strong>Co obaliliśmy i jakie są napięcia:</strong> odrzucamy nawrót LQC jako odbicie, bariony jako nośnik pamięci, duchy lorentzowskie, czysty quintom ($0/790$ przejść), most krzywiznowy $\xi_u R$ oraz jednoskalowe EFT ($\kappa \ge 10^{-4}$). Uczciwie raportujemy też napięcie ISW dla starego KGB $n_G=2$ ($\mathrm{g\text{-}ISW} = 0$, <em>naprawione w paśmie $\alpha_M \neq 0$ niżej</em>) oraz brak fraktalnego plateau dla granic basenów.
             </li>
             <li>
               <strong>Status programu badawczego:</strong> to otwarty program z dowiedzionymi twierdzeniami i jawnie nazwanymi lukami — brak jeszcze sieci 3D HPC, pełnych łańcuchów MCMC z <code>hi_class</code> oraz jednego pola łączącego późną ciemną energię ($2.46\text{ meV}$) z wysoką skalą $E_{\rm dec}$.
@@ -623,7 +623,7 @@
               Na dokładnym rozwiązaniu tła dla $n_G = 2$ ($g_3 = 0.04, \lambda = -1, \alpha = 0$) sprawdziliśmy quasi-statyczną ewolucję zaburzeń: przy $\alpha_M = \alpha_T = 0$ mamy $\mu = \Sigma \in [1.013, 1.477]$. Przewidywany wzrost struktury pasuje do SDSS/eBOSS DR16 niemal tak samo dobrze jak $\Lambda$CDM (<strong>$\chi^2_{f\sigma_8} = 6.06$ vs $6.19$</strong>, $\sigma_8 = 0.835$).
             </p>
             <p>
-              Uczciwa diagnostyka ujawnia jednak poważną przeszkodę: pogłębiający się potencjał Weyla daje <strong>dodatnią pochodną $d\ln(\Sigma D/a)/d\ln a = +0.324$ przy $z = 0$</strong> (zamiast $-0.481$ w $\Lambda$CDM), co oznacza <strong>ujemną korelację galaktyka–ISW</strong> — znane napięcie Renk i in. (2017) dla modeli z silnym braidingiem.
+              Uczciwa diagnostyka ujawnia jednak poważną przeszkodę w czysto minimalnym KGB ($\alpha_M=0$): pogłębiający się potencjał Weyla daje <strong>dodatnią pochodną $d\ln(\Sigma D/a)/d\ln a = +0.324$ przy $z = 0$</strong> (zamiast $-0.481$ w $\Lambda$CDM), co oznacza <strong>ujemną korelację galaktyka–ISW</strong> — znane napięcie Renk i in. (2017). <em>Naprawa:</em> włączenie biegnącej masy Plancka $\alpha_{M0} \in [0.010, 0.140]$ przy $\alpha_{B0} \in [-0.420, -0.190]$ usuwa ten problem (patrz sekcja wyników niżej: $I_{\rm ISW}(0)=-0.5623$).
             </p>
           </div>
 
@@ -697,7 +697,7 @@
                 <td><strong>$11.27$</strong></td>
                 <td><strong>$-3.87$</strong></td>
                 <td><strong>$[0.102, 0.335]$</strong></td>
-                <td><span class="tag tag-teal">remis statystyczny</span> Ściśle podświetlny, bezduchowy, $z_\times = 0.374$, $w_0 = -0.925$; $\Delta\mathrm{AIC} = +0.13$, $\Delta\mathrm{BIC} = +1.68$ ($1.46\sigma$). Napięcie ISW ($\mathrm{g\text{-}ISW}=0$) i luka do $E_{\rm dec}$ ($2.46\text{ meV}$) pozostają otwarte.</td>
+                <td><span class="tag tag-teal">remis statystyczny</span> Ściśle podświetlny, bezduchowy, $z_\times = 0.374$, $w_0 = -0.925$; $\Delta\mathrm{AIC} = +0.13$, $\Delta\mathrm{BIC} = +1.68$ ($1.46\sigma$). Napięcie ISW dla $\alpha_M=0$ (<em>naprawione w paśmie $\alpha_M \neq 0$ niżej</em>); luka do $E_{\rm dec}$ ($2.46\text{ meV}$) pozostaje otwarta.</td>
               </tr>
             </tbody>
           </table>
@@ -744,7 +744,7 @@
           <div class="status-col">
             <h3>Co pozostaje otwarte</h3>
             <ul>
-              <li><strong>Napięcie ISW w KGB $n_G = 2$:</strong> dodatni dryf potencjału Weyla ($+0.324$) daje ujemną korelację galaktyka–ISW (Renk 2017) — wymaga pełnego testu <code>hi_class</code>.</li>
+              <li><strong>Napięcie ISW w KGB $n_G = 2$ ($\alpha_M=0$):</strong> dodatni dryf potencjału Weyla ($+0.324$) naprawiony w paśmie $\alpha_M \neq 0$ ($I_{\rm ISW}(0)=-0.5623$, <code>isw_band_robustness.py</code>) — pełny test w <code>hi_class</code> nadal zalecany.</li>
               <li><strong>Połączenie KGB z resetem i P-ACT:</strong> jedno pole łączące $2.46\text{ meV}$ z $E_{\rm dec}$ pozostaje otwarte; Starobinsky ($n_s=0.965$) ma napięcie $\sim 2.8\sigma$ vs P-ACT-LB-BK18.</li>
               <li><strong>Sieć 3D HPC i bias ścian:</strong> dwie polaryzacje GW ($h_+, h_\times$), dyfuzja barionów oraz bias ścian kończący podgrzewanie na szczycie ($f_{\rm rad}=20.8\%$).</li>
               <li><strong>Sekwestracja termiczna UV-1:</strong> spełnia <strong>7/9</strong> ścisłych testów; w jednej temperaturze $T_{\rm rh} &lt; f$ wymaga $E_{\rm dec} \ge 7.644\times 10^{11}\text{ GeV}$.</li>
