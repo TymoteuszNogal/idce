@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IDCE: Information-Driven Cyclic Evolution (Cyclic Cosmology &amp; Lean 4) | Tymoteusz Nogal</title>
+  <meta name="description" content="IDCE (Information-Driven Cyclic Evolution / Informational Debt in a Cyclic Universe): open theoretical cosmology project by Tymoteusz Nogal (Gdańsk, Poland) — repaired ISW-safe α_M band on DESI Dovekie CPL, 29 Lean 4.37.1 proof files (zero sorry), Mathlib v4.37.1 continuous proofs, hi_class configs, English short paper PDF, and 502-page Polish monograph.">
+  <meta name="keywords" content="IDCE, Information-Driven Cyclic Evolution, Informational Debt in a Cyclic Universe, cyclic cosmology, Horndeski, KGB, DHOST, DESI DR2, ISW, Lean 4, Mathlib, formal verification, hi_class, Tymoteusz Nogal">
+  <meta name="author" content="Tymoteusz Nogal">
+  <link rel="canonical" href="https://tymoteusznogal.github.io/idce/en.html">
+  <link rel="alternate" hreflang="pl" href="https://tymoteusznogal.github.io/idce/">
+  <link rel="alternate" hreflang="en" href="https://tymoteusznogal.github.io/idce/en.html">
+  <meta property="og:title" content="IDCE: Information-Driven Cyclic Evolution | Lean 4 &amp; Cyclic Cosmology">
+  <meta property="og:description" content="Open cyclic cosmology research project: repaired ISW-safe α_M band (100% MC survival at ±20%), 29 Lean 4.37.1 files (zero sorry), Mathlib v4.37.1 continuous proofs, English preprint PDF, and 502-page monograph.">
+  <meta property="og:url" content="https://tymoteusznogal.github.io/idce/en.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231f3b63'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-size='22' font-weight='700' fill='%23f6f4ef'%3EID%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/katex/katex.min.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="IDCE, home">
+        <span>IDCE</span>
+      </a>
+
+      <nav class="site-nav" id="main-nav" aria-label="Section navigation">
+        <a href="#overview">Overview</a>
+        <a href="#isw-repair">ISW Repair</a>
+        <a href="#red-team">Red-Team &amp; Lean 4</a>
+        <a href="#unification">Occam Audit</a>
+        <a href="#downloads">Downloads</a>
+        <a href="index.html" style="font-weight:700;color:#1f3b63">PL</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Open Research Program &bull; Cyclic Cosmology &amp; Formal Verification</p>
+          <h1 id="hero-title">Can a cyclic Universe remember its previous cycle without breaking physics?</h1>
+          <p class="hero-lead">
+            <strong>IDCE</strong> (<em>Information-Driven Cyclic Evolution</em>, also discussed as <em>Informational Debt in a Cyclic Universe</em>) is an open theoretical cosmology project by <strong>Tymoteusz Nogal</strong> (Gdańsk, Poland). It investigates whether a scalar field can carry baryon-asymmetry parity across cosmic eons — and backs every algebraic, inductive, and no-go step with machine-checked <strong>Lean 4.37.1</strong> and <strong>Mathlib v4.37.1</strong> proofs.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="pdf/idce_short_paper_en.pdf" download>Download Short Paper (EN, PDF)</a>
+            <a class="btn" href="pdf/idce_monografia_pl.pdf" download>Full Monograph (PL, 502 pp.)</a>
+            <a class="btn" href="https://github.com/TymoteuszNogal/idce" rel="noopener noreferrer">GitHub Repository</a>
+          </div>
+        </div>
+
+        <aside class="status-ledger" aria-labelledby="ledger-title">
+          <h2 class="status-ledger-title" id="ledger-title">Scientific Honesty Ledger</h2>
+          <ul class="status-ledger-list">
+            <li><strong>What is repaired:</strong> the ISW sign tension in old minimally coupled KGB $n_G=2$ ($I_{\rm ISW}(0)=+0.3242$) is resolved in a broad, GW170817- and Crisostomi-safe band ($\alpha_{M0}\in[0.010,0.140]$, $\alpha_{B0}\in[-0.420,-0.190]$, $\alpha_{K0}\gtrsim 0.8$): <strong>$I_{\rm ISW}(0)=-0.5623$</strong>, <strong>$\chi^2_{f\sigma_8}=5.682$</strong>, <strong>100% MC survival ($\pm 20\%$)</strong>.</li>
+            <li><strong>What is formally proven:</strong> <strong>29 Lean 4.37.1 files</strong> (<code>lake build</code>: <strong>61/61 jobs</strong>, <strong>200</strong> <code>#print axioms</code> checks, zero <code>sorry</code>) plus <strong>2 continuous real-analysis files in Mathlib v4.37.1</strong> on $\mathbb{R}$.</li>
+            <li><strong>What is strictly impossible (no-go):</strong> smooth 1-field canonical/NEC cyclic closure, guaranteed infinite $\mathbb{Z}_2\times\mathbb{Z}_2'$ baryon alternation ($1/2^N\to 0$), and single-scale EFT dual-channel detection ($\mathrm{SNR}\ge 8$ with $S_B\ge S_B^{\rm CMBS4}$).</li>
+            <li><strong>What remains open:</strong> full Boltzmann (<code>hi_class</code>) MCMC runs on Planck PR4 + tomographic g-ISW, 3D HPC lattice simulations, and independent human peer review.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="overview" aria-labelledby="overview-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-number">01 &bull; Overview</span>
+          <h2 id="overview-title">What the project tests and why it matters</h2>
+          <p class="section-lead">
+            Mathematics and Lean 4 prove logical consequences of equations — they do not empirically prove that our Universe is cyclic. IDCE cleanly separates verified mathematical theorems, repaired observational windows, and open empirical questions.
+          </p>
+        </div>
+
+        <div class="status-matrix">
+          <div class="status-col status-col-ok">
+            <h3>Verified &amp; Repaired</h3>
+            <ul>
+              <li><strong>Exact KGB/ISW classification:</strong> <code>ISWNoGo.lean</code> &amp; <code>KGBClassification.lean</code> prove the pure-kinetic tracker no-go for all $n_G\ge 1$, $\ell$-invariance of $\Delta_{\rm sub}$, and $n_G=2$ vs $n_G=1$ shrinking of the superluminal zone.</li>
+              <li><strong>ISW-safe $\alpha_M\neq 0$ band:</strong> $467/1{,}537$ ($30.38\%$) of the 2D $(\alpha_{M0},\alpha_{B0})$ plane passes all stability, $c_T=1$, $|M_*^2-1|\le 0.10$, $\chi^2_{f\sigma_8}&lt;10$, and $I_{\rm ISW}&lt;0$ checks.</li>
+              <li><strong>Early-time safety:</strong> $M_*^2(z=1100)=M_*^2(z=10^9)=0.9560$ at the $\alpha_{K0}=1.5$ center point.</li>
+              <li><strong>20-seed 2D FFT lattice &amp; UV EFT:</strong> exploratory non-perturbative simulations and clockwork/seesaw consistency checks.</li>
+            </ul>
+          </div>
+
+          <div class="status-col status-col-fail">
+            <h3>Ruled Out (No-Go)</h3>
+            <ul>
+              <li><strong>1-field LQC bounce for $w&lt;-1$:</strong> forces turnaround $\dot H(\rho_c)&lt;0$, not a bounce.</li>
+              <li><strong>Smooth 1-field Horndeski bridge:</strong> conditionally blocked by Kobayashi (2016) / LMR (2016) &amp; NEC (7 explicit loopholes documented).</li>
+              <li><strong>Infinite $\mathbb{Z}_2\times\mathbb{Z}_2'$ alternation:</strong> $P_{\rm alt}(N)=1/2^N\to 0$; any Markov error $p_{\rm err}&gt;0$ vanishes exponentially.</li>
+              <li><strong>Single-scale EFT dual-channel:</strong> $\mathrm{SNR}\ge 8$ with $S_B\ge S_B^{\rm CMBS4}$ and $T_{\rm rh}\ge 10^9$ GeV is strictly blocked.</li>
+            </ul>
+          </div>
+
+          <div class="status-col">
+            <h3>Open Empirical Tests</h3>
+            <ul>
+              <li><strong>Full Boltzmann <code>hi_class</code> run:</strong> ready-to-use <code>.ini</code> files provided in <code>research/hi_class_configs/</code>.</li>
+              <li><strong>Tomographic g-ISW measurement:</strong> breaks the $\Lambda$CDM degeneracy ($9\text{–}18\sigma$ forecast for KGB $n_G=2$).</li>
+              <li><strong>3D HPC lattice:</strong> two GW polarizations ($h_+, h_\times$) and causal baryon diffusion.</li>
+              <li><strong>Independent peer review:</strong> standalone English short paper prepared for Zenodo / arXiv.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="isw-repair" aria-labelledby="isw-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-number">02 &bull; Core Result</span>
+          <h2 id="isw-title">Repairing the ISW Tension on DESI Dovekie CPL</h2>
+          <p class="section-lead">
+            Dense scan of 22,589 models (<code>impossibility_dhost_cpl.py</code>) and 6,148 robustness grid checks (<code>isw_band_robustness.py</code>) along $w_0=-0.803$, $w_a=-0.720$ with $\beta_1=\alpha_T=0$ and $\alpha_i=\alpha_{i0}\Omega_{\rm DE}/\Omega_{\rm DE0}$.
+          </p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Metric</th>
+                <th>$\Lambda$CDM ($\Omega_m=0.3007$)</th>
+                <th>Old KGB $n_G=2$ ($\alpha_M=0$)</th>
+                <th>Witness ($\alpha_{K0}=0.811$)</th>
+                <th>Center ($\alpha_{K0}=1.500$)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>$I_{\rm ISW}(0)$ (need $&lt;0$)</td><td>$-0.4865$</td><td><strong>$+0.3242$ (fail)</strong></td><td><strong>$-0.5277$</strong></td><td><strong>$-0.5623$</strong></td></tr>
+              <tr><td>$\max I_{\rm ISW}(z\le 2)$</td><td>$&lt;0$</td><td>$&gt;0$</td><td>$-0.0074$</td><td>$-0.0067$</td></tr>
+              <tr><td>$A_{\rm ISW}(z=0.5)$</td><td>$1.00$</td><td>$-0.81$</td><td>$0.98$</td><td>$1.08$</td></tr>
+              <tr><td>$\chi^2_{f\sigma_8}$ (6 eBOSS)</td><td>$6.197$</td><td>$6.064$</td><td><strong>$5.856$</strong></td><td><strong>$5.682$</strong></td></tr>
+              <tr><td>$c_s^2$ ($z\le 2$)</td><td>—</td><td>stable</td><td>$[0.309, 0.773]$</td><td>$[0.372, 0.505]$</td></tr>
+              <tr><td>$M_*^2(z=1100)=M_*^2(z=10^9)$</td><td>$1.000$</td><td>$1.000$</td><td>$0.9833$</td><td>$0.9560$</td></tr>
+              <tr><td>MC survival ($\pm 20\%$)</td><td>—</td><td>—</td><td>$52.2\%$</td><td><strong>$100.0\%$ ($400/400$)</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="red-team" aria-labelledby="rt-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-number">03 &bull; Formal Verification</span>
+          <h2 id="rt-title">Lean 4.37.1, Mathlib v4.37.1 &amp; Red-Team Impossibility Suite</h2>
+          <p class="section-lead">
+            Zero <code>sorry</code>, zero <code>admit</code>, zero custom axioms — only standard Lean core axioms (<code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>).
+          </p>
+        </div>
+
+        <div class="downloads-featured">
+          <div>
+            <h3>Pure Lean 4.37.1 (29 files, 61/61 jobs, 200 axiom checks)</h3>
+            <p>
+              Covers core modules (<code>LQC</code>, <code>LQCExact</code>, <code>BigRipBDE</code>, <code>Sphalerons</code>, <code>ParityTheorem</code>, <code>Clockwork</code>, <code>ClockworkSpectrum</code>, <code>KGBDiscriminant</code>, <code>KGBnG2</code>, <code>TheoremIII</code>–<code>V</code>, <code>BridgeB</code>, <code>StatisticalTests</code>, <code>DiscreteDyn</code>, <code>Extras</code>), discovery modules (<code>ISWNoGo</code>, <code>ISWIsland</code>, <code>CyclicNoGo</code>, <code>Identifiability</code>, <code>KGBClassification</code>, <code>GlobalNoGo</code>), and red-team impossibility modules (<code>ImpossibilityBridge</code>, <code>ImpossibilityKGBDesi</code>, <code>ImpossibilityBaryo</code>, <code>ImpossibilityGWObs</code>), audited by <code>All.lean</code>, <code>DiscoveryAll.lean</code>, and <code>ImpossibilityAll.lean</code>.
+            </p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:0.5rem;flex-shrink:0">
+            <a class="btn" href="https://github.com/TymoteuszNogal/idce/tree/main/lean4" rel="noopener noreferrer">lean4/ (29 files)</a>
+            <a class="btn" href="https://github.com/TymoteuszNogal/idce/tree/main/lean4-mathlib" rel="noopener noreferrer">lean4-mathlib/ (ℝ)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="unification" aria-labelledby="unif-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-number">04 &bull; Occam Audit</span>
+          <h2 id="unif-title">Minimal Unification vs. Full 6-Sector Stack</h2>
+          <p class="section-lead">
+            Exact parameter counts and information criteria (<code>minimal_unification_test.py</code>) on the joint compressed dataset ($N=23$: DESI DR2 + Planck CHW2019 + 6 eBOSS $f\sigma_8$ + g-ISW proxy).
+          </p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Architecture</th>
+                <th>Extra fields</th>
+                <th>$k_{\rm extra}$</th>
+                <th>$\Delta\mathrm{AIC}$ ($N=23$)</th>
+                <th>$\Delta\mathrm{BIC}$ ($N=23$)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>$\Lambda$CDM</td><td>$0$</td><td>$0$</td><td>$0.00$</td><td>$0.00$</td></tr>
+              <tr><td>1-field Horndeski EFT (witness, Dovekie)</td><td>$1$</td><td>$5$</td><td>$-12.69$</td><td>$-7.02$</td></tr>
+              <tr><td>1-field Horndeski EFT (MCMC best-fit)</td><td>$1$</td><td>$5$</td><td>$-14.63$</td><td>$-8.96$</td></tr>
+              <tr><td>2-field minimal $(\varphi, \sigma)$</td><td>$2$</td><td>$8$</td><td>$-8.63$</td><td>$+0.45$</td></tr>
+              <tr><td>Full 6-sector IDCE stack</td><td>$\ge 14$</td><td>$\ge 19$</td><td>$+13.37$</td><td>$+34.94$</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:0.8rem;font-size:0.95rem;color:#4b5563">
+          On RSD alone ($N=6$), $\Lambda$CDM wins against every extended model ($\Delta\mathrm{BIC}=+4.56$ to $+33.23$). Exact obstructions prevent collapsing everything into 2 fields: the Starobinsky scalaron has $M_s/H_0=2.20\times 10^{55}$, and dropping the $\mathbb{Z}_2$-odd bit $u=\mathrm{sgn}(\chi)$ yields $0/10$ branch flips.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="downloads" aria-labelledby="dl-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-number">05 &bull; Downloads &amp; Reproducibility</span>
+          <h2 id="dl-title">Papers, Proofs, Code &amp; <code>hi_class</code> Configs</h2>
+        </div>
+
+        <div class="downloads-featured">
+          <div>
+            <h3>English Short Paper (arXiv / Zenodo Ready, PDF &amp; LaTeX)</h3>
+            <p>Crisp, referee-ready standalone English paper covering the exact KGB/ISW algebraic classification, the repaired ISW-safe $\alpha_M\neq 0$ band, the Occam/minimal unification audit, and the Lean 4.37.1 &amp; Mathlib v4.37.1 no-go proofs.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:0.5rem;flex-shrink:0">
+            <a class="btn btn-primary" href="pdf/idce_short_paper_en.pdf" download>Download EN PDF</a>
+            <a class="btn" href="https://github.com/TymoteuszNogal/idce/tree/main/paper_short_en" rel="noopener noreferrer">LaTeX Source</a>
+          </div>
+        </div>
+
+        <div class="downloads-featured" style="margin-top:1.2rem">
+          <div>
+            <h3>Full Monograph (Polish, 502 pages A4) &amp; Research Archive</h3>
+            <p>Unabridged 502-page monograph (14.51 MiB / 15.22 MB, 32 PDF bookmarks, 0 KaTeX errors), Appendix E (all 29 Lean 4 files), Appendix I (red-team &amp; Mathlib synthesis), 13 Python scripts with JSON outputs, joint MCMC, and <code>hi_class</code> <code>.ini</code> configs.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:0.5rem;flex-shrink:0">
+            <a class="btn" href="pdf/idce_monografia_pl.pdf" download>Monograph PL (PDF)</a>
+            <a class="btn" href="https://github.com/TymoteuszNogal/idce/tree/main/research" rel="noopener noreferrer">Scripts &amp; hi_class</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Tymoteusz Nogal</strong> &bull; Gdańsk, Poland &bull; <a href="https://github.com/TymoteuszNogal/idce">github.com/TymoteuszNogal/idce</a> &bull; <a href="llms.txt">llms.txt</a> &bull; <a href="index.html">Wersja polska (PL)</a></p>
+    </div>
+  </footer>
+
+  <script defer src="assets/katex/katex.min.js"></script>
+  <script defer src="assets/katex/auto-render.min.js"></script>
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      if (window.renderMathInElement) {
+        renderMathInElement(document.body, {
+          delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}],
+          throwOnError: false
+        });
+      }
+    });
+  </script>
+</body>
+</html>

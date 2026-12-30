@@ -6,8 +6,10 @@ Note on alternative naming: the project is formally titled **IDCE (Information-D
 
 ## Primary Links
 
-- Website: https://tymoteusznogal.github.io/idce/
+- Website (PL): https://tymoteusznogal.github.io/idce/
+- Website (EN): https://tymoteusznogal.github.io/idce/en.html
 - GitHub Repository: https://github.com/TymoteuszNogal/idce
+- English Short Paper PDF (arXiv/Zenodo ready): https://tymoteusznogal.github.io/idce/pdf/idce_short_paper_en.pdf
 - Full Monograph PDF (502 pp., Polish): https://tymoteusznogal.github.io/idce/pdf/idce_monografia_pl.pdf
 - Short English Preprint (arXiv/Zenodo ready): https://github.com/TymoteuszNogal/idce/tree/main/paper_short_en
 - Lean 4.37.1 Proofs (`lake build` 61/61, 200 `#print axioms` checks, 0 `sorry`): https://github.com/TymoteuszNogal/idce/tree/main/lean4
