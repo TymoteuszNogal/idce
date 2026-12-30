@@ -5160,7 +5160,7 @@ z
    </g>
    <g clip-path="url(#p5582a074af)">
     <image xlink:href="data:image/png;base64,
-iVBORw0KGgoAAAANSUhEUgAAAJ0AAADUCAYAAACGcSFyAAACZElEQVR4nO3bMYpCMQBF0TikUqZ2/+tyBQraiM3AqGvwg9ePnNMHQri8LpvD6f4YvGz7f/ZqC/0sPQhLiY6c6MiJjpzoyImOnOjIiY6c6MiJjpzoyImOnOjIiY6c6MiJjpzoyImOnOjIiY7cHCvm88t3snTkREdOdORER0505ERHTnTkREdOdORER0505ERHTnTkREdOdORER0505ERHTnTkREduznkZa/U3N5++Am9g6ciJjpzoyImOnOjIiY6c6MiJjpzoyImOnOjIiY6c6MiJjpzoyImOnOjIiY6c6MiJjpzoyImOnOjIiY6c6MiJjpzoyImOnOjIiY6c6MiJjpzoyImOnOjIiY6c6MiJjpzoyImOnOjIiY6c6MiJjpzoyImOnOjIiY6c6MiJjpzoyImOnOjIiY6c6MiJjpzoyImOnOjIiY6c6BAd38/SkRMdOdGREx050ZETHTnRkRMdOdGREx050ZETHTnRkRMdOdGREx050ZETHTnRkRMdOdGREx050ZETHTnRkRMdOdGREx050ZETHTnRkRMdOdGREx050ZETHTnRkRMdOdGREx050ZETHTnRkZv723Ws1XH3++kr8AaWjpzoyImOnOjIiY6c6MiJjpzoyImOnOjIiY6c6MiJjpzoyImOnOjIiY6c6MiJjpzoyE2fX6hZOnKiIyc6cqIjJzpyoiMnOnKiIyc6cqIjJzpyoiMnOnKiIyc6cqIjJzpyoiMnOnKiIyc6cqIjJzpyoiMnOnKiIyc6cqIjJzpyoiMnOnKiIyc6cqIjJzpyoiMnOnKiIyc6cqIjJzpyomPUnmc4D1Dnmt54AAAAAElFTkSuQmCC" id="image5758dcc29c" transform="scale(1 -1) translate(0 -152.64)" x="334.08" y="-15.277568" width="113.04" height="152.64"/>
+iVBORw0KGgoAAAANSUhEUgAAAJ0AAADUCAYAAACGcSFyAAACaElEQVR4nO3dMYoCQQBFwXbpSNnY+5/LEyhoIiYLq57BAZ+DVOUDzfD4WdObw+n+GLxs+3/21xb6WfohLCU6cqIjJzpyoiMnOnKiIyc6cqIjJzpyoiMnOnKiIyc6cqIjJzpyoiMnOnKiIyc6cnOsmMsv38nSkRMdOdGREx050ZETHTnRkRMdOdGREx050ZETHTnRkRMdOdGREx050ZETHTnRkRMduTnnZazV39x8+gi8gaUjJzpyoiMnOnKiIyc6cqIjJzpyoiMnOnKiIyc6cqIjJzpyoiMnOnKiIyc6cqIjJzpyoiMnOnKiIyc6cqIjJzpyoiMnOnKiIyc6cqIjJzpyoiMnOnKiIyc6cqIjJzpyoiMnOnKiIyc6cqIjJzpyoiMnOnKiIyc6cqIjJzpyoiMnOnKiIyc6cqIjJzpyoiMnOnKiIyc6cqJDdHw/S0du7m/XsVbH3e+nj8AbWDpyoiMnOnKiIyc6cqIjJzpyoiMnOnKiIyc6cqIjJzpyoiMnOnKiIyc6cqIjJzpyoiM3XX6hZunIiY6c6MiJjpzoyImOnOjIiY6c6MiJjpzoyImOnOjIiY6c6MiJjpzoyImOnOjIiY6cF3PIWTpyoiMnOnKiIyc6cqIjJzpyoiMnOnKiIyc6cqIjJzpyoiMnOnKiIyc6cqIjJzpyoiPnxRxylo6c6MiJjpzoyImOnOjIiY6c6MiJjpzoyImOnOjIiY6c6MiJjpzoyImOnOjIiY6c6MiJjpzoyImOnOjIiY6c6MiJjpzoyImOnOjIiY6c6MiJjpzoyImOnOjIiY6c6MiJjpzoyImOnOgYtSeoIxNVu7SE8AAAAABJRU5ErkJggg==" id="image8d5b8b7998" transform="scale(1 -1) translate(0 -152.64)" x="334.08" y="-15.277568" width="113.04" height="152.64"/>
    </g>
    <g id="matplotlib.axis_7">
     <g id="xtick_11">
@@ -5812,17 +5812,54 @@ z
       </g>
      </g>
      <g id="text_53">
-      <!-- 1-loop CW -->
-      <g style="fill: #374151" transform="translate(299.334531 86.25827) scale(0.058 -0.058)">
-       <use xlink:href="#PalatinoLinotype-Roman-157"/>
-       <use xlink:href="#PalatinoLinotype-Roman-22c" transform="translate(50 0)"/>
-       <use xlink:href="#PalatinoLinotype-Roman-95" transform="translate(83.296875 0)"/>
-       <use xlink:href="#PalatinoLinotype-Roman-98" transform="translate(112.40625 0)"/>
-       <use xlink:href="#PalatinoLinotype-Roman-98" transform="translate(167 0)"/>
-       <use xlink:href="#PalatinoLinotype-Roman-99" transform="translate(221.59375 0)"/>
-       <use xlink:href="#PalatinoLinotype-Roman-231" transform="translate(281.703125 0)"/>
-       <use xlink:href="#PalatinoLinotype-Roman-5" transform="translate(306.703125 0)"/>
-       <use xlink:href="#PalatinoLinotype-Roman-19" transform="translate(377.609375 0)"/>
+      <!-- $4\pi f_{\rm eff} \geq T_{\rm rh}$ -->
+      <g style="fill: #374151" transform="translate(301.631875 86.25827) scale(0.058 -0.058)">
+       <defs>
+        <path id="STIXGeneral-Italic-20f" d="M 3430 2739 
+L 3296 2266 
+L 2643 2266 
+Q 2624 2195 2502 1782 
+Q 2381 1370 2297 1072 
+Q 2214 774 2214 717 
+Q 2214 448 2413 448 
+Q 2694 448 2867 838 
+L 2970 838 
+Q 2886 486 2652 208 
+Q 2419 -70 2093 -70 
+Q 1901 -70 1808 67 
+Q 1715 205 1715 410 
+Q 1715 627 1824 922 
+L 2310 2266 
+L 1645 2266 
+Q 1568 2061 1401 1469 
+Q 1235 877 1068 512 
+Q 902 147 672 -38 
+Q 563 -115 442 -115 
+Q 314 -115 218 -32 
+Q 122 51 122 166 
+Q 122 429 314 480 
+Q 634 563 774 928 
+L 1299 2266 
+L 1261 2266 
+Q 973 2266 819 2208 
+Q 666 2150 474 1914 
+L 371 1914 
+Q 640 2362 931 2550 
+Q 1222 2739 1696 2739 
+L 3430 2739 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#STIXGeneral-Regular-17" transform="translate(0 0.203125)"/>
+       <use xlink:href="#STIXGeneral-Italic-20f" transform="translate(49.999954 0.203125)"/>
+       <use xlink:href="#STIXGeneral-Italic-49" transform="translate(100.399902 0.203125)"/>
+       <use xlink:href="#STIXGeneral-Regular-48" transform="translate(128.199875 -14.796875) scale(0.7)"/>
+       <use xlink:href="#STIXGeneral-Regular-49" transform="translate(159.279849 -14.796875) scale(0.7)"/>
+       <use xlink:href="#STIXGeneral-Regular-49" transform="translate(182.58983 -14.796875) scale(0.7)"/>
+       <use xlink:href="#STIXGeneral-Regular-478" transform="translate(230.399811 0.203125)"/>
+       <use xlink:href="#STIXGeneral-Italic-37" transform="translate(318.89975 0.203125)"/>
+       <use xlink:href="#STIXGeneral-Regular-55" transform="translate(374.499695 -14.796875) scale(0.7)"/>
+       <use xlink:href="#STIXGeneral-Regular-4b" transform="translate(397.809676 -14.796875) scale(0.7)"/>
       </g>
      </g>
     </g>
@@ -6825,12 +6862,12 @@ z
     </g>
    </g>
    <g id="text_75">
-    <!-- PASS -->
-    <g style="fill: #1d7a72" transform="translate(340.799059 85.434148) scale(0.058 -0.058)">
-     <use xlink:href="#PalatinoLinotype-Bold-12"/>
-     <use xlink:href="#PalatinoLinotype-Bold-3" transform="translate(54.390625 0)"/>
-     <use xlink:href="#PalatinoLinotype-Bold-15" transform="translate(132.171875 0)"/>
-     <use xlink:href="#PalatinoLinotype-Bold-15" transform="translate(193.25 0)"/>
+    <!-- FAIL -->
+    <g style="fill: #b3402e" transform="translate(341.592934 85.434148) scale(0.058 -0.058)">
+     <use xlink:href="#PalatinoLinotype-Bold-8"/>
+     <use xlink:href="#PalatinoLinotype-Bold-3" transform="translate(49.65625 0)"/>
+     <use xlink:href="#PalatinoLinotype-Bold-b" transform="translate(127.4375 0)"/>
+     <use xlink:href="#PalatinoLinotype-Bold-e" transform="translate(166.359375 0)"/>
     </g>
    </g>
    <g id="text_76">

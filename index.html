@@ -85,13 +85,13 @@
               <strong>Po co to robimy:</strong> chcemy zrozumieć, czy cykliczny Wszechświat może rozwiązać zagadkę przewagi materii nad antymaterią oraz problem wzrostu entropii bez łamania znanych praw fizyki.
             </li>
             <li>
-              <strong>Co udało się udowodnić:</strong> sześć ścisłych twierdzeń (Tw. I–VI), symulacja sieciowa 2D FFT z rzeczywistymi ścianami domenowymi oraz ściśle podświetlny model KGB $n_G = 2$ wygrywający z $\Lambda$CDM ($\chi^2 = 11.27$ vs $15.14$).
+              <strong>Co udało się udowodnić:</strong> sześć twierdzeń i analiz (Tw. I–VI), dwuetapowy most resetu cyklu (Bridge B: $10/10$ aktywnych eonów), zespół 20 symulacji sieciowych 2D FFT oraz ściśle podświetlny model KGB $n_G = 2$ (statystyczny remis z $\Lambda$CDM: $\Delta\mathrm{AIC}=+0.13$, $\Delta\mathrm{BIC}=+1.68$).
             </li>
             <li>
-              <strong>Jakie hipotezy odrzucamy:</strong> otwarcie pokazujemy ślepe uliczki fizyczne — nawrót LQC dla pola fantomowego, bariony jako nośnik pamięci, duchy lorentzowskie, czysty quintom ($0/790$ przejść przez $w = -1$) i jednoskalowe EFT w oknie ET × CMB-S4.
+              <strong>Co obaliliśmy i jakie są napięcia:</strong> odrzucamy nawrót LQC jako odbicie, bariony jako nośnik pamięci, duchy lorentzowskie, czysty quintom ($0/790$ przejść), most krzywiznowy $\xi_u R$, beyond-Horndeski/DHOST oraz jednoskalowe EFT ($\kappa \ge 10^{-4}$). Uczciwie raportujemy też napięcie ISW dla KGB $n_G=2$ ($\mathrm{g\text{-}ISW} = 0$) i brak fraktalnego plateau dla granic basenów.
             </li>
             <li>
-              <strong>Czego jeszcze nie mamy:</strong> symulacji sieciowej 3D, pełnych łańcuchów MCMC z supernowymi oraz płynnego połączenia dzisiejszego modelu KGB ($2.46\text{ meV}$) z przyszłą skalą rozpadu $E_{\rm dec}$.
+              <strong>Status programu badawczego:</strong> to otwarty program z dowiedzionymi twierdzeniami i jawnie nazwanymi lukami — brak jeszcze sieci 3D HPC, pełnych łańcuchów MCMC z <code>hi_class</code> oraz jednego pola łączącego późną ciemną energię ($2.46\text{ meV}$) z wysoką skalą $E_{\rm dec}$.
             </li>
           </ul>
         </aside>
@@ -226,8 +226,8 @@
           <li class="timeline-item">
             <div class="timeline-ver">Filar 2<span class="timeline-date">Ciemna energia</span></div>
             <div class="timeline-body">
-              <h3>Bezduchowa ciemna energia KGB i dokładny likelihood $N = 16$</h3>
-              <p>Porównujemy klasy modeli na 13 pomiarach BAO DESI DR2 i macierzy kowariancji CMB CHW2019: ekspotencjalny quintom ($0/790$ przejść, duch S7), liniowy KGB $n_G = 1$ ($0/237$ modeli podświetlnych) oraz kwadratowy KGB $n_G = 2$ — <strong>ściśle podświetlny zwycięzca bijący $\Lambda$CDM ($\chi^2 = 11.27$)</strong>.</p>
+              <h3>Bezduchowa ciemna energia KGB, ISW i dokładny likelihood $N = 16$</h3>
+              <p>Porównujemy klasy modeli na 13 pomiarach BAO DESI DR2 i macierzy kowariancji CMB CHW2019: ekspotencjalny quintom ($0/790$ przejść, duch S7), liniowy KGB $n_G = 1$ ($0/237$ modeli podświetlnych) oraz kwadratowy KGB $n_G = 2$ (ściśle podświetlny, $\chi^2 = 11.27$, lecz statystycznie remisowy z $\Lambda$CDM: $\Delta\mathrm{AIC}=+0.13$, i z napięciem ISW Renk 2017).</p>
             </div>
             <div class="timeline-meta"><span class="tag tag-teal">Rozdz. 4–6 · Tw. VI</span></div>
           </li>
@@ -235,8 +235,8 @@
           <li class="timeline-item">
             <div class="timeline-ver">Filar 3<span class="timeline-date">Pamięć i chaos</span></div>
             <div class="timeline-body">
-              <h3>Parzystość eonów, instantony i fraktalne ściany domenowe</h3>
-              <p>Udowadniamy regułę wyboru znaku asymetrii (Tw. I), skończoność szumu fantomowego (Tw. II), dokładną asymptotykę instantonową Freidlina–Wentzella (Tw. IV, zgodność $0.12\%$) oraz granicę Melnikova z fraktalnymi basenami i podwójnym pikiem GW (Tw. V).</p>
+              <h3>Parzystość eonów, instantony i ściany domenowe</h3>
+              <p>Udowadniamy regułę wyboru znaku asymetrii (Tw. I), skończoność szumu fantomowego z dokładną poprawką Hankela (Tw. II: $1.466\times$ przy $w=-1.2$), asymptotykę instantonową Freidlina–Wentzella (Tw. IV: zgodność $0.12\%$, $S_{\rm FW}&lt;S_{\rm OU}$ dla $\kappa \le 0.70$) oraz granicę Melnikova ($r \le 1$) z silną wrażliwością fazową i podwójnym pikiem GW (Tw. V).</p>
             </div>
             <div class="timeline-meta"><span class="tag tag-navy">Rozdz. 7–9 · Tw. I, II, IV, V</span></div>
           </li>
@@ -290,9 +290,9 @@
               <span class="theorem-id">Twierdzenie VI</span>
               <span class="tag tag-teal">przełom przyczynowości</span>
             </div>
-            <h3>Dyskryminator podświetlności KGB i pierwszy ściśle podświetlny model $n_G = 2$</h3>
+            <h3>Dyskryminator podświetlności KGB, model $n_G = 2$ i most resetu cyklu</h3>
             <p class="theorem-plain">
-              Mogłoby się wydawać, że dołożenie członu $c_4 X^2$ albo wykładnika $\lambda$ w liniowym KGB ($G \propto e^{-\lambda\varphi} X$) pozwoli „zepchnąć” prędkość dźwięku poniżej prędkości światła. <strong>Udowodniliśmy symbolicznie, że to niemożliwe</strong>: oba parametry znoszą się dokładnie ze znaku $(1 - c_s^2)$! Dopiero kwadratowy braiding <strong>$n_G = 2$ ($G = g_3 e^{-\lambda\varphi} X^2$)</strong> łamie to zniesienie i daje ściśle podświetlny, bezduchowy model, który pokonuje $\Lambda$CDM na dokładnym likelihoodzie DESI DR2 + Planck 2018.
+              Punktowo przy ustalonych $(b, h_\varphi, x_{\rm lin})$ parametry $c_4$ i $\lambda$ w liniowym KGB ($G \propto e^{-\lambda\varphi} X$) <strong>znoszą się dokładnie</strong> ze znaku $(1 - c_s^2)$. Kwadratowy braiding <strong>$n_G = 2$ ($G = g_3 e^{-\lambda\varphi} X^2$)</strong> łamie to zniesienie i daje model ściśle podświetlny i bezduchowy ($\chi^2 = 11.27$ vs $\Lambda$CDM $15.14$ — uczciwy <strong>remis statystyczny</strong>: $\Delta\mathrm{AIC}=+0.13$, $\Delta\mathrm{BIC}=+1.68$, $1.46\sigma$). Jednocześnie diagnostyka liniowych zaburzeń ujawnia ujemną korelację galaktyka–ISW ($d\ln(\Sigma D/a)/d\ln a = +0.324$, napięcie Renk 2017).
             </p>
             <div class="theorem-eq">
               $$\Delta_{\rm sub} \equiv D_{\rm BS}(1 - c_s^2) = 2b^2 - 4b + 2h_\varphi - 2x_{\rm lin} \qquad (\text{dla } n_G = 1:\ \text{brak } c_4 \text{ i } \lambda)$$
@@ -300,8 +300,8 @@
             <div class="theorem-facts">
               <span>$n_G = 1$: <strong>0 / 144</strong> podświetlnych</span>
               <span>$n_G = 2$: <strong>39 / 39</strong> podświetlnych (15 z przejściem $w = -1$)</span>
-              <span>Zwycięzca: <strong>$\chi^2 = 11.27$</strong> ($\Delta\chi^2 = -3.87$ vs $\Lambda$CDM $15.14$)</span>
-              <span>$z_\times =$ <strong>0.374</strong>, $c_s^2 \in$ <strong>[0.102, 0.335]</strong></span>
+              <span>$\Delta\mathrm{AIC} =$ <strong>+0.13</strong>, $\Delta\mathrm{BIC} =$ <strong>+1.68</strong>, $p = 0.421$</span>
+              <span>$z_\times =$ <strong>0.374</strong>, $c_s^2 \in$ <strong>[0.102, 0.335]</strong>, $f\sigma_8$: <strong>6.06 vs 6.19</strong></span>
             </div>
           </article>
 
@@ -333,14 +333,14 @@
             </div>
             <h3>Skończony szum fantomowy i luka widmowa</h3>
             <p class="theorem-plain">
-              W zwykłej ekspansji de Sittera kwantowe drgania pola rosną bez końca jak liczba e-foldów $N$. W fazie fantomowej ($w &lt; -1$) ich wariancja <strong>zbiega do skończonej stałej</strong>. Czas życia pamięci eonu mierzy dokładnie druga wartość własna operatora Perrona–Frobeniusa.
+              W przybliżeniu quasi-de Sittera ($|\varepsilon_H|\ll 1$) wariancja szumu fantomowego zbiega do skończonej stałej; dokładne rozwiązanie funkcji modowych Hankela ($\nu = (3-\varepsilon_H)/(2(1-\varepsilon_H)) = 1.2692$) daje poprawkę <strong>$1.466\times$</strong> przy $w=-1.2$. Czas życia pamięci mierzy dokładnie luka widmowa operatora Perrona–Frobeniusa.
             </p>
             <div class="theorem-eq">
               $$\sigma_\varphi^2(N_{\rm ph}) = \frac{H_{\rm dec}^2\bigl(1 - e^{-3|1+w|N_{\rm ph}}\bigr)}{12\pi^2|1+w|}, \qquad N_{\rm mem} = -\frac{1}{\ln|\lambda_2|}$$
             </div>
             <div class="theorem-facts">
-              <span>Zgodność PF vs MC ($\sigma_\theta = 0.55$): <strong>25.83 vs 25.79</strong></span>
-              <span>($\sigma_\theta = 0.80$): <strong>5.50 vs 5.50</strong></span>
+              <span>Hankel ($w=-1.2$): <strong>$\sigma^2/H^2 = 0.06191$ ($1.466\times$ q-dS)</strong></span>
+              <span>PF vs MC ($\sigma_\theta = 0.55$): <strong>25.83 vs 25.79</strong></span>
             </div>
           </article>
 
@@ -358,9 +358,9 @@
               $$\frac{f_{\rm eff}}{M_*} \le \frac{C_{\rm EFT}}{\xi\,\eta_{\rm rh}}\,\frac{E_{\rm dec}}{M_{\rm Pl}\,S_B^{\rm det}}, \qquad C_{\rm EFT} = 0.223690$$
             </div>
             <div class="theorem-facts">
-              <span>$\sup(f_{\rm eff}/M_*)$ w CE × CMB-S4: <strong>0.2478 &lt; 1</strong></span>
-              <span>Skala kanoniczna (CMB-S4): <strong>$2.40\times 10^{14}\text{ GeV}$</strong></span>
-              <span>Granica termiczna ($T_D = 10^9\text{ GeV}$): <strong>$7.64\times 10^{11}\text{ GeV}$</strong></span>
+              <span>$\sup(f_{\rm eff}/M_*)$ w CE × CMB-S4 ($\kappa \ge 10^{-4}$): <strong>0.6654 &lt; 1</strong></span>
+              <span>(przy $\kappa = 10^{-5}$: $T_{\rm rh} &lt; 10^9\text{ GeV}$, łamie warunek)</span>
+              <span>Skala kanoniczna (CMB-S4 $2.205\times 10^{-5}$): <strong>$2.40\times 10^{14}\text{ GeV}$</strong></span>
             </div>
           </article>
 
@@ -378,9 +378,9 @@
               $$\begin{gathered} p_{\rm eff} = A_0\,(1 + c_1\sigma^2)\,\exp\!\left(-\frac{S_{\rm FW}(\kappa)}{\sigma^2}\right) \\ S_{\rm FW}(0.40) = 0.76231359 \end{gathered}$$
             </div>
             <div class="theorem-facts">
-              <span>Stosunek $S_{\rm FW}/S_1$: <strong>0.6179</strong></span>
+              <span>$S_{\rm FW} &lt; S_1$ dla wszystkich $\kappa$; <strong>$S_{\rm FW} &lt; S_{\rm OU}$ dla $\kappa \le 0.70$</strong></span>
               <span>Błąd vs PF ($\sigma \in [0.20, 0.28]$): <strong>0.12%–0.15%</strong></span>
-              <span>Planck ($w=-1.20$): <strong>$\log_{10} N_{\rm mem} \gtrsim 8.34\times 10^7$</strong></span>
+              <span>CMB-S4 ($w=-1.2$): <strong>$\log_{10} N_{\rm mem} \gtrsim 4.09\times 10^8$</strong></span>
             </div>
           </article>
 
@@ -390,18 +390,18 @@
               <span class="theorem-id">Twierdzenie V</span>
               <span class="tag tag-teal">chaos i GW</span>
             </div>
-            <h3>Granica Melnikova, fraktalne baseny i podwójny pik fal GW</h3>
+            <h3>Granica Melnikova, wrażliwość fazowa i podwójny pik fal GW</h3>
             <p class="theorem-plain">
-              Kiedy pole pamięci zaczyna się „przewijać” nad barierą zamiast odbijać w jednej dolinie? Metoda Melnikova podaje dokładny próg w parametrach tłumienia i sprzężenia, a granica między basenami nawinięcia okazuje się prawdziwie <strong>fraktalna</strong>. Co więcej, jeśli rozpad tworzy ściany domenowe $\mathbb{Z}_2$, ich późniejsza anihilacja dokłada <strong>drugi pik fal grawitacyjnych</strong> — w zupełnie innym paśmie detektorów.
+              Kiedy pole pamięci zaczyna się „przewijać” nad barierą zamiast odbijać w jednej dolinie? Perturbacyjna metoda Melnikova podaje dokładny próg dla <strong>$r \le 1$</strong> (dla $r=3$ załamuje się). Rozszerzony test aż do $\varepsilon = 10^{-7}$ pokazuje <strong>preasymptotyczne pofałdowanie (brak fraktalnego plateau)</strong> — nachylenie $\alpha_{\rm unc}$ rośnie monotonicznie w stronę $1$. Własna anihilacja ścian domenowych $\mathbb{Z}_2$ dokłada wtórny pik fal grawitacyjnych (dla <strong>BM1</strong> z tego samego wyzwalacza; BM2/BM3 wymagają niższej skali $\mathbb{Z}_2$).
             </p>
             <div class="theorem-eq">
               $$\gamma_c^{(\tanh^2)} = \frac{\sqrt{2}\,\omega_0\,r}{6}, \qquad \sigma_{\rm DW} = \frac{2\sqrt{2}}{3}\sqrt{\lambda_\chi}\,v_\chi^3, \qquad \Omega_{\rm GW}^{\rm DW}(t_{\rm ann}) = \frac{3\tilde\varepsilon_{\rm gw}}{32\pi}\!\left(\frac{\rho_{\rm DW}}{\rho_r}\right)^2$$
             </div>
             <div class="theorem-facts">
-              <span>Zgodność Melnikova ($\tanh^2$): <strong>1.00–1.02×</strong></span>
+              <span>Melnikov ($r \le 1$, $\tanh^2$): <strong>1.00–1.02×</strong></span>
               <span>Siatka $44\times 44$: <strong>65.0% nawinięć</strong></span>
-              <span>Fraktalna granica: <strong>$\alpha_{\rm unc} = 0.161$ ($D_b \approx 1.839$)</strong></span>
-              <span>Podwójny pik: <strong>BBO / LISA / PTA + ET/CE</strong> ($\Delta N_{\rm eff}^{\rm tot} \le 0.086$)</span>
+              <span>$\varepsilon \to 10^{-7}$: <strong>$\alpha_{\rm unc} \to 0.75\text{–}0.84$</strong> (nie fraktal)</span>
+              <span>BM1 (ten sam wyzwalacz): <strong>BBO + ET/CE</strong> ($\Delta N_{\rm eff}^{\rm tot} = 0.041$)</span>
             </div>
           </article>
         </div>
@@ -422,36 +422,36 @@
         <!-- 1. Symulacja sieciowa 2D FFT -->
         <div class="showcase-block">
           <div class="showcase-text">
-            <span class="puzzle-label">Symulacja pseudospektralna · $N = 64, 128, 192$</span>
+            <span class="puzzle-label">Symulacja pseudospektralna · zespół 20 realizacji $N = 128^2$ i długi bieg</span>
             <h3>Co naprawdę dzieje się w przestrzeni podczas rozpadu?</h3>
             <p>
-              Rozwiązaliśmy nieliniowe równania dwóch pól ($\chi$ i $\theta$) na siatce 2D w rozszerzającym się Wszechświecie FLRW metodą FFT, z dokładnym rzutowaniem poprzeczno-bezśladowym (TT) dla fal grawitacyjnych i lokalnym wyliczeniem asymetrii barionowej $\eta_B(x,y)$.
+              Rozwiązaliśmy nieliniowe równania dwóch pól ($\chi$ i $\theta$) na siatce 2D w rozszerzającym się Wszechświecie FLRW metodą FFT, z dokładnym rzutowaniem poprzeczno-bezśladowym (TT) dla fal grawitacyjnych. Zespół <strong>20 losowych realizacji ($N=128^2$)</strong> stabilnie potwierdza podział portalu parzystego ($f_+ = 17.5\% \pm 1.2\%$) oraz <strong>odzyskanie znaku netto przez portal $\mathbb{Z}_2$-nieparzysty ($f_+ = 72.8\% \pm 1.4\%$)</strong>.
             </p>
             <p>
-              Gdy pole startuje na szczycie potencjału ($u_0=0$) z pamięcią ($\theta_0=0.40$), w przestrzeni powstają realne <strong>ściany domenowe $\mathbb{Z}_2$</strong> ($f_{\rm wall} = 7.7\%$). Portal parzysty ($\partial_\mu\varphi J^\mu$) rozbija asymetrię na przeciwne wyspy ($f_+ = 17.5\%$), natomiast <strong>portal $\mathbb{Z}_2$-nieparzysty ($(u/v_\chi)\partial_\mu\varphi J^\mu$) odzyskuje wyraźny znak netto</strong> ($f_+ = 72.7\%$, silna niegaussowość: eksces kurtozy $+7.61$).
+              Dłuższe ewolucje ujawniają kluczowe ograniczenie fizyczne: w biegu bez ścian ($u_0=0.12$, $t=4.80$) podgrzewanie dobiega końca ($f_{\rm rad} = 98.4\%$, pik wewnątrz horyzontu $k_{\rm peak} = 3.135\,aH$, $\mathrm{SNR}_{\rm ET} = 45.39$), natomiast symetryczne ściany na szczycie ($u_0=0$, $t=4.60$) <strong>nie kończą podgrzewania bez biasu</strong> ($f_{\rm rad}=20.8\%$, $f_{\rm pot}+f_{\rm grad}=74.3\%$).
             </p>
 
             <div class="metric-strip">
               <div class="metric-cell">
-                <span class="metric-val metric-val-teal">1.36×10⁻⁸</span>
-                <span class="metric-label">Maks. błąd Friedmanna ($N=192$, Parseval $= 0$)</span>
+                <span class="metric-val metric-val-teal">3.30 ± 0.73 $H_{\rm dec}$</span>
+                <span class="metric-label">Położenie piku GW (20 realizacji, $0.93\,|m_{\rm tach}|$)</span>
               </div>
               <div class="metric-cell">
-                <span class="metric-val">0.020%</span>
-                <span class="metric-label">Zbieżność $\Omega_{\rm GW}^{\rm tot}$ między $N=128$ a $192$</span>
+                <span class="metric-val">+0.70 ± 0.77</span>
+                <span class="metric-label">Nachylenie IR (20 realizacji; bez prawa $k^2$)</span>
               </div>
               <div class="metric-cell">
-                <span class="metric-val">3.89 $H_{\rm dec}$</span>
-                <span class="metric-label">Położenie piku GW ($1.10\,|m_{\rm tach}|$)</span>
+                <span class="metric-val">−1.19 → −5.17</span>
+                <span class="metric-label">Zakrzywione odcięcie UV (skończona grubość ścian)</span>
               </div>
               <div class="metric-cell">
-                <span class="metric-val">+2.02 / −3.98</span>
-                <span class="metric-label">Zmierzone nachylenie IR / UV (vs Dufaux 3 / 1.5)</span>
+                <span class="metric-val">34.3× / 144.6×</span>
+                <span class="metric-label">Stosunek amplitudy Dufaux / sieć (wzg. szczytu)</span>
               </div>
             </div>
 
             <div class="caveat-note">
-              <strong>Uczciwe zastrzeżenie (2D → 3D):</strong> symulacja planarno-dwuwymiarowa wzbudza tylko jedną polaryzację GW ($h_+$) i daje nachylenie IR $\sim k^2$ zamiast trójwymiarowego $k^3$. Z kolei strome nachylenie UV ($-3.98$) wynika z gładkich, dobrze rozdzielonych ścian domenowych. Pełna weryfikacja wymaga sieci 3D HPC.
+              <strong>Uczciwe zastrzeżenie (2D → 3D i bias ścian):</strong> symulacja planarno-dwuwymiarowa wzbudza tylko jedną polaryzację GW ($h_+$), a pojedynczy bieg 2D na szczycie pokazuje silną wrażliwość IR (wcześniejszy wynik $+2.02$ był fluktuacją 4-modowego binu). Symetryczne ściany wymagają jawnego biasu do zakończenia reheatingu. Pełna weryfikacja wymaga sieci 3D HPC.
             </div>
           </div>
 
@@ -496,21 +496,21 @@
                 <span class="metric-label">Rozdzielenie $M_*/f_{\rm eff}$ ($N_{\rm cw}=9, q=3$)</span>
               </div>
               <div class="metric-cell">
-                <span class="metric-val metric-val-teal">8 / 8</span>
-                <span class="metric-label">Testy fizyczne dla UV-2, UV-3, UV-4</span>
+                <span class="metric-val metric-val-teal">9 / 9</span>
+                <span class="metric-label">Ścisłe testy UV-2, UV-3, UV-4 (UV-1: 7/9)</span>
               </div>
               <div class="metric-cell">
-                <span class="metric-val">1.90×10⁻³</span>
-                <span class="metric-label">Poprawka 1-pętlowa $\delta m_\chi^2 / m_\chi^2$</span>
+                <span class="metric-val">0.865 PeV</span>
+                <span class="metric-label">Najlżejszy ciężki mod $m_1$ dla UV-1</span>
               </div>
               <div class="metric-cell">
-                <span class="metric-val">$z_D = 11.16$</span>
-                <span class="metric-label">Wymrożenie seesaw ($m_\nu = 0.05\text{ eV}$)</span>
+                <span class="metric-val">0.9640</span>
+                <span class="metric-label">Stosunek Boltzmanna seesaw $z^4 K_1(z)$ / $T^5$</span>
               </div>
             </div>
 
             <div class="caveat-note">
-              <strong>Lemat termiczny (UV-1):</strong> w pojedynczej temperaturze plazmy warunek $T_{\rm rh} &lt; f$ wymusza $E_{\rm dec} \ge 7.644\times 10^{11}\text{ GeV}$ (dla $T_D = 10^9\text{ GeV}$). Dlatego punkt <strong>UV-1</strong> (wykrywalny jednocześnie w ET z SNR $39.6$ i w CMB-S4 z $S_B = 3.37\times 10^{-5}$) zalicza 7/8 rdzenia i wymaga odizolowanej temperatury sektora clockwork ($T_{\rm cw} &lt; f$).
+              <strong>Lemat termiczny (UV-1):</strong> w pojedynczej temperaturze plazmy warunek $T_{\rm rh} &lt; f$ wymusza $E_{\rm dec} \ge 7.644\times 10^{11}\text{ GeV}$ (dla $T_D = 10^9\text{ GeV}$). Dlatego punkt <strong>UV-1</strong> (wykrywalny w ET i CMB-S4) ma wynik <strong>7/9 ścisłych testów</strong> (nie spełnia $T_{\rm rh} &lt; f$ oraz $4\pi f_{\rm eff} \ge T_{\rm rh}$) i wymaga postulowanej sekwestracji ($\lambda_{\chi\Phi} &lt; 1.20\times 10^{-3}$).
             </div>
           </div>
 
@@ -537,7 +537,102 @@
           </figure>
         </div>
 
-        <!-- 3. Porównanie modeli z DESI DR2 + Planck 2018 -->
+        <!-- 3. Dwuetapowy most resetu cyklu (Bridge A/B/C) -->
+        <div class="showcase-block">
+          <div class="showcase-text">
+            <span class="puzzle-label">Most między ciemną energią a resetem cyklu · Bridge A / B / C</span>
+            <h3>Jak deterministycznie zresetować eon i wygenerować zaburzenia CMB?</h3>
+            <p>
+              Model <code>KGB n_G=2</code> kończy w próżni de Sittera ($2.46\text{ meV}$), dlatego systematycznie sprawdziliśmy trzy kandydaty mostu: sprzężenie z krzywizną <strong>Bridge A</strong> ($\xi_u R u^2$) zawodzi ($\xi_u \sim 10^{104}\text{–}10^{114}$), a beyond-Horndeski/DHOST <strong>Bridge C</strong> jest zablokowany przez granicę $\Lambda_3$ i rozpad grawitonu ($|\alpha_H+2\beta_1| \le 10^{-10}$, Creminelli 2018).
+            </p>
+            <p>
+              Działa <strong>Bridge B (architektura dwuetapowa)</strong>: późne $z\in[0,2]$ opisuje bezduchowe KGB, a wysokoskalowy reset zapewnia kanoniczny inflaton $\sigma$ (Starobinsky $R^2$) ze sprzężeniem $g_{\chi\sigma}^2 \sigma^2 u^2$ i $\mathcal{S}_2$-niezmienniczym członem <strong>$(r_0 - \kappa_s \hat\sigma^2) u \cos\theta$</strong>. Przełamuje on pułapkę statycznego biasu i daje <strong>10/10 aktywnych eonów z 9/9 zmian znaku $u$</strong> (wobec $81.5\%$ zablokowanych bez resetu).
+            </p>
+
+            <div class="metric-strip">
+              <div class="metric-cell">
+                <span class="metric-val metric-val-teal">10 / 10</span>
+                <span class="metric-label">Aktywnych eonów (Bridge B, $9/9$ zmian $u$)</span>
+              </div>
+              <div class="metric-cell">
+                <span class="metric-val">0.9650 / 0.0035</span>
+                <span class="metric-label">Starobinsky $n_s / r$ ($N_e=55$, Planck OK)</span>
+              </div>
+              <div class="metric-cell">
+                <span class="metric-val metric-val-brick">10¹⁰⁴–10¹¹⁴</span>
+                <span class="metric-label">Wymagane $\xi_u$ w Bridge A (wykluczone)</span>
+              </div>
+              <div class="metric-cell">
+                <span class="metric-val metric-val-brick">≤ 10⁻¹⁰</span>
+                <span class="metric-label">Limit $|\alpha_H+2\beta_1|$ w Bridge C (Creminelli 2018)</span>
+              </div>
+            </div>
+
+            <div class="caveat-note">
+              <strong>Uczciwe zastrzeżenia (Bridge B):</strong> wymaga progu $\kappa_s \gtrsim 260$ oraz dodatkowego biasu $\Lambda_b$ dla wysokiego $H_{\rm inf}$. Spektrum Starobinsky'ego ($n_s = 0.9650$) pasuje do Plancka 2018, ale wykazuje napięcie $\sim 2.8\sigma$ względem P-ACT-LB-BK18 ($0.9743 \pm 0.0034$).
+            </div>
+          </div>
+
+          <figure class="figure-plate">
+            <div class="figure-frame">
+              <img
+                src="assets/rysunki/fig_bridge_solutions.svg"
+                alt="Analiza mostów Bridge A, B i C: 10-eonowy deterministyczny cykl Bridge B, płaszczyzna n_s-r oraz porażka sprzężenia krzywiznowego"
+                loading="lazy"
+              >
+              <button
+                class="figure-zoom-btn"
+                type="button"
+                data-lightbox-src="assets/rysunki/fig_bridge_solutions.svg"
+                data-lightbox-title="Analiza mostów cyklu (Bridge A / B / C)"
+                data-lightbox-caption="Deterministyczny 10-eonowy cykl w architekturze dwuetapowej Bridge B (10/10 aktywnych, 9/9 zmian znaku u), prognoza n_s–r dla atraktorów Starobinsky'ego oraz porównanie wymaganego sprzężenia krzywiznowego ξ_u R (Bridge A) z perturbatywnym portalem g_{χσ}² σ²."
+              >
+                Powiększ rycinę
+              </button>
+            </div>
+            <figcaption class="figure-caption">
+              <strong>Rys. L3.</strong> Architektura dwuetapowa Bridge B (<code>bridge_solutions.py</code>): deterministyczny reset 10 eonów, zaburzenia pierwotne $n_s\text{–}r$ i ilościowa eliminacja Bridge A.
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- 4. Diagnostyka liniowych zaburzeń KGB n_G=2 -->
+        <div class="showcase-block showcase-block-reverse">
+          <div class="showcase-text">
+            <span class="puzzle-label">Zaburzenia liniowe · Bellini–Sawicki $D_{\rm BS} = \alpha_K + \frac{3}{2}\alpha_B^2$</span>
+            <h3>Wzrost struktury $f\sigma_8$ i napięcie ISW dla KGB $n_G = 2$</h3>
+            <p>
+              Na dokładnym rozwiązaniu tła dla $n_G = 2$ ($g_3 = 0.04, \lambda = -1, \alpha = 0$) sprawdziliśmy quasi-statyczną ewolucję zaburzeń: przy $\alpha_M = \alpha_T = 0$ mamy $\mu = \Sigma \in [1.013, 1.477]$. Przewidywany wzrost struktury pasuje do SDSS/eBOSS DR16 niemal tak samo dobrze jak $\Lambda$CDM (<strong>$\chi^2_{f\sigma_8} = 6.06$ vs $6.19$</strong>, $\sigma_8 = 0.835$).
+            </p>
+            <p>
+              Uczciwa diagnostyka ujawnia jednak poważną przeszkodę: pogłębiający się potencjał Weyla daje <strong>dodatnią pochodną $d\ln(\Sigma D/a)/d\ln a = +0.324$ przy $z = 0$</strong> (zamiast $-0.481$ w $\Lambda$CDM), co oznacza <strong>ujemną korelację galaktyka–ISW</strong> — znane napięcie Renk i in. (2017) dla modeli z silnym braidingiem.
+            </p>
+          </div>
+
+          <figure class="figure-plate">
+            <div class="figure-frame">
+              <img
+                src="assets/rysunki/fig_kgb_fsigma8.svg"
+                alt="Diagnostyka zaburzeń liniowych KGB n_G=2: f sigma_8(z), efektywna grawitacja mu=Sigma oraz znak ISW"
+                loading="lazy"
+              >
+              <button
+                class="figure-zoom-btn"
+                type="button"
+                data-lightbox-src="assets/rysunki/fig_kgb_fsigma8.svg"
+                data-lightbox-title="Zaburzenia liniowe KGB n_G=2: fσ8(z) i znak ISW"
+                data-lightbox-caption="Porównanie wzrostu fσ8(z) dla modelu KGB n_G=2 (χ² = 6.06) z ΛCDM (6.19) oraz dodatnia pochodna potencjału Weyla prowadząca do napięcia g-ISW (Renk i in. 2017)."
+              >
+                Powiększ rycinę
+              </button>
+            </div>
+            <figcaption class="figure-caption">
+              <strong>Rys. L4.</strong> Diagnostyka liniowa dla <code>KGB n_G=2</code>: wzrost $f\sigma_8(z)$ vs SDSS/eBOSS DR16 oraz dodatni dryf potencjału Weyla (napięcie ISW).
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- 5. Porównanie modeli z DESI DR2 + Planck 2018 -->
         <h3 class="section-subhead">Porównanie klas modeli z danymi DESI DR2 + Planck 2018 ($N = 16$)</h3>
         <div class="table-scroll">
           <table class="data-table">
@@ -584,7 +679,7 @@
                 <td><strong>$11.27$</strong></td>
                 <td><strong>$-3.87$</strong></td>
                 <td><strong>$[0.102, 0.335]$</strong></td>
-                <td><span class="tag tag-teal">zwycięzca</span> Ściśle podświetlny, bezduchowy, $z_\times = 0.374$, $w_0 = -0.925$. W przyszłości dąży do de Sittera ($w_{\rm end} = -0.9953$, $E_{\max} = 2.46\text{ meV}$) — luka do $E_{\rm dec}$ otwarta!</td>
+                <td><span class="tag tag-teal">remis statystyczny</span> Ściśle podświetlny, bezduchowy, $z_\times = 0.374$, $w_0 = -0.925$; $\Delta\mathrm{AIC} = +0.13$, $\Delta\mathrm{BIC} = +1.68$ ($1.46\sigma$). Napięcie ISW ($\mathrm{g\text{-}ISW}=0$) i luka do $E_{\rm dec}$ ($2.46\text{ meV}$) pozostają otwarte.</td>
               </tr>
             </tbody>
           </table>
@@ -608,35 +703,35 @@
             <h3>Co działa i zostało dowiedzione</h3>
             <ul>
               <li><strong>Reguła parzystości (Tw. I):</strong> dokładna zamiana materii na antymaterię z iloczynu $\sigma_{\rm traj}\cdot\sigma_P$ (reszta $\le 2.93\times 10^{-12}$).</li>
-              <li><strong>Skończony szum i instantony (Tw. II i IV):</strong> wariancja fantomowa zbiega, a wzór Freidlina–Wentzella zgadza się z operatorem PF ($M=512$) na poziomie <strong>0.12%</strong>.</li>
-              <li><strong>Ściśle podświetlne KGB $n_G = 2$ (Tw. VI):</strong> $39/39$ stabilnych modeli ma $c_s^2 \le 1$, a zwycięzca bije $\Lambda$CDM ($\chi^2 = 11.27$ vs $15.14$, $z_\times = 0.374$).</li>
-              <li><strong>Symulacja sieciowa 2D FFT:</strong> zbieżność $\Omega_{\rm GW}^{\rm tot}$ do $0.020\%$, realne ściany domenowe i odzyskanie asymetrii przez portal $\mathbb{Z}_2$-nieparzysty ($72.7\%$).</li>
-              <li><strong>UV-EFT Clockwork + Seesaw:</strong> drabina $3^9 = 19\,683$, stabilność 1-pętlowa $&lt;1\%$, unitarność $|a_0| \le 1/2$ i neutrina $m_\nu = 0.05\text{ eV}$.</li>
+              <li><strong>Skończony szum i instantony (Tw. II i IV):</strong> dokładna poprawka Hankela ($1.466\times$ przy $w=-1.2$) oraz wzór Freidlina–Wentzella zgodny z PF ($M=512$) na poziomie <strong>0.12%</strong> ($S_{\rm FW}&lt;S_{\rm OU}$ dla $\kappa \le 0.70$).</li>
+              <li><strong>Ściśle podświetlne KGB $n_G = 2$ (Tw. VI):</strong> $39/39$ stabilnych modeli ma $c_s^2 \le 1$, $\chi^2 = 11.27$ ($\Delta\mathrm{AIC}=+0.13$, remis z $\Lambda$CDM, $f\sigma_8 = 6.06$).</li>
+              <li><strong>Dwuetapowy most resetu (Bridge B):</strong> $\mathcal{S}_2$-niezmiennicze $(r_0-\kappa_s\hat\sigma^2)u\cos\theta$ daje $10/10$ aktywnych eonów i $9/9$ zmian znaku $u$; Starobinsky $n_s=0.9650, r=0.0035$.</li>
+              <li><strong>Sieć 2D FFT (20 realizacji):</strong> portal $\mathbb{Z}_2$-nieparzysty odzyskuje znak netto ($72.8\% \pm 1.4\%$), a długi bieg bez ścian kończy reheating ($f_{\rm rad}=98.4\%$).</li>
+              <li><strong>UV-EFT Clockwork + Seesaw:</strong> drabina $3^9 = 19\,683$, UV-2/3/4 zaliczają <strong>9/9 ścisłych testów</strong>, Boltzmann $z^4 K_1(z)$ zgodny z $T^5$ ($0.9640$).</li>
             </ul>
           </div>
 
           <div class="status-col status-col-fail">
             <h3>Co wykluczają równania i dane</h3>
             <ul>
-              <li><strong>Odbicie LQC dla $w &lt; -1$ (S1):</strong> równania dają nawrót i oscylacje szybsze niż czas Plancka — nie długie odbicie.</li>
-              <li><strong>Bariony jako nośnik długu (S2):</strong> objętość rośnie $10^{613}$ razy, więc w horyzoncie zostaje $10^{-717}$ barionu.</li>
-              <li><strong>Nieunitarny operator projekcji (S3):</strong> musi zostać zastąpiony jawną dynamiką dwóch pól skalarnych.</li>
-              <li><strong>Quintom wykładniczy i duchy (S7):</strong> $0/790$ przejść przez $w = -1$ oraz silne ograniczenie Fermi-LAT / $\gamma$-ray ($\sim 3\text{ MeV}$).</li>
+              <li><strong>Odbicie LQC dla $w &lt; -1$ (S1) i bariony (S2):</strong> nawrót z oscylacjami szybszymi niż czas Plancka oraz rozcieńczenie do $10^{-717}$ barionu w horyzoncie.</li>
+              <li><strong>Quintom wykładniczy i duchy (S7):</strong> $0/790$ przejść przez $w = -1$ oraz ograniczenie Fermi-LAT / $\gamma$-ray ($\sim 3\text{ MeV}$).</li>
               <li><strong>Liniowe KGB $n_G = 1$:</strong> $0/237$ modeli podświetlnych; $c_4$ i $\lambda$ znoszą się tożsamościowo.</li>
-              <li><strong>Jednoskalowe EFT w ET × CMB-S4 (Tw. III):</strong> obalone ($\sup = 0.2478 &lt; 1$).</li>
-              <li><strong>Akrecja BDE w układach podwójnych SMBH:</strong> zdominowana przez emisję GW dla wszystkich ciasnych orbit ($P &lt; 6.77\times 10^7\text{ lat}$).</li>
+              <li><strong>Mosty Bridge A i Bridge C:</strong> $\xi_u R$ wymaga $\xi_u \sim 10^{104}\text{–}10^{114}$, a beyond-Horndeski/DHOST blokują $\Lambda_3$ i rozpad grawitonu ($|\alpha_H+2\beta_1|\le 10^{-10}$).</li>
+              <li><strong>Jednoskalowe EFT w ET × CMB-S4 (Tw. III):</strong> obalone dla $\kappa \ge 10^{-4}$ ($\sup = 0.6654 &lt; 1$).</li>
+              <li><strong>Fraktalne plateau w Tw. V:</strong> test do $\varepsilon=10^{-7}$ pokazuje monotoniczne wznoszenie $\alpha_{\rm unc}\to 0.75\text{–}0.84$ (nie fraktal).</li>
             </ul>
           </div>
 
           <div class="status-col">
             <h3>Co pozostaje otwarte</h3>
             <ul>
-              <li><strong>Połączenie $n_G = 2$ z rozpadem $E_{\rm dec}$:</strong> zwycięzca KGB kończy w stanie de Sittera ($2.46\text{ meV}$) — brak jeszcze płynnego mostu do skali rozpadu wodospadowego.</li>
-              <li><strong>Sieć 3D HPC:</strong> uwzględnienie dwóch polaryzacji GW ($h_+, h_\times$), trójwymiarowej przestrzeni fazowej ($k^3$) i dyfuzji barionów.</li>
-              <li><strong>Deficyt biasu ścian domenowych:</strong> wbudowany bias na tej samej skali jest $2.18\times 10^{10}\times$ za mały — potrzebny jawny bias albo niższa skala $\mathbb{Z}_2$.</li>
-              <li><strong>Sekwestracja termiczna UV-1:</strong> w jednej temperaturze $T_{\rm rh} &lt; f$ wymaga $E_{\rm dec} \ge 7.644\times 10^{11}\text{ GeV}$.</li>
+              <li><strong>Napięcie ISW w KGB $n_G = 2$:</strong> dodatni dryf potencjału Weyla ($+0.324$) daje ujemną korelację galaktyka–ISW (Renk 2017) — wymaga pełnego testu <code>hi_class</code>.</li>
+              <li><strong>Połączenie KGB z resetem i P-ACT:</strong> jedno pole łączące $2.46\text{ meV}$ z $E_{\rm dec}$ pozostaje otwarte; Starobinsky ($n_s=0.965$) ma napięcie $\sim 2.8\sigma$ vs P-ACT-LB-BK18.</li>
+              <li><strong>Sieć 3D HPC i bias ścian:</strong> dwie polaryzacje GW ($h_+, h_\times$), dyfuzja barionów oraz bias ścian kończący podgrzewanie na szczycie ($f_{\rm rad}=20.8\%$).</li>
+              <li><strong>Sekwestracja termiczna UV-1:</strong> spełnia <strong>7/9</strong> ścisłych testów; w jednej temperaturze $T_{\rm rh} &lt; f$ wymaga $E_{\rm dec} \ge 7.644\times 10^{11}\text{ GeV}$.</li>
               <li><strong>Analityczny prefactor $A_0(\kappa)$:</strong> dyskretny wyznacznik Gel’fanda–Yagloma dla instantonu Tw. IV.</li>
-              <li><strong>Pełne łańcuchy MCMC:</strong> rozszerzenie likelihoodu o pełne zbiory supernowych i widma mocy CMB.</li>
+              <li><strong>Pełne łańcuchy MCMC:</strong> rozszerzenie likelihoodu o supernowe i pełne widma mocy CMB.</li>
             </ul>
           </div>
         </div>
@@ -676,13 +771,13 @@
                 type="button"
                 data-lightbox-src="assets/rysunki/fig_thm6_kgb_discriminant.svg"
                 data-lightbox-title="Tw. VI — Dyskryminator podświetlności KGB i prognozy Fishera"
-                data-lightbox-caption="Porównanie liniowego KGB (n_G = 1, gdzie c_4 i λ znoszą się dokładnie i brak modeli podświetlnych) z kwadratowym n_G = 2 (39/39 modeli ściśle podświetlnych, zwycięzca χ² = 11.27) oraz prognozy czułości DESI Y5, Euclid i CMB."
+                data-lightbox-caption="Porównanie liniowego KGB (n_G = 1, gdzie c_4 i λ znoszą się dokładnie i brak modeli podświetlnych) z kwadratowym n_G = 2 (39/39 modeli ściśle podświetlnych, χ² = 11.27, ΔAIC = +0.13) oraz prognozy czułości DESI Y5, Euclid i CMB."
               >
                 Powiększ rycinę
               </button>
             </div>
             <figcaption class="figure-caption">
-              <strong>Rys. 1 (Tw. VI).</strong> Dyskryminator podświetlności KGB, przełomowy model $n_G = 2$ ($\chi^2 = 11.27$, $c_s^2 \in [0.102, 0.335]$) i wieloeksperymentalne prognozy Fishera (2025–2040).
+              <strong>Rys. 1 (Tw. VI).</strong> Dyskryminator podświetlności KGB, model $n_G = 2$ ($\chi^2 = 11.27$, $\Delta\mathrm{AIC}=+0.13$, $c_s^2 \in [0.102, 0.335]$) i wieloeksperymentalne prognozy Fishera (2025–2040).
             </figcaption>
           </figure>
 
@@ -712,21 +807,21 @@
             <div class="figure-frame">
               <img
                 src="assets/rysunki/fig_thm5_melnikov_dw.svg"
-                alt="Twierdzenie V: granica Melnikova, fraktalne baseny nawinięcia i podwójny pik fal grawitacyjnych ze ścian domenowych Z2"
+                alt="Twierdzenie V: granica Melnikova, wrażliwość fazowa i podwójny pik fal grawitacyjnych ze ścian domenowych Z2"
                 loading="lazy"
               >
               <button
                 class="figure-zoom-btn"
                 type="button"
                 data-lightbox-src="assets/rysunki/fig_thm5_melnikov_dw.svg"
-                data-lightbox-title="Tw. V — Granica Melnikova, fraktalne baseny i podwójny pik GW"
-                data-lightbox-caption="Diagram fazowy 44×44 nawinięć w modelu dwupolowym (65.0% nawinięć, α_unc = 0.161) oraz trzy podwójne piki fal grawitacyjnych łączące główny rozpad wodospadowy z anihilacją ścian domenowych Z2 (BM1 BBO+ET/CE, BM2 LISA+ET/CE, BM3 PTA+ET/CE)."
+                data-lightbox-title="Tw. V — Granica Melnikova, wrażliwość fazowa i podwójny pik GW"
+                data-lightbox-caption="Diagram fazowy 44×44 nawinięć w modelu dwupolowym (65.0% nawinięć; test do ε = 10⁻⁷ pokazuje monotoniczne wznoszenie α_unc → 0.75–0.84) oraz trzy podwójne piki fal grawitacyjnych (BM1: ten sam wyzwalacz BBO+ET/CE; BM2 LISA, BM3 PTA: niższa skala Z2)."
               >
                 Powiększ rycinę
               </button>
             </div>
             <figcaption class="figure-caption">
-              <strong>Rys. 3 (Tw. V).</strong> Granica Melnikova, fraktalne baseny nawinięć ($\alpha_{\rm unc} = 0.161$) i podwójne piki SGWB ścian domenowych $\mathbb{Z}_2$ (BBO/LISA/PTA + ET/CE).
+              <strong>Rys. 3 (Tw. V).</strong> Granica Melnikova ($r \le 1$), wrażliwość fazowa ($\alpha_{\rm unc} \to 0.75\text{–}0.84$) i podwójne piki SGWB ścian domenowych $\mathbb{Z}_2$ (BM1: BBO + ET/CE).
             </figcaption>
           </figure>
 
@@ -801,17 +896,17 @@
               <tr>
                 <td><span class="table-id">DESI Y5</span><span class="table-sub">projekcja</span></td>
                 <td>BAO + RSD</td>
-                <td>$\mathrm{FoM} = 157$: odróżnienie od $\Lambda$CDM na poziomie $4.1\sigma$ (jeśli prawdziwy DES-Dovekie) lub $0.9\sigma$ (dla KGB $n_G=2$).</td>
+                <td>$\mathrm{FoM} = 309.0$: odróżnienie od $\Lambda$CDM na poziomie $4.1\sigma$ (jeśli prawdziwy DES-Dovekie) lub $0.9\sigma$ (dla KGB $n_G=2$).</td>
               </tr>
               <tr>
                 <td><span class="table-id">Euclid (opt.)</span><span class="table-sub">projekcja</span></td>
                 <td>WL + GC</td>
-                <td>$\mathrm{FoM} = 1257$: $7.8\sigma$ (DES-Dovekie) lub $2.1\sigma$ (KGB $n_G=2$).</td>
+                <td>$\mathrm{FoM} = 997.5$: $7.8\sigma$ (DES-Dovekie) lub $2.1\sigma$ (KGB $n_G=2$).</td>
               </tr>
               <tr>
                 <td><span class="table-id">Euclid + pełne CMB (opt.)</span><span class="table-sub">projekcja</span></td>
                 <td>DE + CMB</td>
-                <td>$\mathrm{FoM} = 4300$: <strong>$17.9\sigma$</strong> (DES-Dovekie) oraz <strong>$4.8\sigma$</strong> dla łagodnej ewolucji KGB $n_G=2$.</td>
+                <td>$\mathrm{FoM} = 4345.0$ ($15.4\times$ redukcji pola vs Dovekie $\rho=-0.95$): <strong>$17.9\sigma$</strong> (DES-Dovekie) oraz <strong>$4.8\sigma$</strong> dla łagodnej ewolucji KGB $n_G=2$.</td>
               </tr>
               <tr>
                 <td><span class="table-id">CMB-S4 / LiteBIRD</span><span class="table-sub">projekcja</span></td>
@@ -826,7 +921,7 @@
               <tr>
                 <td><span class="table-id">BBO / LISA / PTA</span><span class="table-sub">projekcja</span></td>
                 <td>Drugi pik DW</td>
-                <td>Potencjalny wtórny pik z anihilacji ścian domenowych $\mathbb{Z}_2$: <strong>BM1</strong> BBO ($0.138\text{ Hz}$), <strong>BM2</strong> LISA ($0.942\text{ mHz}$), <strong>BM3</strong> PTA ($12.4\text{ nHz}$) — wszystkie przy $\Delta N_{\rm eff}^{\rm tot} \le 0.086$.</td>
+                <td>Potencjalny wtórny pik z anihilacji ścian domenowych $\mathbb{Z}_2$: <strong>BM1</strong> BBO ($0.138\text{ Hz}$, ten sam wyzwalacz), <strong>BM2</strong> LISA ($0.942\text{ mHz}$), <strong>BM3</strong> PTA ($14.7\text{ nHz}$, $T_{\rm ann}=0.119\text{ GeV}$) — wszystkie przy $\Delta N_{\rm eff}^{\rm tot} \le 0.053$.</td>
               </tr>
             </tbody>
           </table>
@@ -849,10 +944,10 @@
           <div>
             <h3>IDCE — Monografia Naukowa i Dowody (PL)</h3>
             <p>
-              Pełna monografia naukowa (<strong>197 stron A4</strong>, 10.6 MB, 23 zakładki PDF) obejmująca fundamenty modelu, analizę danych DESI DR2 + Planck 2018, sześć ścisłych twierdzeń (Tw. I–VI), symulację sieciową 2D FFT, kompletny model UV-EFT <em>clockwork</em> + seesaw, dodatki symboliczne SymPy, słownik pojęć oraz 52 zweryfikowane źródła.
+              Pełna monografia naukowa (<strong>190 stron A4</strong>, 10.65 MB, 23 zakładki PDF) obejmująca fundamenty modelu, analizę danych DESI DR2 + Planck 2018, sześć twierdzeń (Tw. I–VI), dwuetapowy most resetu cyklu (Bridge B), zespół 20 symulacji sieciowych 2D FFT, kompletny model UV-EFT <em>clockwork</em> + seesaw, dodatki symboliczne SymPy, słownik pojęć oraz 69 zweryfikowanych źródeł.
             </p>
           </div>
-          <a class="btn btn-primary" href="pdf/idce_monografia_pl.pdf" download>Pobierz PDF (10.6 MB)</a>
+          <a class="btn btn-primary" href="pdf/idce_monografia_pl.pdf" download>Pobierz PDF (10.65 MB)</a>
         </div>
       </div>
     </section>
@@ -874,7 +969,7 @@
               Autorem projektu badawczego <strong>IDCE</strong> (<em>Information-Driven Cyclic Evolution</em>) jest <strong>Tymoteusz Nogal</strong>. Strona internetowa pełni rolę przystępnego przewodnika po celu, architekturze i aktualnych wynikach pracy — bez ukrywania ograniczeń i otwartych pytań.
             </p>
             <p>
-              Repozytorium strony (GitHub Pages): <a href="https://github.com/Tymeeekkkk/idce" rel="noopener noreferrer">github.com/Tymeeekkkk/idce</a>. Główne moduły obliczeniowe obejmują skrypty <code>thm4_pf_asymptotics.py</code>, <code>thm5_melnikov_dw.py</code>, <code>thm6_kgb_discriminant.py</code>, <code>lattice_2d_waterfall.py</code> oraz <code>uv_complete_eft_v106.py</code>.
+              Repozytorium strony (GitHub Pages): <a href="https://github.com/Tymeeekkkk/idce" rel="noopener noreferrer">github.com/Tymeeekkkk/idce</a>. Główne moduły obliczeniowe obejmują skrypty <code>thm4_pf_asymptotics.py</code>, <code>thm5_melnikov_dw.py</code>, <code>thm6_kgb_discriminant.py</code>, <code>lattice_2d_waterfall.py</code>, <code>uv_complete_eft_v106.py</code>, <code>verify_core_sympy_v106.py</code> oraz <code>bridge_solutions.py</code>.
             </p>
           </div>
 
