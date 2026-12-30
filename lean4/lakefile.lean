@@ -1,0 +1,13 @@
+import Lake
+open Lake DSL
+
+package idce_lean4 where
+  moreLeanArgs := #[]
+
+@[default_target]
+lean_lib IDCE where
+  roots := #[`IDCE.LQC, `IDCE.LQCExact, `IDCE.BigRipBDE, `IDCE.Sphalerons,
+             `IDCE.ParityTheorem, `IDCE.Clockwork, `IDCE.ClockworkSpectrum,
+             `IDCE.KGBDiscriminant, `IDCE.KGBnG2, `IDCE.TheoremIII,
+             `IDCE.TheoremIV, `IDCE.TheoremV, `IDCE.BridgeB,
+             `IDCE.StatisticalTests, `IDCE.DiscreteDyn, `IDCE.Extras, `IDCE.All]
