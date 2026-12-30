@@ -1,0 +1,25 @@
+# IDCE — Information-Driven Cyclic Evolution
+
+> Open theoretical cosmology research project by Tymoteusz Nogal (Gdańsk, Poland). Contains a 502-page monograph PDF, 29 pure Lean 4.37.1 formal proof files (zero `sorry`), 2 continuous real-analysis proofs in Lean 4 + Mathlib v4.37.1, 11 reproducible Python research scripts, joint MCMC results, and ready-to-run `hi_class` / `mochi_class` configuration files.
+
+Note on alternative naming: the project is formally titled **IDCE (Information-Driven Cyclic Evolution)** / *Ewolucja Cykliczna Napędzana Informacją*, and is also referred to in earlier notes as **Informational Debt in a Cyclic Universe**.
+
+## Primary Links
+
+- Website: https://tymoteusznogal.github.io/idce/
+- GitHub Repository: https://github.com/TymoteuszNogal/idce
+- Full Monograph PDF (502 pp., Polish): https://tymoteusznogal.github.io/idce/pdf/idce_monografia_pl.pdf
+- Lean 4.37.1 Proofs (`lake build` 61/61, 200 `#print axioms` checks, 0 `sorry`): https://github.com/TymoteuszNogal/idce/tree/main/lean4
+- Lean 4 + Mathlib v4.37.1 Continuous Proofs: https://github.com/TymoteuszNogal/idce/tree/main/lean4-mathlib
+- Research Scripts, JSON Data & `hi_class` Configs: https://github.com/TymoteuszNogal/idce/tree/main/research
+
+## Verified Highlights
+
+- **Exact KGB / ISW Classification (`ISWNoGo.lean`, `KGBClassification.lean`):** Closed-form pure-kinetic tracker no-go forcing wrong g-ISW sign for all `n_G >= 1`, `ell`-invariance of `Delta_sub`, exact phase boundary between `n_G = 1` and `n_G >= 2`, and dynamic `V_0 > 0` counterexamples.
+- **DESI Dovekie CPL Narrow Viable Band (`impossibility_dhost_cpl.py`):** Dense grid scan (22,589 models) found a narrow stable, subluminal band `alpha_M0 ~ 0.01-0.08`, `alpha_B0 ~ -0.39 to -0.02` (120/22,589 passing on `z in [0, 2]`, 38 Crisostomi-2019-safe with `|beta_1| <= 1e-5`, `chi2_fs8 = 5.380`, `I_ISW < 0`).
+- **Red-Team Impossibility Proofs (`GlobalNoGo.lean`, `ImpossibilityAll.lean`, `IDCEMathlibImpossibility.lean`):** Formal proofs for single-field canonical/NEC cyclic obstruction, continuous dissipation forbidding periodic orbits on `R`, exponential vanishing of guaranteed `Z_2 x Z_2'` baryon alternation (`1/2^N -> 0`), and single-scale EFT dual-channel no-go (`SNR >= 8` with `S_B >= S_B^CMBS4`).
+- **Scientific Honesty:** Mathematics and Lean 4 prove logical consequences and no-go bounds — they do not empirically prove that our Universe is cyclic. Distinguishing KGB `n_G = 2` from Lambda-CDM requires real observations (specifically the g-ISW cross-correlation sign).
+
+## Citation
+
+Tymoteusz Nogal (2026). *IDCE — Monografia Naukowa i Dowody (Information-Driven Cyclic Evolution)*. Gdańsk, Poland. https://github.com/TymoteuszNogal/idce

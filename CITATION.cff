@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use IDCE, its Lean 4 proofs, or research scripts, please cite this repository."
+title: "IDCE — Information-Driven Cyclic Evolution (Monograph, Lean 4 & Mathlib Proofs)"
+authors:
+  - family-names: "Nogal"
+    given-names: "Tymoteusz"
+date-released: "2026-12-30"
+url: "https://tymoteusznogal.github.io/idce/"
+repository-code: "https://github.com/TymoteuszNogal/idce"
+keywords:
+  - idce
+  - cyclic-cosmology
+  - information-driven-cyclic-evolution
+  - informational-debt-in-a-cyclic-universe
+  - horndeski
+  - kgb
+  - dhost
+  - desi-dr2
+  - isw
+  - lean4
+  - mathlib
+  - formal-verification
+  - hi-class
