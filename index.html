@@ -984,12 +984,15 @@
 
         <div class="downloads-featured" style="margin-top:1.2rem">
           <div>
-            <h3>Runda Red-Team (dowody niemożliwości) i Opcja B (MCMC + <code>hi_class</code>)</h3>
+            <h3>Naprawa problemu ISW: stabilne pasmo $\alpha_M \neq 0$ (zero napięcia) oraz Opcja B (MCMC + <code>hi_class</code>)</h3>
             <p>
-              <strong>Najważniejsze ustalenie:</strong> próba obalenia modelu na stromym przejściu DESI Dovekie CPL ($w_0=-0.803$, $w_a=-0.720$) odkryła wąskie, stabilne i podświetlne pasmo $\alpha_{M0} \approx 0.01\text{–}0.08$, $\alpha_{B0} \approx -0.39\text{–}-0.02$ (<strong>120/22&thinsp;589</strong> modeli na $z \in [0, 2]$, w tym <strong>38</strong> bezpiecznych wg Crisostomi 2019 z $|\beta_1| \le 10^{-5}$, $\chi^2_{f\sigma_8}=5.380$, $I_{\rm ISW} &lt; 0$). Pozostałe ograniczenia zostały ściśle sformalizowane w <code>GlobalNoGo</code>, <code>ImpossibilityBridge</code>, <code>ImpossibilityKGBDesi</code>, <code>ImpossibilityBaryo</code>, <code>ImpossibilityGWObs</code> oraz w <code>lean4-mathlib/IDCEMathlibImpossibility.lean</code>. Łączny Metropolis–Hastings MCMC (20&thinsp;000 kroków) oraz gotowe pliki <code>.ini</code> dla pełnego kodu Boltzmannowskiego <code>hi_class</code>/<code>mochi_class</code> znajdują się w <code>research/hi_class_configs/</code>.
+              <strong>Problem ISW w starym KGB $n_G=2$ ($+0.3242$) został realnie naprawiony:</strong> wzdłuż stromego przejścia DESI Dovekie CPL ($w_0=-0.803$, $w_a=-0.720$, $\beta_1=\alpha_T=0$, <code>propto_omega</code>) odkryliśmy szerokie, odporne pasmo $\alpha_{M0} \in [0.010, 0.140]$, $\alpha_{B0} \in [-0.420, -0.190]$ dla $\alpha_{K0} \gtrsim 0.8$. W centrum ($\alpha_{K0}=1.5, \alpha_{M0}=0.080, \alpha_{B0}=-0.310$) dostajemy <strong>$I_{\rm ISW}(0)=-0.5623$</strong> (wobec $\Lambda$CDM $-0.4865$), <strong>$\chi^2_{f\sigma_8}=5.682$</strong> (wobec $6.197$), <strong>$M_*^2(z=1100)=M_*^2(z=10^9)=0.9560$</strong> oraz <strong>100% przeżywalności ($400/400$) przy zaburzeniach $\pm 20\%$</strong> (467/1&thinsp;537 punktów siatki = 30.38%). Test minimalnej unifikacji (<code>minimal_unification_test.py</code>) jasno rozdziela 1-polowy model późnej ciemnej energii ($\Delta\mathrm{BIC}=-8.96$ w MCMC) od wielopolowego programu cykliczności i barionogenezy (gdzie $M_s/H_0=2.20\times 10^{55}$ i bit $u=\mathrm{sgn}(\chi)$ pozostają wymagane). Gotowy preprint EN (Zenodo/arXiv) leży w <code>paper_short_en/</code>, a pliki <code>.ini</code> dla <code>hi_class</code> w <code>research/hi_class_configs/</code>.
             </p>
           </div>
-          <a class="btn" href="https://github.com/TymoteuszNogal/idce/tree/main/research/hi_class_configs" rel="noopener noreferrer">Konfiguracje hi_class</a>
+          <div style="display:flex;flex-direction:column;gap:0.5rem;flex-shrink:0">
+            <a class="btn btn-primary" href="https://github.com/TymoteuszNogal/idce/tree/main/paper_short_en" rel="noopener noreferrer">Preprint EN (arXiv/Zenodo)</a>
+            <a class="btn" href="https://github.com/TymoteuszNogal/idce/tree/main/research/hi_class_configs" rel="noopener noreferrer">Konfiguracje hi_class</a>
+          </div>
         </div>
       </div>
     </section>

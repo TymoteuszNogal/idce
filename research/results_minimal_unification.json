@@ -1,0 +1,433 @@
+{
+  "meta": {
+    "script": "O:\\IDCE-v106-monograph\\research\\minimal_unification_test.py",
+    "target_background": {
+      "name": "DESI_Dovekie_CPL",
+      "w0": -0.803,
+      "wa": -0.72,
+      "om0": 0.3007,
+      "orad0": 9e-05,
+      "ol0": 0.69921
+    },
+    "elapsed_sec": 0.32
+  },
+  "parameter_census": {
+    "LCDM": {
+      "extra_fields_beyond_SM_GR": 0,
+      "k_standard_cosmo": 6,
+      "k_extra_beyond_LCDM": 0,
+      "extra_params_list": [],
+      "notes": "Standard baseline (ω_b, ω_c, θ_s, A_s, n_s, τ); late-time bg+RSD uses (h, Ω_m)."
+    },
+    "1field_Horndeski_EFT_fixed_CPL": {
+      "extra_fields_beyond_SM_GR": 1,
+      "k_extra_beyond_LCDM": 3,
+      "extra_params_list": [
+        "α_M0",
+        "α_B0",
+        "α_K0"
+      ],
+      "notes": "Pure perturbation slice on fixed DESI Dovekie CPL (w_0=-0.803, w_a=-0.720); β_1=0, α_T=0."
+    },
+    "1field_Horndeski_EFT_CPL": {
+      "extra_fields_beyond_SM_GR": 1,
+      "k_extra_beyond_LCDM": 5,
+      "extra_params_list": [
+        "w_0",
+        "w_a",
+        "α_M0",
+        "α_B0",
+        "α_K0"
+      ],
+      "notes": "Minimal viable late-time 1-field model reproducing DESI Dovekie CPL + ISW-safe α_M band with exact Horndeski stability and c_T = 1 (β_1 = 0, α_T = 0)."
+    },
+    "2field_minimal_phi_sigma": {
+      "extra_fields_beyond_SM_GR": 2,
+      "k_extra_beyond_LCDM": 8,
+      "extra_params_list": [
+        "w_0",
+        "w_a",
+        "α_M0",
+        "α_B0",
+        "α_K0",
+        "M_s (R²)",
+        "r_0",
+        "κ_s"
+      ],
+      "notes": "Removes χ waterfall, 9-link clockwork, and seesaw. Unites inflation (σ) + late-time EFT DE (φ). Obstructed for alternating 0 ↔ π parity memory without χ."
+    },
+    "6sector_full_IDCE_v106": {
+      "extra_fields_beyond_SM_GR": 14,
+      "sectors_count": 6,
+      "k_extra_beyond_LCDM": 19,
+      "field_breakdown": {
+        "LQC_BDE_sector": "0 new fields (effective ρ_c, A=4)",
+        "memory_axion_phi": "1 real scalar φ",
+        "waterfall_chi": "1 real scalar χ",
+        "starobinsky_scalaron_sigma": "1 real scalar σ",
+        "clockwork_N9_chain": "10 real scalars (N=9 links → 10 sites, q=3)",
+        "seesaw_B_minus_L": "≥1 right-handed neutrino N_R (minimal 1–3; counted conservatively as 1)"
+      },
+      "extra_params_list": [
+        "ρ_c (LQC bounce density)",
+        "w_0",
+        "w_a",
+        "α_M0",
+        "α_B0",
+        "α_K0",
+        "f_φ",
+        "μ_0",
+        "r_0",
+        "κ_s",
+        "v_χ",
+        "λ_χ",
+        "g_χσ",
+        "M_s (Starobinsky)",
+        "q_cw (clockwork ratio)",
+        "N_cw (clockwork links)",
+        "μ_cw",
+        "M_N (seesaw mass)",
+        "y_ν (Yukawa scale)"
+      ],
+      "notes": "Conservative lower bound (counting only 1 N_R and omitting separate portal couplings / θ_CP phases). Demonstrates why Occam strongly penalizes the full 6-sector stack unless each sector is independently constrained by data."
+    }
+  },
+  "two_field_minimal_test": {
+    "architecture": "2-field minimal (φ memory/DE axion + σ Starobinsky R² scalaron)",
+    "removed_sectors": [
+      "χ waterfall scalar",
+      "9-link clockwork chain (10 sites)",
+      "seesaw N_R sector"
+    ],
+    "symmetry_checks": {
+      "S2_residual_cos_theta": 0.0,
+      "S2_residual_sin2_theta": 0.0,
+      "S2_residual_g_sigma2_phi_BROKEN": 6.283185307179586,
+      "periodicity_residual_cos_theta": 1.1379786002407855e-15,
+      "periodicity_residual_phi2_BROKEN": 78.95683520871486
+    },
+    "hessian_at_extrema": {
+      "r0": 2.5,
+      "kappa_s_sigma_high_sq": 6.25,
+      "sigma_low_V_tt_at_0": -0.5,
+      "sigma_low_V_tt_at_pi": 4.5,
+      "sigma_high_V_tt_at_0": 5.75,
+      "sigma_high_V_tt_at_pi": -1.75
+    },
+    "alternation_test_10_eons": {
+      "from_theta_near_0": {
+        "end_angles_rad": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sign_flips": 0,
+        "verdict": "TRAPPED at θ=0"
+      },
+      "from_theta_near_pi": {
+        "end_angles_rad": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sign_flips": 0,
+        "verdict": "TRAPPED at θ=π"
+      },
+      "note": "Without a Z_2-odd memory bit u = sgn(χ), a static S_2-even bias (r_0 - κ_s σ²) cos(θ) gives V_θθ(π) < 0 at high σ and V_θθ(0) < 0 at low σ (for r_0 > 2). It always funnels to a single fixed attractor (θ = π at low σ) and NEVER produces alternating 0 ↔ π eons."
+    },
+    "scalaron_as_late_time_DE_check": {
+      "M_scalaron_GeV": 31655000000000.0,
+      "H0_GeV": 1.4379e-42,
+      "M_scalaron_over_H0": 2.2014743723485639e+55,
+      "log10_M_scalaron_over_H0": 55.34,
+      "viable_as_late_time_DE": false,
+      "obstruction": "Starobinsky scalaron mass M_s ≈ 3.17e13 GeV exceeds H_0 by ~55.3 orders of magnitude; it freezes at σ = 0 after reheating and cannot supply late-time dark energy or α_M0 ≈ 0.03. Late-time DE must live in φ (or a separate ultra-light mode with m_φ ~ H_0)."
+    },
+    "overall_2field_verdict": "PARTIALLY VIABLE / EXACT OBSTRUCTION: A 2-field (φ, σ) model CAN unite inflation (σ) + single-basin reset + late-time EFT dark energy (φ), cutting fields from 14+ to 2 and extra parameters from 19 to 8. However, it CANNOT reproduce strict S_2-invariant 0 ↔ π alternating eons without a second Z_2-odd bit (χ), and it leaves the ~55-decade mass hierarchy m_φ ~ H_0 ≪ M_s unexplained."
+  },
+  "one_field_conformal_kinetic_check": {
+    "lcdm_fs8_ref": {
+      "d0": 0.777923930745921,
+      "scale": 1.0425183850847264,
+      "chi2_fs8": 6.196979507504433,
+      "I_ISW_z0": -0.4865469361473852,
+      "I_ISW_z05": -0.25033957177876875
+    },
+    "witness_point": {
+      "label": "witness_Horndeski_kinetic_braiding",
+      "aM0": 0.029973960180959214,
+      "aB0": -0.24386674907866546,
+      "aK0": 0.8113560246794222,
+      "D_min_z02": 0.073553943623356,
+      "D_min_full": 2.3279049886556283e-05,
+      "csN2_min_z02": 0.022732308012252078,
+      "csN2_min_full": 1.3959993415760263e-07,
+      "cs2_min_z02": 0.30905627750778764,
+      "cs2_max_z02": 0.7731881736867227,
+      "cs2_min_full": 0.0059968054898246505,
+      "cs2_max_full": 0.7731881736867227,
+      "max_M2_dev_z02": 0.01601971726217799,
+      "M2_z2": 0.9839578850121229,
+      "M2_z1100": 0.9832951292908518,
+      "I_ISW_z0": -0.5247129778630178,
+      "I_ISW_min_z02": -0.5247129778630178,
+      "I_ISW_max_z02": -0.007402856160470206,
+      "I_ISW_z05": -0.24592725910550714,
+      "A_ISW_z05_vs_LCDM": 0.8063188823131382,
+      "chi2_fs8": 5.379711331030285,
+      "chi2_fs8_fixed_sig8_0p811": 5.856163921646031,
+      "sig8_0_implied_at_fixed_As": 0.837159383957992,
+      "mu_z0": 1.0242897655163863,
+      "Sigma_z0": 1.0282483621944583,
+      "cond_stab_z02": true,
+      "cond_M2_le_0p10": true,
+      "cond_fs8_lt_10": true,
+      "cond_isw_neg_z02": true,
+      "passes_all_z02": true,
+      "passes_all_full": true
+    },
+    "subcases_comparison": [
+      {
+        "label": "witness_Horndeski_kinetic_braiding",
+        "aM0": 0.029973960180959214,
+        "aB0": -0.24386674907866546,
+        "aK0": 0.8113560246794222,
+        "D_min_z02": 0.073553943623356,
+        "D_min_full": 2.3279049886556283e-05,
+        "csN2_min_z02": 0.022732308012252078,
+        "csN2_min_full": 1.3959993415760263e-07,
+        "cs2_min_z02": 0.30905627750778764,
+        "cs2_max_z02": 0.7731881736867227,
+        "cs2_min_full": 0.0059968054898246505,
+        "cs2_max_full": 0.7731881736867227,
+        "max_M2_dev_z02": 0.01601971726217799,
+        "M2_z2": 0.9839578850121229,
+        "M2_z1100": 0.9832951292908518,
+        "I_ISW_z0": -0.5247129778630178,
+        "I_ISW_min_z02": -0.5247129778630178,
+        "I_ISW_max_z02": -0.007402856160470206,
+        "I_ISW_z05": -0.24592725910550714,
+        "A_ISW_z05_vs_LCDM": 0.8063188823131382,
+        "chi2_fs8": 5.379711331030285,
+        "chi2_fs8_fixed_sig8_0p811": 5.856163921646031,
+        "sig8_0_implied_at_fixed_As": 0.837159383957992,
+        "mu_z0": 1.0242897655163863,
+        "Sigma_z0": 1.0282483621944583,
+        "cond_stab_z02": true,
+        "cond_M2_le_0p10": true,
+        "cond_fs8_lt_10": true,
+        "cond_isw_neg_z02": true,
+        "passes_all_z02": true,
+        "passes_all_full": true
+      },
+      {
+        "label": "pure_conformal_BD_aB_eq_minus_aM",
+        "aM0": 0.029973960180959214,
+        "aB0": -0.029973960180959214,
+        "aK0": 0.8113560246794222,
+        "passes_all_z02": false,
+        "fail_reason": "gradient_csN2_le_0",
+        "D_min_z02": 0.07284592688195021,
+        "D_min_full": 2.3278977561256156e-05,
+        "csN2_min_z02": -0.0663875867005839,
+        "cs2_min_z02": -0.5334152425484494,
+        "cs2_max_z02": 0.619919658519917,
+        "max_M2_dev_z02": 0.01601971726217799,
+        "M2_z1100": 0.9832951292908518
+      },
+      {
+        "label": "minimal_aM_only_aB_eq_0",
+        "aM0": 0.029973960180959214,
+        "aB0": 0.0,
+        "aK0": 0.8113560246794222,
+        "passes_all_z02": false,
+        "fail_reason": "gradient_csN2_le_0",
+        "D_min_z02": 0.07283506668691152,
+        "D_min_full": 2.327897645186591e-05,
+        "csN2_min_z02": -0.09024678142067541,
+        "cs2_min_z02": -0.6523978806806795,
+        "cs2_max_z02": 0.583197777509421,
+        "max_M2_dev_z02": 0.01601971726217799,
+        "M2_z1100": 0.9832951292908518
+      },
+      {
+        "label": "half_conformal_aB_eq_minus_aM_over_2",
+        "aM0": 0.029973960180959214,
+        "aB0": -0.014986980090479607,
+        "aK0": 0.8113560246794222,
+        "passes_all_z02": false,
+        "fail_reason": "gradient_csN2_le_0",
+        "D_min_z02": 0.0728377817356712,
+        "D_min_full": 2.3278976729213473e-05,
+        "csN2_min_z02": -0.07803175396761451,
+        "cs2_min_z02": -0.5929118021682782,
+        "cs2_max_z02": 0.6019620117589402,
+        "max_M2_dev_z02": 0.01601971726217799,
+        "M2_z1100": 0.9832951292908518
+      }
+    ],
+    "pure_conformal_scan_aM0_0_to_0p15": {
+      "n_tested": 31,
+      "n_passing_all_z02": 1,
+      "survivors": [
+        {
+          "label": "conformal_scan_aM0_0.115",
+          "aM0": 0.115,
+          "aB0": -0.115,
+          "aK0": 0.8113560246794222,
+          "D_min_z02": 0.07299492861750435,
+          "D_min_full": 2.3278992782075966e-05,
+          "csN2_min_z02": 0.0008565770584846983,
+          "csN2_min_full": -0.0026261816417342994,
+          "cs2_min_z02": 0.011734747532574327,
+          "cs2_max_z02": 0.8976043986094042,
+          "cs2_min_full": -0.4140739250513305,
+          "cs2_max_full": 0.8976043986094042,
+          "max_M2_dev_z02": 0.06007941450834797,
+          "M2_z2": 0.9398385038335355,
+          "M2_z1100": 0.937412066518104,
+          "I_ISW_z0": -0.5848671383791817,
+          "I_ISW_min_z02": -0.5848671383791817,
+          "I_ISW_max_z02": -0.012693340568042721,
+          "I_ISW_z05": -0.3055976417096147,
+          "A_ISW_z05_vs_LCDM": 1.0019594810151302,
+          "chi2_fs8": 9.130333681430978,
+          "chi2_fs8_fixed_sig8_0p811": 5.644319344410398,
+          "sig8_0_implied_at_fixed_As": 0.8912142301206671,
+          "mu_z0": 1.0088629553553887,
+          "Sigma_z0": 1.0,
+          "cond_stab_z02": true,
+          "cond_M2_le_0p10": true,
+          "cond_fs8_lt_10": true,
+          "cond_isw_neg_z02": true,
+          "passes_all_z02": true,
+          "passes_all_full": false
+        }
+      ],
+      "max_csN2_min_z02": 0.017153490888682964,
+      "conformal_obstruction": "1 pure conformal (α_B = -α_M, G_3 = 0) points pass all 5 constraints on z ∈ [0, 2] at α_M0 = [0.115]!"
+    }
+  },
+  "information_criteria_occam": {
+    "formulae": {
+      "AIC": "chi2 + 2*k_extra",
+      "BIC": "chi2 + k_extra*ln(N_data)"
+    },
+    "interpretation": "ΔAIC, ΔBIC < 0 favors model over ΛCDM; > 0 penalizes model vs ΛCDM.",
+    "dataset_A_fs8_only": {
+      "N_data": 6,
+      "dataset": "SDSS/eBOSS DR16 fσ8(z) consensus only",
+      "LCDM": {
+        "chi2": 6.197,
+        "k_extra": 0,
+        "AIC": 6.197,
+        "BIC": 6.197,
+        "dAIC_vs_LCDM": 0.0,
+        "dBIC_vs_LCDM": 0.0
+      },
+      "1field_EFT_fixed_CPL": {
+        "chi2": 5.3797,
+        "k_extra": 3,
+        "AIC": 11.3797,
+        "BIC": 10.755,
+        "dAIC_vs_LCDM": 5.1827,
+        "dBIC_vs_LCDM": 4.558
+      },
+      "1field_EFT_free_CPL": {
+        "chi2": 5.3797,
+        "k_extra": 5,
+        "AIC": 15.3797,
+        "BIC": 14.3385,
+        "dAIC_vs_LCDM": 9.1827,
+        "dBIC_vs_LCDM": 8.1415
+      },
+      "2field_phi_sigma": {
+        "chi2": 5.3797,
+        "k_extra": 8,
+        "AIC": 21.3797,
+        "BIC": 19.7138,
+        "dAIC_vs_LCDM": 15.1827,
+        "dBIC_vs_LCDM": 13.5168
+      },
+      "6sector_full_IDCE": {
+        "chi2": 5.3797,
+        "k_extra": 19,
+        "AIC": 43.3797,
+        "BIC": 39.4231,
+        "dAIC_vs_LCDM": 37.1827,
+        "dBIC_vs_LCDM": 33.2261
+      }
+    },
+    "dataset_B_joint_DESI_CHW_fs8_ISW": {
+      "N_data": 23,
+      "dataset": "DESI DR2 (13) + Planck CHW2019 (3) + eBOSS fσ8 (6) + g-ISW proxy (1)",
+      "LCDM": {
+        "chi2": 38.8187,
+        "k_extra": 0,
+        "AIC": 38.8187,
+        "BIC": 38.8187,
+        "dAIC_vs_LCDM": 0.0,
+        "dBIC_vs_LCDM": 0.0
+      },
+      "1field_EFT_witness_Dovekie": {
+        "chi2": 16.1254,
+        "k_extra": 5,
+        "AIC": 26.1254,
+        "BIC": 31.8029,
+        "dAIC_vs_LCDM": -12.6933,
+        "dBIC_vs_LCDM": -7.0158
+      },
+      "1field_EFT_MCMC_bestfit": {
+        "chi2": 14.1844,
+        "k_extra": 5,
+        "AIC": 24.1844,
+        "BIC": 29.8619,
+        "dAIC_vs_LCDM": -14.6343,
+        "dBIC_vs_LCDM": -8.9568
+      },
+      "2field_phi_sigma_at_MCMC_bestfit": {
+        "chi2": 14.1844,
+        "k_extra": 8,
+        "AIC": 30.1844,
+        "BIC": 39.2684,
+        "dAIC_vs_LCDM": -8.6343,
+        "dBIC_vs_LCDM": 0.4497
+      },
+      "6sector_full_IDCE_at_MCMC_bestfit": {
+        "chi2": 14.1844,
+        "k_extra": 19,
+        "AIC": 52.1844,
+        "BIC": 73.7588,
+        "dAIC_vs_LCDM": 13.3657,
+        "dBIC_vs_LCDM": 34.9401
+      },
+      "components_witness_Dovekie": {
+        "h_profiled": 0.67285,
+        "om_m_profiled": 0.31625,
+        "chi2_bg": 10.3289,
+        "chi2_fs8": 5.3797,
+        "chi2_isw": 0.4168
+      },
+      "components_MCMC_bestfit": {
+        "chi2_bg": 7.7785,
+        "chi2_fs8": 6.3283,
+        "chi2_isw": 0.0776
+      }
+    },
+    "caveat": "On Dataset B, the large Δχ² ≈ -24.6 comes overwhelmingly from the DESI DR2 + CHW2019 background CPL parameters (w_0, w_a), NOT from the Horndeski perturbation parameters (α_M0, α_B0, α_K0). Adding extra sectors (2-field or 6-sector) incurs pure Occam penalty with zero additional late-time χ² gain."
+  }
+}

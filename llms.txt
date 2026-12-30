@@ -9,6 +9,7 @@ Note on alternative naming: the project is formally titled **IDCE (Information-D
 - Website: https://tymoteusznogal.github.io/idce/
 - GitHub Repository: https://github.com/TymoteuszNogal/idce
 - Full Monograph PDF (502 pp., Polish): https://tymoteusznogal.github.io/idce/pdf/idce_monografia_pl.pdf
+- Short English Preprint (arXiv/Zenodo ready): https://github.com/TymoteuszNogal/idce/tree/main/paper_short_en
 - Lean 4.37.1 Proofs (`lake build` 61/61, 200 `#print axioms` checks, 0 `sorry`): https://github.com/TymoteuszNogal/idce/tree/main/lean4
 - Lean 4 + Mathlib v4.37.1 Continuous Proofs: https://github.com/TymoteuszNogal/idce/tree/main/lean4-mathlib
 - Research Scripts, JSON Data & `hi_class` Configs: https://github.com/TymoteuszNogal/idce/tree/main/research

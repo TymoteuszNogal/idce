@@ -1,0 +1,114 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{geometry}
+\usepackage{hyperref}
+\geometry{margin=2.3cm}
+
+\title{Resolving the ISW Tension, Algebraic Classification, and Lean~4 Formal Verification of Horndeski/KGB Dark Energy in Cyclic Cosmology}
+\author{Tymoteusz Nogal\\Gda\'nsk, Poland\\\href{https://github.com/TymoteuszNogal/idce}{github.com/TymoteuszNogal/idce}}
+\date{December 30, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We present a self-contained, formally verified theoretical and numerical study addressing the three primary physics criticisms raised against the Information-Driven Cyclic Evolution (IDCE) framework: (i) the Integrated Sachs--Wolfe (ISW) sign tension in minimally coupled Kinetic Gravity Braiding (KGB), (ii) the complexity/Occam penalty of the full six-sector architecture, and (iii) the lack of a single-field smooth cyclic closure. First, we prove an exact algebraic classification of Horndeski KGB subluminality and g-ISW sign in pure Lean~4.37.1 (\texttt{ISWNoGo.lean}, \texttt{KGBClassification.lean}): on the pure-kinetic tracker, $I_{\rm ISW}>0$ (wrong sign) is forced for all $n_G\ge 1$ and $0<\Omega_m\le 1/3$, whereas adding a potential $V_0>0$ or a small running Planck mass $\alpha_M\neq 0$ restores $I_{\rm ISW}<0$. Second, via a dense scan of $22{,}589$ models (and $6{,}148$ robustness checks) along the DESI Dovekie CPL background ($w_0=-0.803$, $w_a=-0.720$), we identify a broad, non-fine-tuned, GW170817- and Crisostomi-safe band ($\beta_1=0$, $\alpha_T=0$, $\alpha_i=\alpha_{i0}\Omega_{\rm DE}/\Omega_{\rm DE0}$): $\alpha_{M0}\in[0.010,0.140]$, $\alpha_{B0}\in[-0.420,-0.190]$ for $\alpha_{K0}\gtrsim 0.8$. At $\alpha_{K0}=1.5$, $\alpha_{M0}=0.080$, $\alpha_{B0}=-0.310$, we obtain $I_{\rm ISW}(0)=-0.5623$ (compared with $+0.3242$ in the older KGB $n_G=2$ model and $-0.4865$ in $\Lambda$CDM), $\chi^2_{f\sigma_8}=5.682$ (vs.\ $6.197$ in $\Lambda$CDM), $M_*^2(z=1100)=M_*^2(z=10^9)=0.9560$, and $100\%$ survival ($400/400$) under $\pm 20\%$ parameter perturbations. Third, we test minimal field-content unification (1-field EFT, 2-field $(\varphi,\sigma)$, and the full 6-sector stack) and document exact obstructions where multi-field structure remains necessary. Fourth, we provide machine-checked Lean~4.37.1 no-go theorems (\texttt{29} files, \texttt{61/61} jobs, \texttt{200} \texttt{\#print axioms} checks, zero \texttt{sorry}) alongside continuous real-analysis proofs in Mathlib~v4.37.1 (\texttt{IDCEMathlib.lean}, \texttt{IDCEMathlibImpossibility.lean}). We explicitly separate verified mathematical results from empirical claims that require full Boltzmann (\texttt{hi\_class}) runs and future g-ISW observations.
+\end{abstract}
+
+\section{Introduction}
+A central challenge for late-time cyclic and dynamical dark energy models in Horndeski gravity is satisfying four conditions simultaneously: absence of scalar ghosts ($D_{\rm BS}>0$), subluminal propagation without gradient instabilities ($0<c_s^2\le 1$), compatibility with GW170817 ($c_T=1$, $\alpha_T=0$) and resonant graviton-decay bounds ($|\alpha_H+2\beta_1|\le 10^{-10}$), and a negative late-time Weyl-potential slope $I_{\rm ISW}\equiv d\ln(\Sigma D/a)/dN<0$ consistent with galaxy--ISW cross-correlations.
+
+Earlier IDCE studies found that minimally coupled KGB with $G_3\propto X^2$ ($n_G=2$) avoids superluminality along tracker crossings but produces a wrong-sign ISW slope ($I_{\rm ISW}(0)=+0.3242$), mirroring the cubic-Galileon tension of Renk et al.\ (2017). Furthermore, assembling separate sectors for memory ($\varphi$), triggering ($\chi$), dark energy, Starobinsky inflation ($\sigma$), a 9-link clockwork ladder, and seesaw neutrinos incurs a steep Occam penalty relative to $\Lambda$CDM.
+
+Rather than hiding these weaknesses, this work directly repairs the ISW sector, audits minimal unification, and formalizes every algebraic and dynamical obstruction in Lean~4.37.1 and Mathlib~v4.37.1.
+
+\section{Exact Algebraic Classification of Horndeski KGB and ISW}
+Working in the Bellini--Sawicki convention ($b=-\alpha_B^{\rm BS}$, $G_4=M_{\rm Pl}^2/2$, $G_5=0$, $G_3=g_3 e^{-\lambda\varphi}X^{n_G}$, $n_G\ge 1$), we have $\Sigma=\mu=1+b^2/(2c_{sN}^2)$. Two machine-verified results govern the viable space:
+
+\begin{enumerate}
+  \item \textbf{Pure-kinetic tracker no-go (\texttt{ISWNoGo.lean}):} For $c_2=-1$, $c_4=0$, $\lambda=0$, $h_\varphi=0$, and $\Omega_r=0$, $c_{sN}^2=b(2-b)/2$ and $\Sigma=2/(2-b)$. On the de Sitter tracker $b_{\rm dS}=2(1-\Omega_m)$,
+  \begin{equation}
+    b_{\rm dS}-b_{\rm crit}
+    = \frac{2\Omega_m(2f+1-3\Omega_m)}{3\Omega_m+2(1-f)} > 0
+    \qquad \forall\, 0<\Omega_m\le \tfrac{1}{3},\; f>0,
+  \end{equation}
+  forcing $I_{\rm ISW}>0$ for \emph{all} $n_G\ge 1$. However, the braiding exponent $\ell$ cancels identically from $\Delta_{\rm sub}=D_{\rm BS}(1-c_s^2)$, and dynamic $V_0>0$ trajectories escape the no-go ($n_G=2$: $10/13$ crossing models maintain $I_{\rm ISW}<0$ on $z\in[0,2]$).
+  \item \textbf{Phase boundary $n_G=1$ vs.\ $n_G\ge 2$ (\texttt{KGBClassification.lean}):} Multiplying by $2n_G>0$ turns $D_{\rm BS}>0$, $c_{sN}^2>0$, and $\Delta_{\rm sub}\ge 0$ into exact polynomial inequalities. The derivative $\partial_{x_4}(2n_G\Delta_{\rm sub})=-8n_G(n_G-1)$ vanishes iff $n_G=1$, and imposes an exact subluminal ceiling for $n_G\ge 2$:
+  \begin{equation}
+    x_4 \le \frac{b^2 - 2b + h_\varphi n_G - n_G x_{\rm lin}}{2(n_G-1)}.
+  \end{equation}
+  The good-sign ISW condition $I_{\rm ISW}<0$ is equivalent to the cleared-denominator inequality
+  \begin{equation}
+    b\bigl(2b'c_{sN}^2 - b(c_{sN}^2)'\bigr) < (1-f)\,c_{sN}^2\bigl(2c_{sN}^2+b^2\bigr).
+  \end{equation}
+  At $c_4=0$ on the reference grid ($b\in(0,2]$, $x_{\rm lin}\in[-3,0]$), the viable fraction rises from $54.66\%$ ($n_G=1$) to $65.02\%$ ($n_G=2$) and $68.39\%$ ($n_G=3$).
+\end{enumerate}
+
+\section{Repairing the ISW Tension: The Robust $\alpha_M\neq 0$ Band}
+A dense red-team scan of $22{,}589$ DHOST Type~Ia / Horndeski models (\texttt{impossibility\_dhost\_cpl.py}) along the steep DESI Dovekie CPL background ($w_0=-0.803$, $w_a=-0.720$) refuted our earlier coarse-grid negative result ($0/384$ at $\Delta\alpha_M=0.2$): $120/22{,}589$ models pass all five criteria on $z\in[0,2]$, including $38$ Crisostomi-safe points ($|\beta_1|\le 10^{-5}$).
+
+A dedicated robustness audit (\texttt{isw\_band\_robustness.py}, $6{,}148$ grid points with $\beta_1=\alpha_T=0$ and $\alpha_i=\alpha_{i0}\Omega_{\rm DE}/\Omega_{\rm DE0}$) demonstrates that this repair is \emph{not} fine-tuned to $0.001\%$:
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Metric & $\Lambda$CDM & Old KGB $n_G=2$ & Witness ($\alpha_{K0}=0.811$) & Center ($\alpha_{K0}=1.500$) \\
+ & ($\Omega_m=0.3007$) & ($g_3=0.04,\lambda=-1$) & ($\alpha_{M0}=0.030,\alpha_{B0}=-0.244$) & ($\alpha_{M0}=0.080,\alpha_{B0}=-0.310$) \\
+\midrule
+$I_{\rm ISW}(0)$ (need $<0$) & $-0.4865$ & $+0.3242$ (fail) & $-0.5277$ & $-0.5623$ \\
+$\max I_{\rm ISW}(z\le 2)$ & $<0$ & $>0$ & $-0.0074$ & $-0.0067$ \\
+$A_{\rm ISW}(z=0.5)$ & $1.00$ & $-0.81$ & $0.98$ & $1.08$ \\
+$\mu(0)/\Sigma(0)$ & $1.000/1.000$ & $1.477/1.477$ & $1.024/1.028$ & $1.014/1.021$ \\
+$\chi^2_{f\sigma_8}$ (6 eBOSS) & $6.197$ & $6.064$ & $5.856$ & $5.682$ \\
+$c_s^2$ ($z\le 2$) & --- & stable & $[0.309,0.773]$ & $[0.372,0.505]$ \\
+$|M_*^2-1|_{\max}$ ($z\le 2$) & $0.000$ & $0.000$ & $0.0160$ & $0.0422$ \\
+$M_*^2(z=1100)$ & $1.000$ & $1.000$ & $0.9833$ & $0.9560$ \\
+$M_*^2(z=10^9)$ & $1.000$ & $1.000$ & $0.9833$ & $0.9560$ \\
+\bottomrule
+\end{tabular}
+\caption{Head-to-head comparison between $\Lambda$CDM, the old minimally coupled KGB $n_G=2$ point, and the new ISW-safe $\alpha_M\neq 0$ band. At $\alpha_{K0}=1.500$, $467/1{,}537$ grid points ($30.38\%$) pass all checks simultaneously, with $100.0\%$ survival ($400/400$) under $\pm 20\%$ Monte Carlo perturbations.}
+\end{table}
+
+The Planck-mass integral saturates completely at high redshift ($I(z=1100)=I(z=10^9)=-0.562020$), ensuring early-time CMB and BBN safety. Pure-conformal models without kinetic braiding ($\alpha_B=-\alpha_M$, $G_3=0$) fail full-range stability on $N\in[-3,0]$ ($c_{sN,\min}^2=-0.00263$), confirming that braiding is essential. Ready-to-run \texttt{hi\_class}/\texttt{mochi\_class} configuration files (\texttt{idce\_dovekie\_crisostomi\_safe.ini}, \texttt{idce\_option\_b\_bestfit.ini}) are included in the repository for full Boltzmann verification.
+
+\section{Minimal Unification Audit and Occam Penalties}
+To address the ``Rube Goldberg'' criticism directly, \texttt{minimal\_unification\_test.py} compares field counts, extra parameters beyond $\Lambda$CDM, and information criteria across four architectures:
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Model & Extra fields & $k_{\rm extra}$ & $\Delta$AIC ($N=23$) & $\Delta$BIC ($N=23$) \\
+\midrule
+$\Lambda$CDM & $0$ & $0$ & $0.00$ & $0.00$ \\
+1-field Horndeski EFT (witness, Dovekie) & $1$ & $5$ & $-12.69$ & $-7.02$ \\
+1-field Horndeski EFT (MCMC best-fit) & $1$ & $5$ & $-14.63$ & $-8.96$ \\
+2-field minimal $(\varphi,\sigma)$ & $2$ & $8$ & $-8.63$ & $+0.45$ \\
+Full 6-sector IDCE stack & $\ge 14$ & $\ge 19$ & $+13.37$ & $+34.94$ \\
+\bottomrule
+\end{tabular}
+\caption{Occam penalties on the joint compressed dataset ($N=23$: DESI DR2 Table~IV + Planck CHW2019 + 6 eBOSS $f\sigma_8$ + g-ISW proxy). Note that on RSD alone ($N=6$), $\Lambda$CDM wins against every extended model ($\Delta$BIC $=+4.56$ to $+33.23$).}
+\end{table}
+
+Two exact obstructions prevent collapsing the entire cyclic/baryogenesis architecture into two fields $(\varphi,\sigma)$: (i) the Starobinsky scalaron mass $M_s\approx 3.17\times 10^{13}\,\mathrm{GeV}$ satisfies $M_s/H_0=2.20\times 10^{55}$, so $\sigma$ cannot supply late-time dark energy or $\alpha_{M0}$; and (ii) without a $\mathbb{Z}_2$-odd bit $u=\mathrm{sgn}(\chi)$, the $S_2$-even periodic coupling $(r_0-\kappa_s\sigma^2)\cos\theta$ yields $0/10$ branch flips over 10 eons. Thus, the late-time ISW-safe EFT is cleanly viable as a minimal 1-field model, while the cyclic-baryogenesis mechanism remains a distinct multi-field research program.
+
+\section{Formal Verification in Lean~4.37.1 and Mathlib~v4.37.1}
+All algebraic, inductive, and continuous real-analysis no-go theorems are machine-checked without \texttt{sorry}, \texttt{admit}, or custom axioms:
+\begin{itemize}
+  \item \textbf{Pure Lean~4.37.1 (\texttt{lean4/}):} $29$ \texttt{.lean} files, \texttt{lake build} succeeds with \textbf{61/61 jobs} (\texttt{EXIT=0}) and \textbf{200} clean \texttt{\#print axioms} checks ($55$ core + $81$ discovery + $64$ red-team impossibility theorems). Notable modules: \texttt{ISWNoGo}, \texttt{ISWIsland}, \texttt{KGBClassification}, \texttt{CyclicNoGo}, \texttt{Identifiability}, \texttt{GlobalNoGo}, \texttt{ImpossibilityBridge}, \texttt{ImpossibilityKGBDesi}, \texttt{ImpossibilityBaryo}, and \texttt{ImpossibilityGWObs}.
+  \item \textbf{Mathlib~v4.37.1 (\texttt{lean4-mathlib/}):} \texttt{IDCEMathlib.lean} ($5$ theorems on $\mathbb{R}$, $4{,}281$ build jobs) and \texttt{IDCEMathlibImpossibility.lean} ($4$ theorems on $\mathbb{R}$, including \texttt{strict\_dissipation\_forbids\_period}, \texttt{strict\_growth\_forbids\_negative\_isw}, \texttt{alternation\_prob\_vanishes}, and \texttt{exact\_z2\_alternation\_vanishes}).
+\end{itemize}
+
+\section{Honest Limits and Empirical Outlook}
+Formal verification proves logical consequences of stated equations; it does \emph{not} prove that our Universe is cyclic or empirically favored over $\Lambda$CDM. Three concrete steps remain outside the scope of pure logic: (1) executing the provided \texttt{hi\_class} \texttt{.ini} files against full Planck PR4 $TT/TE/EE$, lensing, and tomographic ISW--galaxy cross-correlations; (2) upgrading the exploratory 2D FFT lattice to 3D with two GW polarizations; and (3) independent human peer review.
+
+\section*{Reproducibility}
+All code, proofs, data, and configs are publicly archived at \url{https://github.com/TymoteuszNogal/idce} (website: \url{https://tymoteusznogal.github.io/idce/}, full 502-page Polish monograph: \texttt{pdf/idce\_monografia\_pl.pdf}).
+
+\end{document}
