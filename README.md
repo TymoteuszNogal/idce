@@ -2,13 +2,16 @@
 
 **Author:** Tymoteusz Nogal  
 **Live site:** https://TymoteuszNogal.github.io/idce/  
+**Full Monograph PDF (491 pp., EN):** [`pdf/idce_monografia_en.pdf`](pdf/idce_monografia_en.pdf) (14.16 MiB / 14.84 MB, 32 bookmarks, 0 KaTeX errors)  
 **Full Monograph PDF (502 pp., PL):** [`pdf/idce_monografia_pl.pdf`](pdf/idce_monografia_pl.pdf)
 
 > Note on naming: the project uses **IDCE** (*Information-Driven Cyclic Evolution* / *Ewolucja Cykliczna Napędzana Informacją*; also discussed in earlier notes as *Informational Debt in a Cyclic Universe* — cyclic cosmology, scalar-field memory, baryon asymmetry alternation, Horndeski/KGB dark energy, and machine-checked Lean 4 proofs).
 
 ## What is in this repository
 
-1. **502-page Monograph PDF** (`pdf/idce_monografia_pl.pdf`, 14.51 MiB / 15.22 MB, 32 bookmarks, 0 KaTeX errors):
+1. **Full Monograph PDFs — English (491 pp.) & Polish (502 pp.):**
+   - **EN:** `pdf/idce_monografia_en.pdf` (491 pp. A4, 14.16 MiB / 14.84 MB, 32 bookmarks, 0 KaTeX errors).
+   - **PL:** `pdf/idce_monografia_pl.pdf` (502 pp. A4, 14.51 MiB / 15.22 MB, 32 bookmarks, 0 KaTeX errors).
    - Core physics: LQC phantom turnaround, black hole BDE accretion ($A=4$), DESI DR2 + Planck 2018 likelihood, Horndeski/KGB & DHOST analysis, Theorems I–VI, UV clockwork + seesaw EFT, 2D FFT lattice GW simulations.
    - **Appendix E (61 pp.):** full listings of all **29 Lean 4.37.1 files**.
    - **Appendix I:** honest synthesis of the discovery swarm, red-team impossibility proofs, Mathlib continuous proofs, and empirical limits.

@@ -1,6 +1,6 @@
 # IDCE — Information-Driven Cyclic Evolution
 
-> Open theoretical cosmology research project by Tymoteusz Nogal (Gdańsk, Poland). Contains a 502-page monograph PDF, 29 pure Lean 4.37.1 formal proof files (zero `sorry`), 2 continuous real-analysis proofs in Lean 4 + Mathlib v4.37.1, 11 reproducible Python research scripts, joint MCMC results, and ready-to-run `hi_class` / `mochi_class` configuration files.
+> Open theoretical cosmology research project by Tymoteusz Nogal (Gdańsk, Poland). Contains full monograph PDFs in English (491 pp.) and Polish (502 pp.), 29 pure Lean 4.37.1 formal proof files (zero `sorry`), 2 continuous real-analysis proofs in Lean 4 + Mathlib v4.37.1, 11 reproducible Python research scripts, joint MCMC results, and ready-to-run `hi_class` / `mochi_class` configuration files.
 
 Note on alternative naming: the project is formally titled **IDCE (Information-Driven Cyclic Evolution)** / *Ewolucja Cykliczna Napędzana Informacją*, and is also referred to in earlier notes as **Informational Debt in a Cyclic Universe**.
 
@@ -10,6 +10,7 @@ Note on alternative naming: the project is formally titled **IDCE (Information-D
 - Website (EN): https://tymoteusznogal.github.io/idce/en.html
 - GitHub Repository: https://github.com/TymoteuszNogal/idce
 - English Short Paper PDF (arXiv/Zenodo ready): https://tymoteusznogal.github.io/idce/pdf/idce_short_paper_en.pdf
+- Full Monograph PDF (491 pp., English, 14.16 MiB / 14.84 MB): https://tymoteusznogal.github.io/idce/pdf/idce_monografia_en.pdf
 - Full Monograph PDF (502 pp., Polish): https://tymoteusznogal.github.io/idce/pdf/idce_monografia_pl.pdf
 - Short English Preprint (arXiv/Zenodo ready): https://github.com/TymoteuszNogal/idce/tree/main/paper_short_en
 - Lean 4.37.1 Proofs (`lake build` 61/61, 200 `#print axioms` checks, 0 `sorry`): https://github.com/TymoteuszNogal/idce/tree/main/lean4
